@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [Let Claude or ChatGPT rent your servers: an MCP server with OAuth and a spending cap](https://dev.to/sauberr/let-claude-or-chatgpt-rent-your-servers-an-mcp-server-with-oauth-and-a-spending-cap-26i4)
-- [C# 15 Unpacked: Closed Hierarchies, the Members-Only Club for Your Classes](https://dev.to/georgekobaidze/c-15-unpacked-closed-hierarchies-the-members-only-club-for-your-classes-58dc)
-- [Why My Server&#39;s CPU Would Not Go to Sleep](https://dev.to/robinreinecke/why-my-servers-cpu-would-not-go-to-sleep-50dj)
-- [Stop AI Coding Agents From Deploying Wildcard AWS IAM Roles and Privileged EKS Pods &lpar;&lt;15ms MCP&rpar;](https://dev.to/corenovalabs/stop-ai-coding-agents-from-deploying-wildcard-aws-iam-roles-and-privileged-eks-pods-15ms-mcp-21db)
-- [Three craft formulas that look trivial and aren&#39;t: quilt backing, candle fragrance, soap lye](https://dev.to/akasha_ahmed/three-craft-formulas-that-look-trivial-and-arent-quilt-backing-candle-fragrance-soap-lye-3kpk)
+- [El p95 de once datos es el máximo: cómo una diferencia de rango se lee como una regresión](https://dev.to/alexisromtz7/el-p95-de-once-datos-es-el-maximo-como-una-diferencia-de-rango-se-lee-como-una-regresion-3eel)
+- [Devin by the numbers: 37 changelog entries | Havoptic](https://dev.to/scotthavird/devin-by-the-numbers-37-changelog-entries-havoptic-5981)
+- [NeonLink: 30 title matches where bookmarks become a shared dashboard](https://dev.to/johnettwawers/neonlink-30-title-matches-where-bookmarks-become-a-shared-dashboard-417e)
+- [Unicode bold text in posts: when it is fine, when it hurts, what to use instead](https://dev.to/hermoso/unicode-bold-text-in-posts-when-it-is-fine-when-it-hurts-what-to-use-instead-fol)
+- [Node.js Compliance Notice SMS Notifications Through Polling and Selective Retention](https://dev.to/valord33/nodejs-compliance-notice-sms-notifications-through-polling-and-selective-retention-24c0)
 <!-- BLOG-POST-LIST:END -->
 
 ---
