@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [El p95 de once datos es el máximo: cómo una diferencia de rango se lee como una regresión](https://dev.to/alexisromtz7/el-p95-de-once-datos-es-el-maximo-como-una-diferencia-de-rango-se-lee-como-una-regresion-3eel)
-- [Devin by the numbers: 37 changelog entries | Havoptic](https://dev.to/scotthavird/devin-by-the-numbers-37-changelog-entries-havoptic-5981)
-- [NeonLink: 30 title matches where bookmarks become a shared dashboard](https://dev.to/johnettwawers/neonlink-30-title-matches-where-bookmarks-become-a-shared-dashboard-417e)
-- [Unicode bold text in posts: when it is fine, when it hurts, what to use instead](https://dev.to/hermoso/unicode-bold-text-in-posts-when-it-is-fine-when-it-hurts-what-to-use-instead-fol)
-- [Node.js Compliance Notice SMS Notifications Through Polling and Selective Retention](https://dev.to/valord33/nodejs-compliance-notice-sms-notifications-through-polling-and-selective-retention-24c0)
+- [Base44 emails going to spam or sent from no-reply@base44-apps.com? Set up your own sending domain](https://dev.to/ahmed_hassanyaseen_1b7ab/base44-emails-going-to-spam-or-sent-from-no-replybase44-appscom-set-up-your-own-sending-domain-2i6b)
+- [I gave Claude Code, Codex and Grok Bot one logbook](https://dev.to/eugeniughelbur/i-gave-claude-code-codex-and-grok-bot-one-logbook-3kd4)
+- [AI Is a Mirror: Your Expertise and Cognitive State](https://dev.to/klymentiev/ai-is-a-mirror-your-expertise-and-cognitive-state-emd)
+- [El fixture sale del código, no al revés](https://dev.to/alexisromtz7/el-fixture-sale-del-codigo-no-al-reves-4ll7)
+- [Why WireGuard Is Replacing OpenVPN as the Default in 2026](https://dev.to/techdrifting/why-wireguard-is-replacing-openvpn-as-the-default-in-2026-2kb0)
 <!-- BLOG-POST-LIST:END -->
 
 ---
