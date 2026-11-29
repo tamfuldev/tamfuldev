@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [Base44 emails going to spam or sent from no-reply@base44-apps.com? Set up your own sending domain](https://dev.to/ahmed_hassanyaseen_1b7ab/base44-emails-going-to-spam-or-sent-from-no-replybase44-appscom-set-up-your-own-sending-domain-2i6b)
-- [I gave Claude Code, Codex and Grok Bot one logbook](https://dev.to/eugeniughelbur/i-gave-claude-code-codex-and-grok-bot-one-logbook-3kd4)
-- [AI Is a Mirror: Your Expertise and Cognitive State](https://dev.to/klymentiev/ai-is-a-mirror-your-expertise-and-cognitive-state-emd)
-- [El fixture sale del código, no al revés](https://dev.to/alexisromtz7/el-fixture-sale-del-codigo-no-al-reves-4ll7)
-- [Why WireGuard Is Replacing OpenVPN as the Default in 2026](https://dev.to/techdrifting/why-wireguard-is-replacing-openvpn-as-the-default-in-2026-2kb0)
+- [When a PDF barely shrinks, tell the user why for every image](https://dev.to/shu_jing_915fa287b22539ad/when-a-pdf-barely-shrinks-tell-the-user-why-for-every-image-157)
+- [Can a bot use your AI-built contact form to send spam from your domain](https://dev.to/proofforge_live/can-a-bot-use-your-ai-built-contact-form-to-send-spam-from-your-domain-1f3)
+- [PDF compression and CMYK colour: ΔE 4.57 from macOS, 0.45 from Ghostscript, and why 0.45 misleads](https://dev.to/yue_shu_c621a4a637f22396f/pdf-compression-and-cmyk-colour-de-457-from-macos-045-from-ghostscript-and-why-045-misleads-95k)
+- [What 53 live product taglines tell us about writing within a limit](https://dev.to/radarmakers/what-53-live-product-taglines-tell-us-about-writing-within-a-limit-1j35)
+- [Parsing Fractional Inches, Quarter Thicknesses, and PS 20 Lumber Sizes in TypeScript](https://dev.to/bohua/parsing-fractional-inches-quarter-thicknesses-and-ps-20-lumber-sizes-in-typescript-k4a)
 <!-- BLOG-POST-LIST:END -->
 
 ---
