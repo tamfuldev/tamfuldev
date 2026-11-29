@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [Introducing Vahana: run MoE models bigger than your GPU, with the same bits on every device](https://dev.to/vahana/introducing-vahana-run-moe-models-bigger-than-your-gpu-with-the-same-bits-on-every-device-4d67)
-- [What self-driving cars taught me about reliable AI agents](https://dev.to/hussein_loubani/what-self-driving-cars-taught-me-about-reliable-ai-agents-42m8)
-- [Your agent can pay another agent. Here&#39;s how to make sure the work shows up first.](https://dev.to/escroai/your-agent-can-pay-another-agent-heres-how-to-make-sure-the-work-shows-up-first-20fn)
-- [Delayed SMS OTP Delivery Explained: Support Evidence for Login Code Failures](https://dev.to/windwhisperboren33/delayed-sms-otp-delivery-explained-support-evidence-for-login-code-failures-283m)
-- [NirmalAir: turning today&#39;s smog reading into a plan for every person at home](https://dev.to/mitalipatle/nirmalair-turning-todays-smog-reading-into-a-plan-for-every-person-at-home-4c32)
+- [An operator behind the agent: Entra ID sign-ins turned into five-minute tokens across Google Agent Platform and Microsoft Foundry](https://dev.to/gde/an-operator-behind-the-agent-entra-id-sign-ins-turned-into-five-minute-tokens-across-google-agent-5a2m)
+- [Spotify&#39;s audio features are gone for new apps. Here&#39;s how to get energy and danceability from your own audio](https://dev.to/zfarrell13/spotifys-audio-features-are-gone-for-new-apps-heres-how-to-get-energy-and-danceability-from-your-4ojj)
+- [Python Adopts ?? Coalescing With ??= Assignment and Defers PEP 823 to Balance Ergonomics and Compatibility](https://dev.to/romdevin/python-adopts-coalescing-with-assignment-and-defers-pep-823-to-balance-ergonomics-and-290e)
+- [React Frontend Error Tracking in 2026: Python Backend Collector for Cohort Privacy](https://dev.to/ferdinandblake3517/react-frontend-error-tracking-in-2026-python-backend-collector-for-cohort-privacy-1de3)
+- [Kubernetes Namespaces for Clean Email Tests](https://dev.to/jasonmills94/kubernetes-namespaces-for-clean-email-tests-599b)
 <!-- BLOG-POST-LIST:END -->
 
 ---
