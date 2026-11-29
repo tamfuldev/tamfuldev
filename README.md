@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [When a PDF barely shrinks, tell the user why for every image](https://dev.to/shu_jing_915fa287b22539ad/when-a-pdf-barely-shrinks-tell-the-user-why-for-every-image-157)
-- [Can a bot use your AI-built contact form to send spam from your domain](https://dev.to/proofforge_live/can-a-bot-use-your-ai-built-contact-form-to-send-spam-from-your-domain-1f3)
-- [PDF compression and CMYK colour: ΔE 4.57 from macOS, 0.45 from Ghostscript, and why 0.45 misleads](https://dev.to/yue_shu_c621a4a637f22396f/pdf-compression-and-cmyk-colour-de-457-from-macos-045-from-ghostscript-and-why-045-misleads-95k)
-- [What 53 live product taglines tell us about writing within a limit](https://dev.to/radarmakers/what-53-live-product-taglines-tell-us-about-writing-within-a-limit-1j35)
-- [Parsing Fractional Inches, Quarter Thicknesses, and PS 20 Lumber Sizes in TypeScript](https://dev.to/bohua/parsing-fractional-inches-quarter-thicknesses-and-ps-20-lumber-sizes-in-typescript-k4a)
+- [Introducing Vahana: run MoE models bigger than your GPU, with the same bits on every device](https://dev.to/vahana/introducing-vahana-run-moe-models-bigger-than-your-gpu-with-the-same-bits-on-every-device-4d67)
+- [What self-driving cars taught me about reliable AI agents](https://dev.to/hussein_loubani/what-self-driving-cars-taught-me-about-reliable-ai-agents-42m8)
+- [Your agent can pay another agent. Here&#39;s how to make sure the work shows up first.](https://dev.to/escroai/your-agent-can-pay-another-agent-heres-how-to-make-sure-the-work-shows-up-first-20fn)
+- [Delayed SMS OTP Delivery Explained: Support Evidence for Login Code Failures](https://dev.to/windwhisperboren33/delayed-sms-otp-delivery-explained-support-evidence-for-login-code-failures-283m)
+- [NirmalAir: turning today&#39;s smog reading into a plan for every person at home](https://dev.to/mitalipatle/nirmalair-turning-todays-smog-reading-into-a-plan-for-every-person-at-home-4c32)
 <!-- BLOG-POST-LIST:END -->
 
 ---
