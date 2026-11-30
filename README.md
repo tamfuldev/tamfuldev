@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [An operator behind the agent: Entra ID sign-ins turned into five-minute tokens across Google Agent Platform and Microsoft Foundry](https://dev.to/gde/an-operator-behind-the-agent-entra-id-sign-ins-turned-into-five-minute-tokens-across-google-agent-5a2m)
-- [Spotify&#39;s audio features are gone for new apps. Here&#39;s how to get energy and danceability from your own audio](https://dev.to/zfarrell13/spotifys-audio-features-are-gone-for-new-apps-heres-how-to-get-energy-and-danceability-from-your-4ojj)
-- [Python Adopts ?? Coalescing With ??= Assignment and Defers PEP 823 to Balance Ergonomics and Compatibility](https://dev.to/romdevin/python-adopts-coalescing-with-assignment-and-defers-pep-823-to-balance-ergonomics-and-290e)
-- [React Frontend Error Tracking in 2026: Python Backend Collector for Cohort Privacy](https://dev.to/ferdinandblake3517/react-frontend-error-tracking-in-2026-python-backend-collector-for-cohort-privacy-1de3)
-- [Kubernetes Namespaces for Clean Email Tests](https://dev.to/jasonmills94/kubernetes-namespaces-for-clean-email-tests-599b)
+- [Smb4K dot-share traversal shows the danger in treating a share name as a path](https://dev.to/stark_zhuang_df5076f35c68/smb4k-dot-share-traversal-shows-the-danger-in-treating-a-share-name-as-a-path-47le)
+- [Mapping MCP Concepts - Go beyond tools](https://dev.to/abhinavsachdeva/mapping-mcp-concepts-go-beyond-tools-1l72)
+- [Negative Marking in Aptitude Tests — When Should You Guess? &lpar;The Maths, Worked Out&rpar;](https://dev.to/skills101india/negative-marking-in-aptitude-tests-when-should-you-guess-the-maths-worked-out-2bnp)
+- [Visual Studio 2026 18.11: Hot Exit, Stop-on-First-Failure Builds and a New Copilot Chat](https://dev.to/mango7777/visual-studio-2026-1811-hot-exit-stop-on-first-failure-builds-and-a-new-copilot-chat-33p0)
+- [The Real #1 Sign You&#39;ve Become a Senior Software Engineer](https://dev.to/canro91/the-real-1-sign-youve-become-a-senior-software-engineer-19bo)
 <!-- BLOG-POST-LIST:END -->
 
 ---
