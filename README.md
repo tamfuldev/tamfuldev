@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [Smb4K dot-share traversal shows the danger in treating a share name as a path](https://dev.to/stark_zhuang_df5076f35c68/smb4k-dot-share-traversal-shows-the-danger-in-treating-a-share-name-as-a-path-47le)
-- [Mapping MCP Concepts - Go beyond tools](https://dev.to/abhinavsachdeva/mapping-mcp-concepts-go-beyond-tools-1l72)
-- [Negative Marking in Aptitude Tests — When Should You Guess? &lpar;The Maths, Worked Out&rpar;](https://dev.to/skills101india/negative-marking-in-aptitude-tests-when-should-you-guess-the-maths-worked-out-2bnp)
-- [Visual Studio 2026 18.11: Hot Exit, Stop-on-First-Failure Builds and a New Copilot Chat](https://dev.to/mango7777/visual-studio-2026-1811-hot-exit-stop-on-first-failure-builds-and-a-new-copilot-chat-33p0)
-- [The Real #1 Sign You&#39;ve Become a Senior Software Engineer](https://dev.to/canro91/the-real-1-sign-youve-become-a-senior-software-engineer-19bo)
+- [Fine-tuning or RAG? Start with the failure you can reproduce](https://dev.to/daniilshakhovskiy/fine-tuning-or-rag-start-with-the-failure-you-can-reproduce-3k78)
+- [Half of hosted MCP servers are tools-only — I sent an initialize request to 10,139 of them](https://dev.to/serverdex/half-of-hosted-mcp-servers-are-tools-only-i-sent-an-initialize-request-to-10139-of-them-3cn4)
+- [Google&#39;s AI opt-out covers future searches only](https://dev.to/frankchu/googles-ai-opt-out-covers-future-searches-only-1gkb)
+- [Both Saves Returned 200. So Who Changed My Title Back?](https://dev.to/andrii_0308f2a18c503d78ec/both-saves-returned-200-so-who-changed-my-title-back-1m12)
+- [When a workflow needs AI and when a checklist is enough](https://dev.to/daniilshakhovskiy/when-a-workflow-needs-ai-and-when-a-checklist-is-enough-65g)
 <!-- BLOG-POST-LIST:END -->
 
 ---
