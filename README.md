@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [Fine-tuning or RAG? Start with the failure you can reproduce](https://dev.to/daniilshakhovskiy/fine-tuning-or-rag-start-with-the-failure-you-can-reproduce-3k78)
-- [Half of hosted MCP servers are tools-only — I sent an initialize request to 10,139 of them](https://dev.to/serverdex/half-of-hosted-mcp-servers-are-tools-only-i-sent-an-initialize-request-to-10139-of-them-3cn4)
-- [Google&#39;s AI opt-out covers future searches only](https://dev.to/frankchu/googles-ai-opt-out-covers-future-searches-only-1gkb)
-- [Both Saves Returned 200. So Who Changed My Title Back?](https://dev.to/andrii_0308f2a18c503d78ec/both-saves-returned-200-so-who-changed-my-title-back-1m12)
-- [When a workflow needs AI and when a checklist is enough](https://dev.to/daniilshakhovskiy/when-a-workflow-needs-ai-and-when-a-checklist-is-enough-65g)
+- [vercel-react-best-practices in Claude Code: the waterfall and bundle rules that change the code it writes](https://dev.to/skillselion/vercel-react-best-practices-in-claude-code-the-waterfall-and-bundle-rules-that-change-the-code-it-2p6d)
+- [Perfect code for a product nobody uses is the ultimate waste of engineering talent](https://dev.to/mergedcode/perfect-code-for-a-product-nobody-uses-is-the-ultimate-waste-of-engineering-talent-22oe)
+- [Debugging webhooks with evidence: why I built Sonar](https://dev.to/tobagin/debugging-webhooks-with-evidence-why-i-built-sonar-511)
+- [No sandbox, no test account: why my Shopware integration for BestPrice.gr is now open source](https://dev.to/stefan-freelancer/no-sandbox-no-test-account-why-my-shopware-integration-for-bestpricegr-is-now-open-source-2dgk)
+- [How to clean a bank statement CSV in Excel&#39;s query editor, step by step](https://dev.to/bankstatementscan/how-to-clean-a-bank-statement-csv-in-excels-query-editor-step-by-step-3gfn)
 <!-- BLOG-POST-LIST:END -->
 
 ---
