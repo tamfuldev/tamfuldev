@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [vercel-react-best-practices in Claude Code: the waterfall and bundle rules that change the code it writes](https://dev.to/skillselion/vercel-react-best-practices-in-claude-code-the-waterfall-and-bundle-rules-that-change-the-code-it-2p6d)
-- [Perfect code for a product nobody uses is the ultimate waste of engineering talent](https://dev.to/mergedcode/perfect-code-for-a-product-nobody-uses-is-the-ultimate-waste-of-engineering-talent-22oe)
-- [Debugging webhooks with evidence: why I built Sonar](https://dev.to/tobagin/debugging-webhooks-with-evidence-why-i-built-sonar-511)
-- [No sandbox, no test account: why my Shopware integration for BestPrice.gr is now open source](https://dev.to/stefan-freelancer/no-sandbox-no-test-account-why-my-shopware-integration-for-bestpricegr-is-now-open-source-2dgk)
-- [How to clean a bank statement CSV in Excel&#39;s query editor, step by step](https://dev.to/bankstatementscan/how-to-clean-a-bank-statement-csv-in-excels-query-editor-step-by-step-3gfn)
+- [Apify Pay-Per-Event Pricing: The 200-Result Run That Loses $0.03 Every Time &lpar;Plus a 12-Point Pre-Publish Check&rpar;](https://dev.to/aistackguide/apify-pay-per-event-pricing-the-200-result-run-that-loses-003-every-time-plus-a-12-point-1e49)
+- [Guardrails for Workflow Agents: Idempotency, Retries, and Human Approval Steps](https://dev.to/parallaxis_innovatio/guardrails-for-workflow-agents-idempotency-retries-and-human-approval-steps-39cd)
+- [Docker counts show where to look, not whether overlay encryption rule recovery works](https://dev.to/sloanewinterbourne/docker-counts-show-where-to-look-not-whether-overlay-encryption-rule-recovery-works-ec5)
+- [Moving from packages.config to PackageReference](https://dev.to/grahamcodefirst/moving-from-packagesconfig-to-packagereference-2123)
+- [My Laptop Keyboard Typed the Wrong Characters on Windows 10: Layout, Num Lock and Fn Lock](https://dev.to/tjfixestech/my-laptop-keyboard-typed-the-wrong-characters-on-windows-10-layout-num-lock-and-fn-lock-5cff)
 <!-- BLOG-POST-LIST:END -->
 
 ---
