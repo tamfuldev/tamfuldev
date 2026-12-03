@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [Apify Pay-Per-Event Pricing: The 200-Result Run That Loses $0.03 Every Time &lpar;Plus a 12-Point Pre-Publish Check&rpar;](https://dev.to/aistackguide/apify-pay-per-event-pricing-the-200-result-run-that-loses-003-every-time-plus-a-12-point-1e49)
-- [Guardrails for Workflow Agents: Idempotency, Retries, and Human Approval Steps](https://dev.to/parallaxis_innovatio/guardrails-for-workflow-agents-idempotency-retries-and-human-approval-steps-39cd)
-- [Docker counts show where to look, not whether overlay encryption rule recovery works](https://dev.to/sloanewinterbourne/docker-counts-show-where-to-look-not-whether-overlay-encryption-rule-recovery-works-ec5)
-- [Moving from packages.config to PackageReference](https://dev.to/grahamcodefirst/moving-from-packagesconfig-to-packagereference-2123)
-- [My Laptop Keyboard Typed the Wrong Characters on Windows 10: Layout, Num Lock and Fn Lock](https://dev.to/tjfixestech/my-laptop-keyboard-typed-the-wrong-characters-on-windows-10-layout-num-lock-and-fn-lock-5cff)
+- [The same App Store chart is a different list in Taipei, Tokyo and Seoul](https://dev.to/asia_open_data_monk/the-same-app-store-chart-is-a-different-list-in-taipei-tokyo-and-seoul-46jk)
+- [Why I built a simple, free due date calculator](https://dev.to/duedatecalc/why-i-built-a-simple-free-due-date-calculator-32el)
+- [The rules our AI agents can&#39;t talk their way past](https://dev.to/arosolutions/the-rules-our-ai-agents-cant-talk-their-way-past-kom)
+- [AgenC &lpar;$AGENC&rpar; Explained: How On-Chain SOL Escrow Works for AI Agents on Solana](https://dev.to/shaochen1491/agenc-explained-how-on-chain-sol-escrow-works-for-ai-agents-on-solana-2jpn)
+- [I cut 3,500+ lines of dead code and fixed a 4x cost error in my README &lpar;also: drop your URL for a free AI search check&rpar;](https://dev.to/cooleryu/i-cut-3500-lines-of-dead-code-and-fixed-a-4x-cost-error-in-my-readme-also-drop-your-url-for-a-4afm)
 <!-- BLOG-POST-LIST:END -->
 
 ---
