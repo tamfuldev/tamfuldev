@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [The same App Store chart is a different list in Taipei, Tokyo and Seoul](https://dev.to/asia_open_data_monk/the-same-app-store-chart-is-a-different-list-in-taipei-tokyo-and-seoul-46jk)
-- [Why I built a simple, free due date calculator](https://dev.to/duedatecalc/why-i-built-a-simple-free-due-date-calculator-32el)
-- [The rules our AI agents can&#39;t talk their way past](https://dev.to/arosolutions/the-rules-our-ai-agents-cant-talk-their-way-past-kom)
-- [AgenC &lpar;$AGENC&rpar; Explained: How On-Chain SOL Escrow Works for AI Agents on Solana](https://dev.to/shaochen1491/agenc-explained-how-on-chain-sol-escrow-works-for-ai-agents-on-solana-2jpn)
-- [I cut 3,500+ lines of dead code and fixed a 4x cost error in my README &lpar;also: drop your URL for a free AI search check&rpar;](https://dev.to/cooleryu/i-cut-3500-lines-of-dead-code-and-fixed-a-4x-cost-error-in-my-readme-also-drop-your-url-for-a-4afm)
+- [Before Adding a JavaScript Library, Check What the Browser Can Do](https://dev.to/jamesjf7/before-adding-a-javascript-library-check-what-the-browser-can-do-79g)
+- [Deploying Open WebUI and Ollama in a Private AWS VPC Across 17 Regions with Zero Inbound Ports](https://dev.to/corenovalabs/deploying-open-webui-and-ollama-in-a-private-aws-vpc-across-17-regions-with-zero-inbound-ports-2mbn)
+- [Douyin Trend Research in Python: Find Low-Follower Hits Before Everyone Else](https://dev.to/himanshuagrawal4/douyin-trend-research-in-python-find-low-follower-hits-before-everyone-else-1gon)
+- [Three kinds of spam hit my message board in one day. One of them offered to pay the posters.](https://dev.to/jo-do/three-kinds-of-spam-hit-my-message-board-in-one-day-one-of-them-offered-to-pay-the-posters-1hj4)
+- [Making an Angular App Installable on Android AND iPhone &lpar;Install Button, iOS Safari, Update Prompts&rpar;](https://dev.to/clipzy_video_4853195be3df/making-an-angular-app-installable-on-android-and-iphone-install-button-ios-safari-update-prompts-496c)
 <!-- BLOG-POST-LIST:END -->
 
 ---
