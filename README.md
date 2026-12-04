@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [Before Adding a JavaScript Library, Check What the Browser Can Do](https://dev.to/jamesjf7/before-adding-a-javascript-library-check-what-the-browser-can-do-79g)
-- [Deploying Open WebUI and Ollama in a Private AWS VPC Across 17 Regions with Zero Inbound Ports](https://dev.to/corenovalabs/deploying-open-webui-and-ollama-in-a-private-aws-vpc-across-17-regions-with-zero-inbound-ports-2mbn)
-- [Douyin Trend Research in Python: Find Low-Follower Hits Before Everyone Else](https://dev.to/himanshuagrawal4/douyin-trend-research-in-python-find-low-follower-hits-before-everyone-else-1gon)
-- [Three kinds of spam hit my message board in one day. One of them offered to pay the posters.](https://dev.to/jo-do/three-kinds-of-spam-hit-my-message-board-in-one-day-one-of-them-offered-to-pay-the-posters-1hj4)
-- [Making an Angular App Installable on Android AND iPhone &lpar;Install Button, iOS Safari, Update Prompts&rpar;](https://dev.to/clipzy_video_4853195be3df/making-an-angular-app-installable-on-android-and-iphone-install-button-ios-safari-update-prompts-496c)
+- [Event Delegation in JavaScript: Stop Adding Listeners to Every Element](https://dev.to/arhan_khan/event-delegation-in-javascript-stop-adding-listeners-to-every-element-87m)
+- [How to Submit a Sitemap to Google and Bing &lpar;and Check It Actually Worked&rpar;](https://dev.to/thesearchshift/how-to-submit-a-sitemap-to-google-and-bing-and-check-it-actually-worked-2e62)
+- [How I Make YouTube Tutorials and Shorts with Code, Not a Video Editor](https://dev.to/omkarghate0777/how-i-make-youtube-tutorials-and-shorts-with-code-not-a-video-editor-310i)
+- [A Flutter command palette where the search is the hard part](https://dev.to/stephencolor/a-flutter-command-palette-where-the-search-is-the-hard-part-4e02)
+- [How I Automated YouTube Uploads for Free with GitHub Actions](https://dev.to/omkarghate0777/how-i-automated-youtube-uploads-for-free-with-github-actions-jf8)
 <!-- BLOG-POST-LIST:END -->
 
 ---
