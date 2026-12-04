@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [Event Delegation in JavaScript: Stop Adding Listeners to Every Element](https://dev.to/arhan_khan/event-delegation-in-javascript-stop-adding-listeners-to-every-element-87m)
-- [How to Submit a Sitemap to Google and Bing &lpar;and Check It Actually Worked&rpar;](https://dev.to/thesearchshift/how-to-submit-a-sitemap-to-google-and-bing-and-check-it-actually-worked-2e62)
-- [How I Make YouTube Tutorials and Shorts with Code, Not a Video Editor](https://dev.to/omkarghate0777/how-i-make-youtube-tutorials-and-shorts-with-code-not-a-video-editor-310i)
-- [A Flutter command palette where the search is the hard part](https://dev.to/stephencolor/a-flutter-command-palette-where-the-search-is-the-hard-part-4e02)
-- [How I Automated YouTube Uploads for Free with GitHub Actions](https://dev.to/omkarghate0777/how-i-automated-youtube-uploads-for-free-with-github-actions-jf8)
+- [2FA Login SMS OTP API — Bounding Resend Work During Media Signup](https://dev.to/fletchervance3712/2fa-login-sms-otp-api-bounding-resend-work-during-media-signup-4igj)
+- [When Your Network Changes, Reconnect to SSH Without Reopening Every Terminal](https://dev.to/__3381495fd2b/when-your-network-changes-reconnect-to-ssh-without-reopening-every-terminal-59nc)
+- [SSH Says “Too Many Authentication Failures”? Make It Use the Right Key](https://dev.to/__3381495fd2b/ssh-says-too-many-authentication-failures-make-it-use-the-right-key-2lb3)
+- [SQLite Basics: Why Do Local Apps Choose a &quot;Single-File Database&quot;?](https://dev.to/susumun/sqlite-basics-why-do-local-apps-choose-a-single-file-database-1555)
+- [What Could Possibly Have Gone Wrong? 10 Hands-On Kubernetes Debugging Labs](https://dev.to/docdiesel/what-could-possibly-have-gone-wrong-10-hands-on-kubernetes-debugging-labs-1eh6)
 <!-- BLOG-POST-LIST:END -->
 
 ---
