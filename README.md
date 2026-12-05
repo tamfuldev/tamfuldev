@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [Lakeflow Pipelines 深入剖析](https://dev.to/_danny_cat/lakeflow-pipelines-shen-ru-pou-xi-30fe)
-- [How to save a resume PDF that software can actually read](https://dev.to/vaslix/how-to-save-a-resume-pdf-that-software-can-actually-read-283p)
-- [How to Record Your First Product Demo with tday in 15 Minutes &lpar;MCP Setup + First Recording&rpar;](https://dev.to/sugukavi/how-to-record-your-first-product-demo-with-tday-in-15-minutes-mcp-setup-first-recording-pk7)
-- [One firmware binary for the emulator and the real machine: HIL, PIO and deterministic scoring for a kart engine dyno](https://dev.to/olegkukharenko/one-firmware-binary-for-the-emulator-and-the-real-machine-hil-pio-and-deterministic-scoring-for-a-20b6)
-- [A Valid Port Pass Isn&#39;t Permission to Collect a Container](https://dev.to/andriislobodskyi/a-valid-port-pass-isnt-permission-to-collect-a-container-43i9)
+- [The Mechanics of Model Versioning: Why Your AI App Breaks When the Provider Updates the Model](https://dev.to/syed_anzar/the-mechanics-of-model-versioning-why-your-ai-app-breaks-when-the-provider-updates-the-model-1nim)
+- [Micro in the CLI](https://dev.to/joshua_dk/micro-in-the-cli-3c8l)
+- [Tailwind CSS 4 theme tokens in Next.js 16: oklch, @theme inline, and 4 traps that build without errors](https://dev.to/nandot12/tailwind-css-4-theme-tokens-in-nextjs-16-oklch-theme-inline-and-4-traps-that-build-without-13e3)
+- [How to Delete a Discord Server on PC and Mobile](https://dev.to/9romit/how-to-delete-a-discord-server-on-pc-and-mobile-g8c)
+- [Python Inheritance and Polymorphism](https://dev.to/katkeilty/python-inheritance-and-polymorphism-3a33)
 <!-- BLOG-POST-LIST:END -->
 
 ---
