@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [2FA Login SMS OTP API — Bounding Resend Work During Media Signup](https://dev.to/fletchervance3712/2fa-login-sms-otp-api-bounding-resend-work-during-media-signup-4igj)
-- [When Your Network Changes, Reconnect to SSH Without Reopening Every Terminal](https://dev.to/__3381495fd2b/when-your-network-changes-reconnect-to-ssh-without-reopening-every-terminal-59nc)
-- [SSH Says “Too Many Authentication Failures”? Make It Use the Right Key](https://dev.to/__3381495fd2b/ssh-says-too-many-authentication-failures-make-it-use-the-right-key-2lb3)
-- [SQLite Basics: Why Do Local Apps Choose a &quot;Single-File Database&quot;?](https://dev.to/susumun/sqlite-basics-why-do-local-apps-choose-a-single-file-database-1555)
-- [What Could Possibly Have Gone Wrong? 10 Hands-On Kubernetes Debugging Labs](https://dev.to/docdiesel/what-could-possibly-have-gone-wrong-10-hands-on-kubernetes-debugging-labs-1eh6)
+- [Lakeflow Pipelines 深入剖析](https://dev.to/_danny_cat/lakeflow-pipelines-shen-ru-pou-xi-30fe)
+- [How to save a resume PDF that software can actually read](https://dev.to/vaslix/how-to-save-a-resume-pdf-that-software-can-actually-read-283p)
+- [How to Record Your First Product Demo with tday in 15 Minutes &lpar;MCP Setup + First Recording&rpar;](https://dev.to/sugukavi/how-to-record-your-first-product-demo-with-tday-in-15-minutes-mcp-setup-first-recording-pk7)
+- [One firmware binary for the emulator and the real machine: HIL, PIO and deterministic scoring for a kart engine dyno](https://dev.to/olegkukharenko/one-firmware-binary-for-the-emulator-and-the-real-machine-hil-pio-and-deterministic-scoring-for-a-20b6)
+- [A Valid Port Pass Isn&#39;t Permission to Collect a Container](https://dev.to/andriislobodskyi/a-valid-port-pass-isnt-permission-to-collect-a-container-43i9)
 <!-- BLOG-POST-LIST:END -->
 
 ---
