@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [The Mechanics of Model Versioning: Why Your AI App Breaks When the Provider Updates the Model](https://dev.to/syed_anzar/the-mechanics-of-model-versioning-why-your-ai-app-breaks-when-the-provider-updates-the-model-1nim)
-- [Micro in the CLI](https://dev.to/joshua_dk/micro-in-the-cli-3c8l)
-- [Tailwind CSS 4 theme tokens in Next.js 16: oklch, @theme inline, and 4 traps that build without errors](https://dev.to/nandot12/tailwind-css-4-theme-tokens-in-nextjs-16-oklch-theme-inline-and-4-traps-that-build-without-13e3)
-- [How to Delete a Discord Server on PC and Mobile](https://dev.to/9romit/how-to-delete-a-discord-server-on-pc-and-mobile-g8c)
-- [Python Inheritance and Polymorphism](https://dev.to/katkeilty/python-inheritance-and-polymorphism-3a33)
+- [Vault-Based Secrets Management for Kubernetes](https://dev.to/jamiu_cloud/vault-based-secrets-management-for-kubernetes-14jd)
+- [Shopify Shut Off Your Shop Channel Twice in Three Weeks. It Never Said Why.](https://dev.to/getdropflow/shopify-shut-off-your-shop-channel-twice-in-three-weeks-it-never-said-why-33e6)
+- [Hired Guns &lpar;1993&rpar;, in a browser](https://dev.to/ilhannegis/hired-guns-1993-in-a-browser-de3)
+- [9 useful things you can run on a small VPS &lpar;with Docker Compose and Caddy&rpar;](https://dev.to/sauberr/9-useful-things-you-can-run-on-a-small-vps-with-docker-compose-and-caddy-4c2i)
+- [Cron Job Failure Alerts With Heartbeat Cost Attribution &lpar;For Edtech Agents&rpar;](https://dev.to/nielschristensen4981/cron-job-failure-alerts-with-heartbeat-cost-attribution-for-edtech-agents-3n0g)
 <!-- BLOG-POST-LIST:END -->
 
 ---
