@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [How do you debug NCCL errors and hangs in multi-GPU training?](https://dev.to/viswaretas_kotra/how-do-you-debug-nccl-errors-and-hangs-in-multi-gpu-training-2e0a)
-- [Agent Skills Need Governance, Not Just a `.agents` Directory](https://dev.to/fenju_fu/agent-skills-need-governance-not-just-a-agents-directory-8mp)
-- [We connected 10 MCP clients to our server. Gemini CLI’s mcp list said it was mcp-test-client.](https://dev.to/prattle/we-connected-10-mcp-clients-to-our-server-gemini-clis-mcp-list-said-it-was-mcp-test-client-3e10)
-- [I built an Arabic social network alone. Here is what it taught me.](https://dev.to/memex_ar/i-built-an-arabic-social-network-alone-here-is-what-it-taught-me-ag1)
-- [HIPAA-Compliant Online Fax in 2026: The Engineering &amp; Post-BAA Checklist &lpar;Plus a 6-Vendor Cost Audit&rpar;](https://dev.to/faxpigeon/hipaa-compliant-online-fax-in-2026-the-engineering-post-baa-checklist-plus-a-6-vendor-cost-4p3c)
+- [Why the smoothed bootstrap adds noise when resampling](https://dev.to/landisaac1/why-the-smoothed-bootstrap-adds-noise-when-resampling-411n)
+- [Validating JSON-LD in your build step so broken schema never reaches a client site](https://dev.to/rocky_digitalcave/validating-json-ld-in-your-build-step-so-broken-schema-never-reaches-a-client-site-1b5g)
+- [7 strategies for building a strong brand identity](https://dev.to/orangeorange/7-strategies-for-building-a-strong-brand-identity-3e16)
+- [AI Just Killed the $5 Gig and Created the $500 One](https://dev.to/faraz_farhan_83ed23a154a2/ai-just-killed-the-5-gig-and-created-the-500-one-1nii)
+- [How to Choose and Integrate a Payment Gateway in the UAE](https://dev.to/mecanik-dev/how-to-choose-and-integrate-a-payment-gateway-in-the-uae-2f15)
 <!-- BLOG-POST-LIST:END -->
 
 ---
