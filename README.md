@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [Why the smoothed bootstrap adds noise when resampling](https://dev.to/landisaac1/why-the-smoothed-bootstrap-adds-noise-when-resampling-411n)
-- [Validating JSON-LD in your build step so broken schema never reaches a client site](https://dev.to/rocky_digitalcave/validating-json-ld-in-your-build-step-so-broken-schema-never-reaches-a-client-site-1b5g)
-- [7 strategies for building a strong brand identity](https://dev.to/orangeorange/7-strategies-for-building-a-strong-brand-identity-3e16)
-- [AI Just Killed the $5 Gig and Created the $500 One](https://dev.to/faraz_farhan_83ed23a154a2/ai-just-killed-the-5-gig-and-created-the-500-one-1nii)
-- [How to Choose and Integrate a Payment Gateway in the UAE](https://dev.to/mecanik-dev/how-to-choose-and-integrate-a-payment-gateway-in-the-uae-2f15)
+- [How Rootless Podman Maps Container Users to the Host](https://dev.to/syntaxbender/how-rootless-podman-maps-container-users-to-the-host-ih6)
+- [Building a Social Media Scheduler: 6 Lessons on Time Zones, Retries and Tokens](https://dev.to/danidiemzy/building-a-social-media-scheduler-6-lessons-on-time-zones-retries-and-tokens-1dm4)
+- [Introduction: The WebForms Class and Its Role in WebForms Core Architecture](https://dev.to/elanatframework/introduction-the-webforms-class-and-its-role-in-webforms-core-architecture-1513)
+- [Detecting a bundled Solana launch with two free RPC calls](https://dev.to/autocatsol/detecting-a-bundled-solana-launch-with-two-free-rpc-calls-2eel)
+- [Using Netplan with Python](https://dev.to/kimbofab/using-netplan-with-python-4lg)
 <!-- BLOG-POST-LIST:END -->
 
 ---
