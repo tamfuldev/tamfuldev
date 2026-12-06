@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [Vault-Based Secrets Management for Kubernetes](https://dev.to/jamiu_cloud/vault-based-secrets-management-for-kubernetes-14jd)
-- [Shopify Shut Off Your Shop Channel Twice in Three Weeks. It Never Said Why.](https://dev.to/getdropflow/shopify-shut-off-your-shop-channel-twice-in-three-weeks-it-never-said-why-33e6)
-- [Hired Guns &lpar;1993&rpar;, in a browser](https://dev.to/ilhannegis/hired-guns-1993-in-a-browser-de3)
-- [9 useful things you can run on a small VPS &lpar;with Docker Compose and Caddy&rpar;](https://dev.to/sauberr/9-useful-things-you-can-run-on-a-small-vps-with-docker-compose-and-caddy-4c2i)
-- [Cron Job Failure Alerts With Heartbeat Cost Attribution &lpar;For Edtech Agents&rpar;](https://dev.to/nielschristensen4981/cron-job-failure-alerts-with-heartbeat-cost-attribution-for-edtech-agents-3n0g)
+- [How do you debug NCCL errors and hangs in multi-GPU training?](https://dev.to/viswaretas_kotra/how-do-you-debug-nccl-errors-and-hangs-in-multi-gpu-training-2e0a)
+- [Agent Skills Need Governance, Not Just a `.agents` Directory](https://dev.to/fenju_fu/agent-skills-need-governance-not-just-a-agents-directory-8mp)
+- [We connected 10 MCP clients to our server. Gemini CLI’s mcp list said it was mcp-test-client.](https://dev.to/prattle/we-connected-10-mcp-clients-to-our-server-gemini-clis-mcp-list-said-it-was-mcp-test-client-3e10)
+- [I built an Arabic social network alone. Here is what it taught me.](https://dev.to/memex_ar/i-built-an-arabic-social-network-alone-here-is-what-it-taught-me-ag1)
+- [HIPAA-Compliant Online Fax in 2026: The Engineering &amp; Post-BAA Checklist &lpar;Plus a 6-Vendor Cost Audit&rpar;](https://dev.to/faxpigeon/hipaa-compliant-online-fax-in-2026-the-engineering-post-baa-checklist-plus-a-6-vendor-cost-4p3c)
 <!-- BLOG-POST-LIST:END -->
 
 ---
