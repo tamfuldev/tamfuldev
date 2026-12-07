@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [How Rootless Podman Maps Container Users to the Host](https://dev.to/syntaxbender/how-rootless-podman-maps-container-users-to-the-host-ih6)
-- [Building a Social Media Scheduler: 6 Lessons on Time Zones, Retries and Tokens](https://dev.to/danidiemzy/building-a-social-media-scheduler-6-lessons-on-time-zones-retries-and-tokens-1dm4)
-- [Introduction: The WebForms Class and Its Role in WebForms Core Architecture](https://dev.to/elanatframework/introduction-the-webforms-class-and-its-role-in-webforms-core-architecture-1513)
-- [Detecting a bundled Solana launch with two free RPC calls](https://dev.to/autocatsol/detecting-a-bundled-solana-launch-with-two-free-rpc-calls-2eel)
-- [Using Netplan with Python](https://dev.to/kimbofab/using-netplan-with-python-4lg)
+- [Local AI Upscalers Keep Crashing on Older Laptops: When a Browser-Based 4K Photo Enhancer Makes More Sense](https://dev.to/gaven/local-ai-upscalers-keep-crashing-on-older-laptops-when-a-browser-based-4k-photo-enhancer-makes-1n3e)
+- [How to Decode Closed-Source Solana Transactions Without an Anchor IDL &lpar;&lt;1 ms&rpar;](https://dev.to/borshlab/how-to-decode-closed-source-solana-transactions-without-an-anchor-idl-1-ms-19dn)
+- [From Software Factories to Declarative Companies](https://dev.to/uriv/from-software-factories-to-declarative-companies-bic)
+- [What iOS&#39;s Screen Time API lets an app blocker do &lpar;and the workarounds we needed&rpar;](https://dev.to/ryo_otaka_fd8c269c82f009f/what-ioss-screen-time-api-lets-an-app-blocker-do-and-the-workarounds-we-needed-4igh)
+- [What the customer sees when only stage two succeeded](https://dev.to/obsidianstudio/what-the-customer-sees-when-only-stage-two-succeeded-5hgp)
 <!-- BLOG-POST-LIST:END -->
 
 ---
