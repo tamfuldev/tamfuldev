@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [Local AI Upscalers Keep Crashing on Older Laptops: When a Browser-Based 4K Photo Enhancer Makes More Sense](https://dev.to/gaven/local-ai-upscalers-keep-crashing-on-older-laptops-when-a-browser-based-4k-photo-enhancer-makes-1n3e)
-- [How to Decode Closed-Source Solana Transactions Without an Anchor IDL &lpar;&lt;1 ms&rpar;](https://dev.to/borshlab/how-to-decode-closed-source-solana-transactions-without-an-anchor-idl-1-ms-19dn)
-- [From Software Factories to Declarative Companies](https://dev.to/uriv/from-software-factories-to-declarative-companies-bic)
-- [What iOS&#39;s Screen Time API lets an app blocker do &lpar;and the workarounds we needed&rpar;](https://dev.to/ryo_otaka_fd8c269c82f009f/what-ioss-screen-time-api-lets-an-app-blocker-do-and-the-workarounds-we-needed-4igh)
-- [What the customer sees when only stage two succeeded](https://dev.to/obsidianstudio/what-the-customer-sees-when-only-stage-two-succeeded-5hgp)
+- [The Product Is in Stock, but Search Cannot Find It](https://dev.to/qtim/the-product-is-in-stock-but-search-cannot-find-it-6fb)
+- [any vs unknown in TypeScript: one turns checking off, one forces it](https://dev.to/shireff/any-vs-unknown-in-typescript-one-turns-checking-off-one-forces-it-138f)
+- [interface vs type in TypeScript: the differences that actually matter](https://dev.to/shireff/interface-vs-type-in-typescript-the-differences-that-actually-matter-63o)
+- [Migrating from Wan 3.0 to HappyWan &lpar;Wan 4&rpar;: 45-Second Single-Pass Video, Last-Frame-Only, and the HTTP 400 Traps](https://dev.to/blubiu/migrating-from-wan-30-to-happywan-wan-4-45-second-single-pass-video-last-frame-only-and-the-10c1)
+- [Exchange OWA Zero-Day: No Patch, Check Your Mitigation](https://dev.to/threataft_dev/exchange-owa-zero-day-no-patch-check-your-mitigation-acd)
 <!-- BLOG-POST-LIST:END -->
 
 ---
