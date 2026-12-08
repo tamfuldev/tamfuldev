@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [The Product Is in Stock, but Search Cannot Find It](https://dev.to/qtim/the-product-is-in-stock-but-search-cannot-find-it-6fb)
-- [any vs unknown in TypeScript: one turns checking off, one forces it](https://dev.to/shireff/any-vs-unknown-in-typescript-one-turns-checking-off-one-forces-it-138f)
-- [interface vs type in TypeScript: the differences that actually matter](https://dev.to/shireff/interface-vs-type-in-typescript-the-differences-that-actually-matter-63o)
-- [Migrating from Wan 3.0 to HappyWan &lpar;Wan 4&rpar;: 45-Second Single-Pass Video, Last-Frame-Only, and the HTTP 400 Traps](https://dev.to/blubiu/migrating-from-wan-30-to-happywan-wan-4-45-second-single-pass-video-last-frame-only-and-the-10c1)
-- [Exchange OWA Zero-Day: No Patch, Check Your Mitigation](https://dev.to/threataft_dev/exchange-owa-zero-day-no-patch-check-your-mitigation-acd)
+- [From SOCKS5 to system TUN: swapping one interface to tunnel everything, with route-rollback discipline](https://dev.to/tx7do/from-socks5-to-system-tun-swapping-one-interface-to-tunnel-everything-with-route-rollback-43h5)
+- [The 10x Engineer Is Dead. Long Live the 10x Orchestrator? Why Managing an Army of AI Coding Agents Demands Deeper Fundamentals, Not Weaker Ones](https://dev.to/tamizuddin/the-10x-engineer-is-dead-long-live-the-10x-orchestrator-why-managing-an-army-of-ai-coding-agents-162l)
+- [SPF, DKIM ve DMARC: Alan Adınızı Sahte E-postalara Karşı Koruma Rehberi](https://dev.to/dikkatda/spf-dkim-ve-dmarc-alan-adinizi-sahte-e-postalara-karsi-koruma-rehberi-2l6b)
+- [The load test that invalidated itself: MQTT shared subscriptions, a dead consumer, and what 522 deliveries really were](https://dev.to/tx7do/the-load-test-that-invalidated-itself-mqtt-shared-subscriptions-a-dead-consumer-and-what-522-2oj5)
+- [End-to-end encryption for an IM in Go and Flutter: server-enforced ciphertext, envelope-distributed group keys](https://dev.to/tx7do/end-to-end-encryption-for-an-im-in-go-and-flutter-server-enforced-ciphertext-envelope-distributed-4da5)
 <!-- BLOG-POST-LIST:END -->
 
 ---
