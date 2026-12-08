@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [Amazon API Gateway Basics: Routes, Integrations and Stages](https://dev.to/robinsishodia/amazon-api-gateway-basics-routes-integrations-and-stages-955)
-- [One Day AI Will Be the Brain of Every Business, and It Won&#39;t Be Evil](https://dev.to/atlaszmain/one-day-ai-will-be-the-brain-of-every-business-and-it-wont-be-evil-16oa)
-- [Como estruturar prompts de IA para design e código sem receber respostas genéricas](https://dev.to/darnio_87fe0a889727331e08/como-estruturar-prompts-de-ia-para-design-e-codigo-sem-receber-respostas-genericas-2f38)
-- [Discord में Muse इस्तेमाल करने के दो अनौपचारिक तरीके: एक Open-Source Bot और MCP Connectors](https://dev.to/soutalab/discord-men-muse-istemaal-krne-ke-do-anaupcaarik-triike-ek-open-source-bot-aur-mcp-connectors-2kno)
-- [Smart contract vjeruje broju koji nije sam izračunao](https://dev.to/omarbaruzzo/smart-contract-vjeruje-broju-koji-nije-sam-izracunao-4aj3)
+- [Fintech Video Thumbnails: Generate Poster Frames With Bounded Review and Retention](https://dev.to/sladebarrett9642/fintech-video-thumbnails-generate-poster-frames-with-bounded-review-and-retention-4m20)
+- [30 fps to 60 fps with FFmpeg: fps=60 doesn&#39;t make it smoother &lpar;and how to prove it&rpar;](https://dev.to/aivideogt/30-fps-to-60-fps-with-ffmpeg-fps60-doesnt-make-it-smoother-and-how-to-prove-it-g08)
+- [Red Hat AI 3.6 Puts Autonomous Agents Under Enterprise Control](https://dev.to/paullovelace/red-hat-ai-36-puts-autonomous-agents-under-enterprise-control-p2b)
+- [We Scanned 273 Solana Tokens — 28.2% Still Have Active Mint Authority](https://dev.to/autocatsol/we-scanned-273-solana-tokens-282-still-have-active-mint-authority-35fc)
+- [Rust Intelligence 0.3.26 fixes navigation for out-of-package Rust modules](https://dev.to/alex09x/rust-intelligence-0326-fixes-navigation-for-out-of-package-rust-modules-1caf)
 <!-- BLOG-POST-LIST:END -->
 
 ---
