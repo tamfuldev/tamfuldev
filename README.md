@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [From SOCKS5 to system TUN: swapping one interface to tunnel everything, with route-rollback discipline](https://dev.to/tx7do/from-socks5-to-system-tun-swapping-one-interface-to-tunnel-everything-with-route-rollback-43h5)
-- [The 10x Engineer Is Dead. Long Live the 10x Orchestrator? Why Managing an Army of AI Coding Agents Demands Deeper Fundamentals, Not Weaker Ones](https://dev.to/tamizuddin/the-10x-engineer-is-dead-long-live-the-10x-orchestrator-why-managing-an-army-of-ai-coding-agents-162l)
-- [SPF, DKIM ve DMARC: Alan Adınızı Sahte E-postalara Karşı Koruma Rehberi](https://dev.to/dikkatda/spf-dkim-ve-dmarc-alan-adinizi-sahte-e-postalara-karsi-koruma-rehberi-2l6b)
-- [The load test that invalidated itself: MQTT shared subscriptions, a dead consumer, and what 522 deliveries really were](https://dev.to/tx7do/the-load-test-that-invalidated-itself-mqtt-shared-subscriptions-a-dead-consumer-and-what-522-2oj5)
-- [End-to-end encryption for an IM in Go and Flutter: server-enforced ciphertext, envelope-distributed group keys](https://dev.to/tx7do/end-to-end-encryption-for-an-im-in-go-and-flutter-server-enforced-ciphertext-envelope-distributed-4da5)
+- [Amazon API Gateway Basics: Routes, Integrations and Stages](https://dev.to/robinsishodia/amazon-api-gateway-basics-routes-integrations-and-stages-955)
+- [One Day AI Will Be the Brain of Every Business, and It Won&#39;t Be Evil](https://dev.to/atlaszmain/one-day-ai-will-be-the-brain-of-every-business-and-it-wont-be-evil-16oa)
+- [Como estruturar prompts de IA para design e código sem receber respostas genéricas](https://dev.to/darnio_87fe0a889727331e08/como-estruturar-prompts-de-ia-para-design-e-codigo-sem-receber-respostas-genericas-2f38)
+- [Discord में Muse इस्तेमाल करने के दो अनौपचारिक तरीके: एक Open-Source Bot और MCP Connectors](https://dev.to/soutalab/discord-men-muse-istemaal-krne-ke-do-anaupcaarik-triike-ek-open-source-bot-aur-mcp-connectors-2kno)
+- [Smart contract vjeruje broju koji nije sam izračunao](https://dev.to/omarbaruzzo/smart-contract-vjeruje-broju-koji-nije-sam-izracunao-4aj3)
 <!-- BLOG-POST-LIST:END -->
 
 ---
