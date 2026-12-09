@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [Does Your Mini-App Bridge Validate the Data—or Just Deliver It?](https://dev.to/ai_superapp/does-your-mini-app-bridge-validate-the-data-or-just-deliver-it-54df)
-- [OpenAI’s $3B Ad Run Rate Came From Cyber Monday](https://dev.to/jimclydegm/openais-3b-ad-run-rate-came-from-cyber-monday-32ed)
-- [MiniMax M4: The 2.74T Model Built Around Scarce Memory](https://dev.to/jimclydegm/minimax-m4-the-274t-model-built-around-scarce-memory-h9f)
-- [Just ship it is not a plan](https://dev.to/lex_luthorr/just-ship-it-is-not-a-plan-1pf)
-- [Skapi at AI x SOFTWAVE 2026: three days at COEX with AI agents, a fishing lake and DDBD](https://dev.to/skapi_api/skapi-at-ai-x-softwave-2026-three-days-at-coex-with-ai-agents-a-fishing-lake-and-ddbd-539p)
+- [The Type Let Zero Through](https://dev.to/puneet_nanda_dc25d8b489ad/the-type-let-zero-through-50n6)
+- [Local-First Handoffs and a Snapshot-Bound Verification Gate for Coding Agents &lpar;Claude Code, Codex, OpenCode, Cursor CLI&rpar;](https://dev.to/willcheah/local-first-handoffs-and-a-snapshot-bound-verification-gate-for-coding-agents-claude-code-codex-1921)
+- [HashiCorp suspende serviços do HCP Terraform após acesso não autorizado](https://dev.to/guiadeti/hashicorp-suspende-servicos-do-hcp-terraform-apos-acesso-nao-autorizado-3hah)
+- [1.15 million GitLab matches show reach, while tenant permissions carry the risk](https://dev.to/jeffreyciend/115-million-gitlab-matches-show-reach-while-tenant-permissions-carry-the-risk-411c)
+- [Browser Use vs Stagehand: 1.0 vs v4 Compared &lpar;2026&rpar;](https://dev.to/devtoaaron/browser-use-vs-stagehand-10-vs-v4-compared-2026-1e2c)
 <!-- BLOG-POST-LIST:END -->
 
 ---
