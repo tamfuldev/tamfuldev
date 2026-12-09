@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [Fintech Video Thumbnails: Generate Poster Frames With Bounded Review and Retention](https://dev.to/sladebarrett9642/fintech-video-thumbnails-generate-poster-frames-with-bounded-review-and-retention-4m20)
-- [30 fps to 60 fps with FFmpeg: fps=60 doesn&#39;t make it smoother &lpar;and how to prove it&rpar;](https://dev.to/aivideogt/30-fps-to-60-fps-with-ffmpeg-fps60-doesnt-make-it-smoother-and-how-to-prove-it-g08)
-- [Red Hat AI 3.6 Puts Autonomous Agents Under Enterprise Control](https://dev.to/paullovelace/red-hat-ai-36-puts-autonomous-agents-under-enterprise-control-p2b)
-- [We Scanned 273 Solana Tokens — 28.2% Still Have Active Mint Authority](https://dev.to/autocatsol/we-scanned-273-solana-tokens-282-still-have-active-mint-authority-35fc)
-- [Rust Intelligence 0.3.26 fixes navigation for out-of-package Rust modules](https://dev.to/alex09x/rust-intelligence-0326-fixes-navigation-for-out-of-package-rust-modules-1caf)
+- [Does Your Mini-App Bridge Validate the Data—or Just Deliver It?](https://dev.to/ai_superapp/does-your-mini-app-bridge-validate-the-data-or-just-deliver-it-54df)
+- [OpenAI’s $3B Ad Run Rate Came From Cyber Monday](https://dev.to/jimclydegm/openais-3b-ad-run-rate-came-from-cyber-monday-32ed)
+- [MiniMax M4: The 2.74T Model Built Around Scarce Memory](https://dev.to/jimclydegm/minimax-m4-the-274t-model-built-around-scarce-memory-h9f)
+- [Just ship it is not a plan](https://dev.to/lex_luthorr/just-ship-it-is-not-a-plan-1pf)
+- [Skapi at AI x SOFTWAVE 2026: three days at COEX with AI agents, a fishing lake and DDBD](https://dev.to/skapi_api/skapi-at-ai-x-softwave-2026-three-days-at-coex-with-ai-agents-a-fishing-lake-and-ddbd-539p)
 <!-- BLOG-POST-LIST:END -->
 
 ---
