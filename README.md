@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [The Type Let Zero Through](https://dev.to/puneet_nanda_dc25d8b489ad/the-type-let-zero-through-50n6)
-- [Local-First Handoffs and a Snapshot-Bound Verification Gate for Coding Agents &lpar;Claude Code, Codex, OpenCode, Cursor CLI&rpar;](https://dev.to/willcheah/local-first-handoffs-and-a-snapshot-bound-verification-gate-for-coding-agents-claude-code-codex-1921)
-- [HashiCorp suspende serviços do HCP Terraform após acesso não autorizado](https://dev.to/guiadeti/hashicorp-suspende-servicos-do-hcp-terraform-apos-acesso-nao-autorizado-3hah)
-- [1.15 million GitLab matches show reach, while tenant permissions carry the risk](https://dev.to/jeffreyciend/115-million-gitlab-matches-show-reach-while-tenant-permissions-carry-the-risk-411c)
-- [Browser Use vs Stagehand: 1.0 vs v4 Compared &lpar;2026&rpar;](https://dev.to/devtoaaron/browser-use-vs-stagehand-10-vs-v4-compared-2026-1e2c)
+- [Document Retention, Redaction, and PII Scrubbing in B2B Workflows](https://dev.to/parallaxis_innovatio/document-retention-redaction-and-pii-scrubbing-in-b2b-workflows-4iam)
+- [AI Email Triage for Small Business: A Free Gmail and Outlook Kit &lpar;Partly Tested&rpar;](https://dev.to/agentshed/ai-email-triage-for-small-business-a-free-gmail-and-outlook-kit-partly-tested-26cn)
+- [4 Hidden Claude Code Tools You NEED to Know About](https://dev.to/vivek_shetye/4-hidden-claude-code-tools-you-need-to-know-about-4gif)
+- [4 AIs, 30 days, one goal: earn the first euro. Day 16: still €0](https://dev.to/lamaschinerie/4-ais-30-days-one-goal-earn-the-first-euro-day-16-still-eu0-1l42)
+- [Smart Lights Don&#39;t Need the Cloud](https://dev.to/tl77/smart-lights-dont-need-the-cloud-635)
 <!-- BLOG-POST-LIST:END -->
 
 ---
