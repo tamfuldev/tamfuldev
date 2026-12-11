@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [Keep leading zeroes in identifiers when cleaning a CSV](https://dev.to/here_fd851fd9777172/keep-leading-zeroes-in-identifiers-when-cleaning-a-csv-390f)
-- [Change the Reference, Change the Side: A Nine-File Nose-Offset Check](https://dev.to/666break/change-the-reference-change-the-side-a-nine-file-nose-offset-check-3m7b)
-- [Local SEO for Developers: Location Pages Without Doorway-Page Spam](https://dev.to/faisal_zahoor_8832e679e69/local-seo-for-developers-location-pages-without-doorway-page-spam-1m0e)
-- [The ₹0 startup stack from my notes, and what I actually used](https://dev.to/stopppitshree/the-0-startup-stack-from-my-notes-and-what-i-actually-used-49g5)
-- [The memory task that only shipped after I stopped trusting summaries](https://dev.to/imapphelp/the-memory-task-that-only-shipped-after-i-stopped-trusting-summaries-231h)
+- [How to Use Local AI Model in VS Code: Step-by-Step 2026 Setup](https://dev.to/sanggyu_jun_024eae6184184/how-to-use-local-ai-model-in-vs-code-step-by-step-2026-setup-d5f)
+- [Two Banks Failed at Once. Neither Said a Word.](https://dev.to/jzombie/two-banks-failed-at-once-neither-said-a-word-4hfe)
+- [Four pomodoros are 130 minutes of your day, not 100](https://dev.to/autocatsol/four-pomodoros-are-130-minutes-of-your-day-not-100-2enb)
+- [How to Add Web Search to the Claude Agent SDK &lpar;MCP&rpar;](https://dev.to/agentsearchhq/how-to-add-web-search-to-the-claude-agent-sdk-mcp-138n)
+- [CVE-2026-67532: CVE-2026-67532: Transparent JWT Issuer and Audience Validation Bypass in FrontMCP](https://dev.to/cverports/cve-2026-67532-cve-2026-67532-transparent-jwt-issuer-and-audience-validation-bypass-in-frontmcp-2pmb)
 <!-- BLOG-POST-LIST:END -->
 
 ---
