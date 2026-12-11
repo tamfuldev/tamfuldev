@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [Document Retention, Redaction, and PII Scrubbing in B2B Workflows](https://dev.to/parallaxis_innovatio/document-retention-redaction-and-pii-scrubbing-in-b2b-workflows-4iam)
-- [AI Email Triage for Small Business: A Free Gmail and Outlook Kit &lpar;Partly Tested&rpar;](https://dev.to/agentshed/ai-email-triage-for-small-business-a-free-gmail-and-outlook-kit-partly-tested-26cn)
-- [4 Hidden Claude Code Tools You NEED to Know About](https://dev.to/vivek_shetye/4-hidden-claude-code-tools-you-need-to-know-about-4gif)
-- [4 AIs, 30 days, one goal: earn the first euro. Day 16: still €0](https://dev.to/lamaschinerie/4-ais-30-days-one-goal-earn-the-first-euro-day-16-still-eu0-1l42)
-- [Smart Lights Don&#39;t Need the Cloud](https://dev.to/tl77/smart-lights-dont-need-the-cloud-635)
+- [Keep leading zeroes in identifiers when cleaning a CSV](https://dev.to/here_fd851fd9777172/keep-leading-zeroes-in-identifiers-when-cleaning-a-csv-390f)
+- [Change the Reference, Change the Side: A Nine-File Nose-Offset Check](https://dev.to/666break/change-the-reference-change-the-side-a-nine-file-nose-offset-check-3m7b)
+- [Local SEO for Developers: Location Pages Without Doorway-Page Spam](https://dev.to/faisal_zahoor_8832e679e69/local-seo-for-developers-location-pages-without-doorway-page-spam-1m0e)
+- [The ₹0 startup stack from my notes, and what I actually used](https://dev.to/stopppitshree/the-0-startup-stack-from-my-notes-and-what-i-actually-used-49g5)
+- [The memory task that only shipped after I stopped trusting summaries](https://dev.to/imapphelp/the-memory-task-that-only-shipped-after-i-stopped-trusting-summaries-231h)
 <!-- BLOG-POST-LIST:END -->
 
 ---
