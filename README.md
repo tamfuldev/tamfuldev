@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [How to Use Local AI Model in VS Code: Step-by-Step 2026 Setup](https://dev.to/sanggyu_jun_024eae6184184/how-to-use-local-ai-model-in-vs-code-step-by-step-2026-setup-d5f)
-- [Two Banks Failed at Once. Neither Said a Word.](https://dev.to/jzombie/two-banks-failed-at-once-neither-said-a-word-4hfe)
-- [Four pomodoros are 130 minutes of your day, not 100](https://dev.to/autocatsol/four-pomodoros-are-130-minutes-of-your-day-not-100-2enb)
-- [How to Add Web Search to the Claude Agent SDK &lpar;MCP&rpar;](https://dev.to/agentsearchhq/how-to-add-web-search-to-the-claude-agent-sdk-mcp-138n)
-- [CVE-2026-67532: CVE-2026-67532: Transparent JWT Issuer and Audience Validation Bypass in FrontMCP](https://dev.to/cverports/cve-2026-67532-cve-2026-67532-transparent-jwt-issuer-and-audience-validation-bypass-in-frontmcp-2pmb)
+- [&quot;How many characters is this?&quot; is a surprisingly hard question in Japanese](https://dev.to/myself_anon11_d15c1f310/how-many-characters-is-this-is-a-surprisingly-hard-question-in-japanese-490o)
+- [Make the agent use the existing Slider, not a restyled range input or a div track](https://dev.to/sherotree/make-the-agent-use-the-existing-slider-not-a-restyled-range-input-or-a-div-track-542e)
+- [QNX PathScope: Local Path-Namespace Analysis &amp; Conflict Detection for QNX Neutrino](https://dev.to/kiddsaut07/qnx-pathscope-local-path-namespace-analysis-conflict-detection-for-qnx-neutrino-55ag)
+- [Two Practical Options for Organizing Insurance Policy and Claims Documents](https://dev.to/rtykdj/two-practical-options-for-organizing-insurance-policy-and-claims-documents-geh)
+- [2 AI Tools for Organizing Insurance Policy and Claims Documents](https://dev.to/trhzfdx/2-ai-tools-for-organizing-insurance-policy-and-claims-documents-cl3)
 <!-- BLOG-POST-LIST:END -->
 
 ---
