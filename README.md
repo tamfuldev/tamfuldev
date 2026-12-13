@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [&quot;How many characters is this?&quot; is a surprisingly hard question in Japanese](https://dev.to/myself_anon11_d15c1f310/how-many-characters-is-this-is-a-surprisingly-hard-question-in-japanese-490o)
-- [Make the agent use the existing Slider, not a restyled range input or a div track](https://dev.to/sherotree/make-the-agent-use-the-existing-slider-not-a-restyled-range-input-or-a-div-track-542e)
-- [QNX PathScope: Local Path-Namespace Analysis &amp; Conflict Detection for QNX Neutrino](https://dev.to/kiddsaut07/qnx-pathscope-local-path-namespace-analysis-conflict-detection-for-qnx-neutrino-55ag)
-- [Two Practical Options for Organizing Insurance Policy and Claims Documents](https://dev.to/rtykdj/two-practical-options-for-organizing-insurance-policy-and-claims-documents-geh)
-- [2 AI Tools for Organizing Insurance Policy and Claims Documents](https://dev.to/trhzfdx/2-ai-tools-for-organizing-insurance-policy-and-claims-documents-cl3)
+- [Claude Duet leaves research preview: what it does and what it doesn&#39;t](https://dev.to/thirumalaivasangj3/claude-duet-leaves-research-preview-what-it-does-and-what-it-doesnt-135i)
+- [How I ship paid offline tools as a single HTML file &lpar;no backend, no accounts&rpar;](https://dev.to/payoncetools/how-i-ship-paid-offline-tools-as-a-single-html-file-no-backend-no-accounts-5d4g)
+- [Private Knowledge Agents &lpar;RAG&rpar; on Internal SOPs: Avoiding Hallucinations and Stale Citations](https://dev.to/keqi_wei_dcc627a1f2991fc4/private-knowledge-agents-rag-on-internal-sops-avoiding-hallucinations-and-stale-citations-1c13)
+- [How to Write Effective CLAUDE.md and AGENTS.md Files for AI Coding Agents &lpar;2026 Guide&rpar;](https://dev.to/techpulsedaily92/how-to-write-effective-claudemd-and-agentsmd-files-for-ai-coding-agents-2026-guide-5ddl)
+- [Startup Metrics Dashboard API: A Practical Guide to Compare Nightly Signals](https://dev.to/carterhughes6853/startup-metrics-dashboard-api-a-practical-guide-to-compare-nightly-signals-4jf5)
 <!-- BLOG-POST-LIST:END -->
 
 ---
