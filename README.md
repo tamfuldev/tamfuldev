@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [Claude Duet leaves research preview: what it does and what it doesn&#39;t](https://dev.to/thirumalaivasangj3/claude-duet-leaves-research-preview-what-it-does-and-what-it-doesnt-135i)
-- [How I ship paid offline tools as a single HTML file &lpar;no backend, no accounts&rpar;](https://dev.to/payoncetools/how-i-ship-paid-offline-tools-as-a-single-html-file-no-backend-no-accounts-5d4g)
-- [Private Knowledge Agents &lpar;RAG&rpar; on Internal SOPs: Avoiding Hallucinations and Stale Citations](https://dev.to/keqi_wei_dcc627a1f2991fc4/private-knowledge-agents-rag-on-internal-sops-avoiding-hallucinations-and-stale-citations-1c13)
-- [How to Write Effective CLAUDE.md and AGENTS.md Files for AI Coding Agents &lpar;2026 Guide&rpar;](https://dev.to/techpulsedaily92/how-to-write-effective-claudemd-and-agentsmd-files-for-ai-coding-agents-2026-guide-5ddl)
-- [Startup Metrics Dashboard API: A Practical Guide to Compare Nightly Signals](https://dev.to/carterhughes6853/startup-metrics-dashboard-api-a-practical-guide-to-compare-nightly-signals-4jf5)
+- [METR&#39;s 1.9x AI R&amp;D Finding: Audit the Missing Evidence](https://dev.to/mudassirworks/metrs-19x-ai-rd-finding-audit-the-missing-evidence-3imk)
+- [What happens to a two-Mac license when one Mac dies?](https://dev.to/dacryoserum/what-happens-to-a-two-mac-license-when-one-mac-dies-4n7o)
+- [Verifying AI without convenient readings: locking predictions, evaluation targets, and test oracles before seeing results](https://dev.to/aws-builders/verifying-ai-without-convenient-readings-locking-predictions-evaluation-targets-and-test-oracles-iol)
+- [𝗬𝗼𝘂 𝗗𝗼𝗻&#39;𝘁 𝗡𝗲𝗲𝗱 𝘁𝗼 𝗟𝗲𝗮𝗿𝗻 𝗘𝘃𝗲𝗿𝘆 𝗧𝗲𝗰𝗵𝗻𝗼𝗹𝗼𝗴𝘆. 𝗬𝗼𝘂 𝗡𝗲𝗲𝗱 𝘁𝗼 𝗠𝗮𝘀𝘁𝗲𝗿 𝗢𝗻𝗲 𝗗𝗶𝗿𝗲𝗰𝘁𝗶𝗼𝗻.](https://dev.to/rithish_abinav_3ee1972297/--3325)
+- [MIME Threading in Python: Why Your Cold Email Replies Are Getting Lost](https://dev.to/dev8888/mime-threading-in-python-why-your-cold-email-replies-are-getting-lost-129f)
 <!-- BLOG-POST-LIST:END -->
 
 ---
