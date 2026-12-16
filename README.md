@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [How to Reconcile Parking Records After a Network Outage](https://dev.to/fastbee_f2f02dbd9fa604d19/how-to-reconcile-parking-records-after-a-network-outage-437p)
-- [Find the PID of a Running Command with ps](https://dev.to/labex/find-the-pid-of-a-running-command-with-ps-497i)
-- [Sharing your second monitor? Check what its taskbar shows first &lpar;Windows 11&rpar;](https://dev.to/madobecraft/sharing-your-second-monitor-check-what-its-taskbar-shows-first-windows-11-3fgm)
-- [The GPU Landlords: Who Gets Rich Renting Out the Machines Behind Your Prompts](https://dev.to/faraz_farhan_83ed23a154a2/the-gpu-landlords-who-gets-rich-renting-out-the-machines-behind-your-prompts-1oig)
-- [Why my documenter agent starts from the diff, then checks its own draft](https://dev.to/shubham399/why-my-documenter-agent-starts-from-the-diff-then-checks-its-own-draft-3pbm)
+- [Making Firecracker deterministic](https://dev.to/triggerdotdev/making-firecracker-deterministic-58fn)
+- [Before you add an index to MySQL, check these three things](https://dev.to/mehmetakar/before-you-add-an-index-to-mysql-check-these-three-things-1bf1)
+- [Fired from my first job in tech &lpar;and other things I&#39;ve been too scared to talk about&rpar;](https://dev.to/dale_orders/fired-from-my-first-job-in-tech-and-other-things-ive-been-too-scared-to-talk-about-1pi6)
+- [Monorepo code review: how to set different rules per folder](https://dev.to/ed_dfreitas/monorepo-code-review-how-to-set-different-rules-per-folder-45el)
+- [Hindsight: Agent Memory That Learns, Not Just Recalls](https://dev.to/noor4tech/hindsight-agent-memory-that-learns-not-just-recalls-12b7)
 <!-- BLOG-POST-LIST:END -->
 
 ---
