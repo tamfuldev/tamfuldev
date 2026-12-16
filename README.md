@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [Making Firecracker deterministic](https://dev.to/triggerdotdev/making-firecracker-deterministic-58fn)
-- [Before you add an index to MySQL, check these three things](https://dev.to/mehmetakar/before-you-add-an-index-to-mysql-check-these-three-things-1bf1)
-- [Fired from my first job in tech &lpar;and other things I&#39;ve been too scared to talk about&rpar;](https://dev.to/dale_orders/fired-from-my-first-job-in-tech-and-other-things-ive-been-too-scared-to-talk-about-1pi6)
-- [Monorepo code review: how to set different rules per folder](https://dev.to/ed_dfreitas/monorepo-code-review-how-to-set-different-rules-per-folder-45el)
-- [Hindsight: Agent Memory That Learns, Not Just Recalls](https://dev.to/noor4tech/hindsight-agent-memory-that-learns-not-just-recalls-12b7)
+- [AI Can Copy My Style. It Can&#39;t Design for Me.](https://dev.to/lexxmodelo/ai-can-copy-my-style-it-cant-design-for-me-pei)
+- [I ran 24 questions through a 4-AI panel &lpar;Synero&rpar; and scored all 96 answers. The agreement score was a useful warning light.](https://dev.to/sitecraftplaybook/i-ran-24-questions-through-a-4-ai-panel-synero-and-scored-all-96-answers-the-agreement-score-was-2e7i)
+- [Your Forgotten Subdomain Is the AI Attacker&#39;s Way In](https://dev.to/robust_true_try/your-forgotten-subdomain-is-the-ai-attackers-way-in-4jo5)
+- [Dynatrace Synthetic Recorder, private locations and MFA: advanced synthetic monitoring](https://dev.to/spanobserver/dynatrace-synthetic-recorder-private-locations-and-mfa-advanced-synthetic-monitoring-3kgo)
+- [Amazon S3 explicado: buckets, objetos y privado por defecto](https://dev.to/ranshell_dev/amazon-s3-explicado-buckets-objetos-y-privado-por-defecto-240c)
 <!-- BLOG-POST-LIST:END -->
 
 ---
