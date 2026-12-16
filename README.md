@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [A 1,500W space heater does not use 1.5 kWh every hour — the thermostat decides](https://dev.to/kilonest/a-1500w-space-heater-does-not-use-15-kwh-every-hour-the-thermostat-decides-1em0)
-- [Rebuilding a tokenizer for 7 Indian languages: 37.5% fewer tokens in a 1.57B model](https://dev.to/varundaiya/rebuilding-a-tokenizer-for-7-indian-languages-375-fewer-tokens-in-a-157b-model-4kml)
-- [Run LinkedIn outreach from Claude Code: a practical MCP workflow with approval gates](https://dev.to/arslannasir/run-linkedin-outreach-from-claude-code-a-practical-mcp-workflow-with-approval-gates-3gfd)
-- [The file renamed successfully. Why did my Rust app still freeze?](https://dev.to/masihmoafi/the-file-renamed-successfully-why-did-my-rust-app-still-freeze-2meh)
-- [How I Built My Developer Portfolio &lpar;and What I&#39;d Change About It&rpar;](https://dev.to/kartiksabale/how-i-built-my-developer-portfolio-and-what-id-change-about-it-123d)
+- [How to Reconcile Parking Records After a Network Outage](https://dev.to/fastbee_f2f02dbd9fa604d19/how-to-reconcile-parking-records-after-a-network-outage-437p)
+- [Find the PID of a Running Command with ps](https://dev.to/labex/find-the-pid-of-a-running-command-with-ps-497i)
+- [Sharing your second monitor? Check what its taskbar shows first &lpar;Windows 11&rpar;](https://dev.to/madobecraft/sharing-your-second-monitor-check-what-its-taskbar-shows-first-windows-11-3fgm)
+- [The GPU Landlords: Who Gets Rich Renting Out the Machines Behind Your Prompts](https://dev.to/faraz_farhan_83ed23a154a2/the-gpu-landlords-who-gets-rich-renting-out-the-machines-behind-your-prompts-1oig)
+- [Why my documenter agent starts from the diff, then checks its own draft](https://dev.to/shubham399/why-my-documenter-agent-starts-from-the-diff-then-checks-its-own-draft-3pbm)
 <!-- BLOG-POST-LIST:END -->
 
 ---
