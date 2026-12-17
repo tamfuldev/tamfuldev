@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [AI Can Copy My Style. It Can&#39;t Design for Me.](https://dev.to/lexxmodelo/ai-can-copy-my-style-it-cant-design-for-me-pei)
-- [I ran 24 questions through a 4-AI panel &lpar;Synero&rpar; and scored all 96 answers. The agreement score was a useful warning light.](https://dev.to/sitecraftplaybook/i-ran-24-questions-through-a-4-ai-panel-synero-and-scored-all-96-answers-the-agreement-score-was-2e7i)
-- [Your Forgotten Subdomain Is the AI Attacker&#39;s Way In](https://dev.to/robust_true_try/your-forgotten-subdomain-is-the-ai-attackers-way-in-4jo5)
-- [Dynatrace Synthetic Recorder, private locations and MFA: advanced synthetic monitoring](https://dev.to/spanobserver/dynatrace-synthetic-recorder-private-locations-and-mfa-advanced-synthetic-monitoring-3kgo)
-- [Amazon S3 explicado: buckets, objetos y privado por defecto](https://dev.to/ranshell_dev/amazon-s3-explicado-buckets-objetos-y-privado-por-defecto-240c)
+- [Your CI security gate is probably optional: six ways a pull request gets past it](https://dev.to/manhminno/your-ci-security-gate-is-probably-optional-six-ways-a-pull-request-gets-past-it-37km)
+- [One emoji, two UTF-16 code units: what JavaScript actually counts](https://dev.to/shipstackai/one-emoji-two-utf-16-code-units-what-javascript-actually-counts-3nl5)
+- [A daily task in your bot: cron, time zones, and the day it runs at the wrong hour](https://dev.to/mamalubitlal/a-daily-task-in-your-bot-cron-time-zones-and-the-day-it-runs-at-the-wrong-hour-49j9)
+- [Xanadu Launches PennyLane 2.0 for Fault Tolerant Computing](https://dev.to/vpodk/xanadu-launches-pennylane-20-for-fault-tolerant-computing-44j6)
+- [3,400 attacks, 0 breaches: a security checklist from a tiny UK plugin and app studio](https://dev.to/ognexus/3400-attacks-0-breaches-a-security-checklist-from-a-tiny-uk-plugin-and-app-studio-3epn)
 <!-- BLOG-POST-LIST:END -->
 
 ---
