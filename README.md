@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [Your CI security gate is probably optional: six ways a pull request gets past it](https://dev.to/manhminno/your-ci-security-gate-is-probably-optional-six-ways-a-pull-request-gets-past-it-37km)
-- [One emoji, two UTF-16 code units: what JavaScript actually counts](https://dev.to/shipstackai/one-emoji-two-utf-16-code-units-what-javascript-actually-counts-3nl5)
-- [A daily task in your bot: cron, time zones, and the day it runs at the wrong hour](https://dev.to/mamalubitlal/a-daily-task-in-your-bot-cron-time-zones-and-the-day-it-runs-at-the-wrong-hour-49j9)
-- [Xanadu Launches PennyLane 2.0 for Fault Tolerant Computing](https://dev.to/vpodk/xanadu-launches-pennylane-20-for-fault-tolerant-computing-44j6)
-- [3,400 attacks, 0 breaches: a security checklist from a tiny UK plugin and app studio](https://dev.to/ognexus/3400-attacks-0-breaches-a-security-checklist-from-a-tiny-uk-plugin-and-app-studio-3epn)
+- [vercel-composition-patterns in Claude Code: what replaces your boolean props, and which lines need React 19](https://dev.to/skillselion/vercel-composition-patterns-in-claude-code-what-replaces-your-boolean-props-and-which-lines-need-46c3)
+- [Sunshine and Moonlight: repurposing older computers as Linux thin clients](https://dev.to/tobagin/sunshine-and-moonlight-repurposing-older-computers-as-linux-thin-clients-36pd)
+- [Running a chat model on your own PC, step by step](https://dev.to/amarbaro/running-a-chat-model-on-your-own-pc-step-by-step-2h04)
+- [Parsing bank statement amounts in Excel: a regex-free approach](https://dev.to/bankstatementscan/parsing-bank-statement-amounts-in-excel-a-regex-free-approach-1po0)
+- [The second question is where discovery happens](https://dev.to/diriai/the-second-question-is-where-discovery-happens-14no)
 <!-- BLOG-POST-LIST:END -->
 
 ---
