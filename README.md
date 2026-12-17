@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [Activation Works Locally, Fails at the Client: Four Environment Differences](https://dev.to/mylicensekeys/activation-works-locally-fails-at-the-client-four-environment-differences-5497)
-- [Passkeys en 2026: la guía práctica para dejar atrás las contraseñas en tu sitio web](https://dev.to/henryramireztech/passkeys-en-2026-la-guia-practica-para-dejar-atras-las-contrasenas-en-tu-sitio-web-113p)
-- [115M users, 6 months metadata: Windscribe exits Canada](https://dev.to/frankchu/115m-users-6-months-metadata-windscribe-exits-canada-49ea)
-- [Extension Method in C#](https://dev.to/arun_gupta_47/extension-method-in-c-1234)
-- [The Regex That Froze My Browser Tab: Catastrophic Backtracking, Measured](https://dev.to/toolenix/the-regex-that-froze-my-browser-tab-catastrophic-backtracking-measured-3ole)
+- [Building ArchiveHub &lpar;Part 16&rpar;: How Many Hours Did We Take vs. Instagram, X, Facebook, Reddit &amp; Threads?](https://dev.to/hrlpavan/building-archivehub-part-16-how-many-hours-did-we-take-vs-instagram-x-facebook-reddit--42mi)
+- [Beyond Price: How I Built AFTERMARKET as a Solo Founder](https://dev.to/wflores9/beyond-price-how-i-built-aftermarket-as-a-solo-founder-39em)
+- [Bring Your Own Connector: Custom Components Across ByteChef Embedded](https://dev.to/bytechef/bring-your-own-connector-custom-components-across-bytechef-embedded-53i4)
+- [Debugging Sentinel Volt with Sentry Agent Tracing](https://dev.to/eddiebax88/debugging-sentinel-volt-with-sentry-agent-tracing-515j)
+- [Ledger Hold — an AI agent that never approves its own work](https://dev.to/minkyuthebuilder/ledger-hold-an-ai-agent-that-never-approves-its-own-work-f35)
 <!-- BLOG-POST-LIST:END -->
 
 ---
