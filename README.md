@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [What Exactly-Once Execution Really Means in a Trading System](https://dev.to/serge_ger/what-exactly-once-execution-really-means-in-a-trading-system-6f6)
-- [Jan 1, 2027 U.S. Energy Code Deadlines: FL 9th Ed., LA 2024 IECC &amp; DC 2024 COMcheck in TypeScript](https://dev.to/clearload/jan-1-2027-us-energy-code-deadlines-fl-9th-ed-la-2024-iecc-dc-2024-comcheck-in-typescript-3f95)
-- [Your Internal AI Search Knows More Than Your Employees Should: Document Permissions, Vector Indexes and the Quiet Leak in Enterprise RAG](https://dev.to/arknetdigital/your-internal-ai-search-knows-more-than-your-employees-should-document-permissions-vector-indexes-240n)
-- [Handling Underpaid, Overpaid and Late Crypto Payments in Your Billing System](https://dev.to/billions_works_inc/handling-underpaid-overpaid-and-late-crypto-payments-in-your-billing-system-53a5)
-- [Telegram bot: how to get a phone number with request_contact](https://dev.to/mamalubitlal/telegram-bot-how-to-get-a-phone-number-with-requestcontact-3ci1)
+- [JavaScript vs Python: 12 Differences That Trip Up Developers](https://dev.to/byte_tips_dev/javascript-vs-python-12-differences-that-trip-up-developers-406f)
+- [Zero Trust Between Services: mTLS and Policy Requirements &lpar;2026&rpar;](https://dev.to/noahcontrolplane/zero-trust-between-services-mtls-and-policy-requirements-2026-461)
+- [How to Run Parallel Coding Agents Without Merge Collisions or Wasted Judge Tokens](https://dev.to/yanisyk/how-to-run-parallel-coding-agents-without-merge-collisions-or-wasted-judge-tokens-3hmm)
+- [Go SaaS Account Consent Preferences: Revoke Users with Server Ownership Checks](https://dev.to/cianwinslow371/go-saas-account-consent-preferences-revoke-users-with-server-ownership-checks-3g4)
+- [Dev Opportunity Radar #30: $100K AWS Amplify Competition, Shopify Dev Degree, and AAIF Ambassador Program](https://dev.to/devengers/dev-opportunity-radar-30-100k-aws-amplify-competition-shopify-dev-degree-and-aaif-ambassador-59d7)
 <!-- BLOG-POST-LIST:END -->
 
 ---
