@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [pytest monkeypatch.delenv Restored the Variable I Was Cleaning Up](https://dev.to/hexisteme/pytest-monkeypatchdelenv-restored-the-variable-i-was-cleaning-up-3la2)
-- [Magento Says In Stock. The Shipment Cannot Be Made. Check Your Sources.](https://dev.to/getdropflow/magento-says-in-stock-the-shipment-cannot-be-made-check-your-sources-555f)
-- [Nothing in Your Code Changed. So Why Is Your Agent Acting Differently?](https://dev.to/vivekdaily_1122/nothing-in-your-code-changed-so-why-is-your-agent-acting-differently-1ia7)
-- [SaaS Consent Preferences in Go: Account Settings Ownership Checks Explained](https://dev.to/oskarholm4968/saas-consent-preferences-in-go-account-settings-ownership-checks-explained-4mb2)
-- [31 N+1 fixes in 30 open-source Python projects: what kept repeating](https://dev.to/maciejziel/31-n1-fixes-in-30-open-source-python-projects-what-kept-repeating-dl6)
+- [The Client Who Pays in 90 Days and the Freelancer Who Uses AI to Survive It](https://dev.to/faraz_farhan_83ed23a154a2/the-client-who-pays-in-90-days-and-the-freelancer-who-uses-ai-to-survive-it-46bk)
+- [Fine-tuning sixteen times quicker with cache tricks](https://dev.to/olaughter/fine-tuning-sixteen-times-quicker-with-cache-tricks-47n3)
+- [Validar una patente argentina: siete formatos, y por qué no alcanza con un regex permisivo](https://dev.to/multita/validar-una-patente-argentina-siete-formatos-y-por-que-no-alcanza-con-un-regex-permisivo-16ni)
+- [Building a DevSecOps Pipeline That Catches Problems Early](https://dev.to/nasirhayat_dev/building-a-devsecops-pipeline-that-catches-problems-early-4kl)
+- [I Stole a Depositor&#39;s Entire Deposit With 1 Wei — and Slither&#39;s 5 Findings Missed It](https://dev.to/rdin777/i-stole-a-depositors-entire-deposit-with-1-wei-and-slithers-5-findings-missed-it-11nc)
 <!-- BLOG-POST-LIST:END -->
 
 ---
