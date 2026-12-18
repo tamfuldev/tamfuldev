@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [The Client Who Pays in 90 Days and the Freelancer Who Uses AI to Survive It](https://dev.to/faraz_farhan_83ed23a154a2/the-client-who-pays-in-90-days-and-the-freelancer-who-uses-ai-to-survive-it-46bk)
-- [Fine-tuning sixteen times quicker with cache tricks](https://dev.to/olaughter/fine-tuning-sixteen-times-quicker-with-cache-tricks-47n3)
-- [Validar una patente argentina: siete formatos, y por qué no alcanza con un regex permisivo](https://dev.to/multita/validar-una-patente-argentina-siete-formatos-y-por-que-no-alcanza-con-un-regex-permisivo-16ni)
-- [Building a DevSecOps Pipeline That Catches Problems Early](https://dev.to/nasirhayat_dev/building-a-devsecops-pipeline-that-catches-problems-early-4kl)
-- [I Stole a Depositor&#39;s Entire Deposit With 1 Wei — and Slither&#39;s 5 Findings Missed It](https://dev.to/rdin777/i-stole-a-depositors-entire-deposit-with-1-wei-and-slithers-5-findings-missed-it-11nc)
+- [What Exactly-Once Execution Really Means in a Trading System](https://dev.to/serge_ger/what-exactly-once-execution-really-means-in-a-trading-system-6f6)
+- [Jan 1, 2027 U.S. Energy Code Deadlines: FL 9th Ed., LA 2024 IECC &amp; DC 2024 COMcheck in TypeScript](https://dev.to/clearload/jan-1-2027-us-energy-code-deadlines-fl-9th-ed-la-2024-iecc-dc-2024-comcheck-in-typescript-3f95)
+- [Your Internal AI Search Knows More Than Your Employees Should: Document Permissions, Vector Indexes and the Quiet Leak in Enterprise RAG](https://dev.to/arknetdigital/your-internal-ai-search-knows-more-than-your-employees-should-document-permissions-vector-indexes-240n)
+- [Handling Underpaid, Overpaid and Late Crypto Payments in Your Billing System](https://dev.to/billions_works_inc/handling-underpaid-overpaid-and-late-crypto-payments-in-your-billing-system-53a5)
+- [Telegram bot: how to get a phone number with request_contact](https://dev.to/mamalubitlal/telegram-bot-how-to-get-a-phone-number-with-requestcontact-3ci1)
 <!-- BLOG-POST-LIST:END -->
 
 ---
