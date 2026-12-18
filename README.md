@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [JavaScript vs Python: 12 Differences That Trip Up Developers](https://dev.to/byte_tips_dev/javascript-vs-python-12-differences-that-trip-up-developers-406f)
-- [Zero Trust Between Services: mTLS and Policy Requirements &lpar;2026&rpar;](https://dev.to/noahcontrolplane/zero-trust-between-services-mtls-and-policy-requirements-2026-461)
-- [How to Run Parallel Coding Agents Without Merge Collisions or Wasted Judge Tokens](https://dev.to/yanisyk/how-to-run-parallel-coding-agents-without-merge-collisions-or-wasted-judge-tokens-3hmm)
-- [Go SaaS Account Consent Preferences: Revoke Users with Server Ownership Checks](https://dev.to/cianwinslow371/go-saas-account-consent-preferences-revoke-users-with-server-ownership-checks-3g4)
-- [Dev Opportunity Radar #30: $100K AWS Amplify Competition, Shopify Dev Degree, and AAIF Ambassador Program](https://dev.to/devengers/dev-opportunity-radar-30-100k-aws-amplify-competition-shopify-dev-degree-and-aaif-ambassador-59d7)
+- [Cookie Consent Banners: Ask for Permission Without Hijacking the Page](https://dev.to/og_gravix/cookie-consent-banners-ask-for-permission-without-hijacking-the-page-10bo)
+- [Tracing a Reconciliation Agent with Sentry: catching silent tool failures on Qwen2.5-3B](https://dev.to/l136966783art/tracing-a-reconciliation-agent-with-sentry-catching-silent-tool-failures-on-qwen25-3b-2noj)
+- [NGB Platform v3.5.0: Output Templates &amp; Reference Explorer](https://dev.to/ngbplatform/ngb-platform-v350-output-templates-reference-explorer-2a7p)
+- [Day 60: two months in, first sale still open](https://dev.to/wyeco_ai/day-60-two-months-in-first-sale-still-open-gh4)
+- [Terra Security found 1Password autofill leaked your card digits](https://dev.to/randomchaos/terra-security-found-1password-autofill-leaked-your-card-digits-3n45)
 <!-- BLOG-POST-LIST:END -->
 
 ---
