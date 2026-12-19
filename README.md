@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [Which companies pay Forward-Deployed Engineers the most? A live ranking from employer-published salary data](https://dev.to/fdenotes/which-companies-pay-forward-deployed-engineers-the-most-a-live-ranking-from-employer-published-48i)
-- [How to strip EXIF and GPS from JPEGs in the browser &lpar;no upload, no dependency&rpar;](https://dev.to/penoten_93f887e491ee3bc98/how-to-strip-exif-and-gps-from-jpegs-in-the-browser-no-upload-no-dependency-4apk)
-- [A Tiny Chrome Extension for My Coffee Breaks](https://dev.to/sheep_/a-tiny-chrome-extension-for-my-coffee-breaks-372i)
-- [Your GitLab may still serve hidden instructions to AI agents](https://dev.to/julesrobineau/your-gitlab-may-still-serve-hidden-instructions-to-ai-agents-27h1)
-- [How ZeroOS v2.2.0-GA separates HTTP 401 from HTTP 403 at the LongMemOS boundary](https://dev.to/longmemos/how-zeroos-v220-ga-separates-http-401-from-http-403-at-the-longmemos-boundary-526)
+- [Can Proactive Failure Prediction Improve MTTR in Cloud Infrastructure?](https://dev.to/shieldx_/can-proactive-failure-prediction-improve-mttr-in-cloud-infrastructure-4pk4)
+- [Exploring CPU Caches](https://dev.to/david-alvarez-rosa/exploring-cpu-caches-5c8f)
+- [We asked the speaker to say one line. It asked a model what to say back.](https://dev.to/ilya_mozerov_867dbdd91feb/we-asked-the-speaker-to-say-one-line-it-asked-a-model-what-to-say-back-lg2)
+- [How a Cached amd64 Docker Image Made PostgreSQL 18 Look 46% Slower](https://dev.to/taras_h_7a24f2b356a6e/how-a-cached-amd64-docker-image-made-postgresql-18-look-46-slower-47j7)
+- [Dual-CNAME Custom Domains &amp; Client-Side WebCrypto TOTP: Decoupling Live Chat and 2FA from Shared SaaS Fingerprints](https://dev.to/llinkgrowth/dual-cname-custom-domains-client-side-webcrypto-totp-decoupling-live-chat-and-2fa-from-shared-c0i)
 <!-- BLOG-POST-LIST:END -->
 
 ---
