@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [In-App Announcement Banners: Say It Once, Then Get Out of the Way](https://dev.to/og_gravix/in-app-announcement-banners-say-it-once-then-get-out-of-the-way-4eje)
-- [MonkeyAI Offboarding: Separate Direct Grants From Group Grants](https://dev.to/appjs_3979/monkeyai-offboarding-separate-direct-grants-from-group-grants-5fm0)
-- [A Team Model Rollout Sign-Off: Three Evidence Rows, Not a Guess](https://dev.to/bytepro_1774/a-team-model-rollout-sign-off-three-evidence-rows-not-a-guess-29a5)
-- [Project Management Careers Need Structure, Experience and Change Skills](https://dev.to/springlio/project-management-careers-need-structure-experience-and-change-skills-1ki)
-- [A Missing-Model Ticket: Record Evidence, Not an Access Verdict](https://dev.to/devlab_1905/a-missing-model-ticket-record-evidence-not-an-access-verdict-387k)
+- [Which companies pay Forward-Deployed Engineers the most? A live ranking from employer-published salary data](https://dev.to/fdenotes/which-companies-pay-forward-deployed-engineers-the-most-a-live-ranking-from-employer-published-48i)
+- [How to strip EXIF and GPS from JPEGs in the browser &lpar;no upload, no dependency&rpar;](https://dev.to/penoten_93f887e491ee3bc98/how-to-strip-exif-and-gps-from-jpegs-in-the-browser-no-upload-no-dependency-4apk)
+- [A Tiny Chrome Extension for My Coffee Breaks](https://dev.to/sheep_/a-tiny-chrome-extension-for-my-coffee-breaks-372i)
+- [Your GitLab may still serve hidden instructions to AI agents](https://dev.to/julesrobineau/your-gitlab-may-still-serve-hidden-instructions-to-ai-agents-27h1)
+- [How ZeroOS v2.2.0-GA separates HTTP 401 from HTTP 403 at the LongMemOS boundary](https://dev.to/longmemos/how-zeroos-v220-ga-separates-http-401-from-http-403-at-the-longmemos-boundary-526)
 <!-- BLOG-POST-LIST:END -->
 
 ---
