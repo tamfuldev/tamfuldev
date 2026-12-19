@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [Can Proactive Failure Prediction Improve MTTR in Cloud Infrastructure?](https://dev.to/shieldx_/can-proactive-failure-prediction-improve-mttr-in-cloud-infrastructure-4pk4)
-- [Exploring CPU Caches](https://dev.to/david-alvarez-rosa/exploring-cpu-caches-5c8f)
-- [We asked the speaker to say one line. It asked a model what to say back.](https://dev.to/ilya_mozerov_867dbdd91feb/we-asked-the-speaker-to-say-one-line-it-asked-a-model-what-to-say-back-lg2)
-- [How a Cached amd64 Docker Image Made PostgreSQL 18 Look 46% Slower](https://dev.to/taras_h_7a24f2b356a6e/how-a-cached-amd64-docker-image-made-postgresql-18-look-46-slower-47j7)
-- [Dual-CNAME Custom Domains &amp; Client-Side WebCrypto TOTP: Decoupling Live Chat and 2FA from Shared SaaS Fingerprints](https://dev.to/llinkgrowth/dual-cname-custom-domains-client-side-webcrypto-totp-decoupling-live-chat-and-2fa-from-shared-c0i)
+- [OpsPilot AI: The Incident Response Agent That Remembers Every Outage](https://dev.to/pawan_kumar_grandhi/opspilot-ai-the-incident-response-agent-that-remembers-every-outage-3l4c)
+- [How I Kept Incident Agents Fast With Hindsight](https://dev.to/bilvadheeraj/how-i-kept-incident-agents-fast-with-hindsight-1p4m)
+- [Building FounderForge AI: How Persistent Hindsight Memory Turns Stateless Coding Bots into a Startup Technical Co-Founder](https://dev.to/vuppu_adithyakumar_f4f0b/building-founderforge-ai-how-persistent-hindsight-memory-turns-stateless-coding-bots-into-a-239n)
+- [I Gave Incident Analysis a Memory Layer with Hindsight](https://dev.to/fouzi_shaik/i-gave-incident-analysis-a-memory-layer-with-hindsight-377h)
+- [Lecture 7: Slurm versus Kubernetes for Supercomputing](https://dev.to/suresh_kumar_de3920bedd1c/lecture-7-slurm-versus-kubernetes-for-supercomputing-4pd0)
 <!-- BLOG-POST-LIST:END -->
 
 ---
