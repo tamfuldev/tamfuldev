@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [How to resize screenshots for the App Store](https://dev.to/keymaker_technologies/how-to-resize-screenshots-for-the-app-store-86d)
-- [Reading Operational Statistics for Background Work Queues in Worker Workflows](https://dev.to/apexz69/reading-operational-statistics-for-background-work-queues-in-worker-workflows-8b1)
-- [App Store screenshot examples: what charts show](https://dev.to/keymaker_technologies/app-store-screenshot-examples-what-charts-show-1i4a)
-- [I built Mitten Metal — a free, open-source Michigan cat &amp; scrap price board + parts lister](https://dev.to/auto_pimp/i-built-mitten-metal-a-free-open-source-michigan-cat-scrap-price-board-parts-lister-3n0p)
-- [Represent schedule expiry separately from player connectivity](https://dev.to/extraprobytrustfall/represent-schedule-expiry-separately-from-player-connectivity-2ngb)
+- [iPhone 18 Pro: What a Variable Aperture Camera Actually Changes](https://dev.to/louhmi_was_lost/iphone-18-pro-what-a-variable-aperture-camera-actually-changes-1g2l)
+- [GPT-6.2 Astra and Sol: OpenAI Cuts the Price of Frontier Work](https://dev.to/louhmi_was_lost/gpt-62-astra-and-sol-openai-cuts-the-price-of-frontier-work-4kd)
+- [What a 1,000,000-Token Context Window Actually Buys You](https://dev.to/louhmi_was_lost/what-a-1000000-token-context-window-actually-buys-you-3oop)
+- [Designing an opt-out that customers actually use](https://dev.to/mohamedfares/designing-an-opt-out-that-customers-actually-use-2bj6)
+- [Prompt Caching Economics: Why the Same Prompt Costs $8 or $0.20](https://dev.to/louhmi_was_lost/prompt-caching-economics-why-the-same-prompt-costs-8-or-020-428o)
 <!-- BLOG-POST-LIST:END -->
 
 ---
