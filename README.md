@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [OpsPilot AI: The Incident Response Agent That Remembers Every Outage](https://dev.to/pawan_kumar_grandhi/opspilot-ai-the-incident-response-agent-that-remembers-every-outage-3l4c)
-- [How I Kept Incident Agents Fast With Hindsight](https://dev.to/bilvadheeraj/how-i-kept-incident-agents-fast-with-hindsight-1p4m)
-- [Building FounderForge AI: How Persistent Hindsight Memory Turns Stateless Coding Bots into a Startup Technical Co-Founder](https://dev.to/vuppu_adithyakumar_f4f0b/building-founderforge-ai-how-persistent-hindsight-memory-turns-stateless-coding-bots-into-a-239n)
-- [I Gave Incident Analysis a Memory Layer with Hindsight](https://dev.to/fouzi_shaik/i-gave-incident-analysis-a-memory-layer-with-hindsight-377h)
-- [Lecture 7: Slurm versus Kubernetes for Supercomputing](https://dev.to/suresh_kumar_de3920bedd1c/lecture-7-slurm-versus-kubernetes-for-supercomputing-4pd0)
+- [How to resize screenshots for the App Store](https://dev.to/keymaker_technologies/how-to-resize-screenshots-for-the-app-store-86d)
+- [Reading Operational Statistics for Background Work Queues in Worker Workflows](https://dev.to/apexz69/reading-operational-statistics-for-background-work-queues-in-worker-workflows-8b1)
+- [App Store screenshot examples: what charts show](https://dev.to/keymaker_technologies/app-store-screenshot-examples-what-charts-show-1i4a)
+- [I built Mitten Metal — a free, open-source Michigan cat &amp; scrap price board + parts lister](https://dev.to/auto_pimp/i-built-mitten-metal-a-free-open-source-michigan-cat-scrap-price-board-parts-lister-3n0p)
+- [Represent schedule expiry separately from player connectivity](https://dev.to/extraprobytrustfall/represent-schedule-expiry-separately-from-player-connectivity-2ngb)
 <!-- BLOG-POST-LIST:END -->
 
 ---
