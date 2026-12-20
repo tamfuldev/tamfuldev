@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [Modeling NBA Schedule Variance &amp; Roster Synergy Thresholds in an 82-Game Browser Simulator](https://dev.to/manny_raven/modeling-nba-schedule-variance-roster-synergy-thresholds-in-an-82-game-browser-simulator-obe)
-- [Created Member and Granted Model Are Separate Onboarding Steps](https://dev.to/elenaweber754/created-member-and-granted-model-are-separate-onboarding-steps-539)
-- [What broke when we tested 8 AI text-replacement edits &lpar;and how we built a zero-upload browser text eraser&rpar;](https://dev.to/sophia_song/what-broke-when-we-tested-8-ai-text-replacement-edits-and-how-we-built-a-zero-upload-browser-text-5b0j)
-- [Splitting Duo Matching PFPs &amp; Transparent Circle Crops Locally with HTML5 Canvas](https://dev.to/manny_raven/splitting-duo-matching-pfps-transparent-circle-crops-locally-with-html5-canvas-37j3)
-- [Preventing LLM Hallucinations on Sacred Texts: Citation-Locked Classical Commentary &amp; Offline 604-Page Mushaf Architecture](https://dev.to/francisleevm/preventing-llm-hallucinations-on-sacred-texts-citation-locked-classical-commentary-offline-4maa)
+- [Sharing Project Memory Between ChatGPT and Grok Build with Remote MCP](https://dev.to/bharathkumarsaravanan/sharing-project-memory-between-chatgpt-and-grok-build-with-remote-mcp-1o7b)
+- [Onboarding external IT engineers into an existing codebase in week one: a practical checklist](https://dev.to/itproposal/onboarding-external-it-engineers-into-an-existing-codebase-in-week-one-a-practical-checklist-2i7c)
+- [My Journey from Prompting to Digital Blueprint](https://dev.to/mapmyappai/my-journey-from-prompting-to-digital-blueprint-4c1m)
+- [Introducing frame-portal: Move Live Svelte 5 Components Across Iframe Seams](https://dev.to/marivessence/introducing-frame-portal-move-live-svelte-5-components-across-iframe-seams-2454)
+- [Seven gifts, four players and 1,920 ways to test a co-op payout](https://dev.to/mechafrontier/seven-gifts-four-players-and-1920-ways-to-test-a-co-op-payout-1o8e)
 <!-- BLOG-POST-LIST:END -->
 
 ---
