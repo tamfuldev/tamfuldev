@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [Out of quota by Wednesday](https://dev.to/phpboyscout/out-of-quota-by-wednesday-1p8b)
-- [We need three counts from real Stripe payout exports](https://dev.to/slime_scout/we-need-three-counts-from-real-stripe-payout-exports-4kaa)
-- [What learning rate and warmup should you use to fine-tune an LLM?](https://dev.to/viswaretas_kotra/what-learning-rate-and-warmup-should-you-use-to-fine-tune-an-llm-47c8)
-- [PNPM Workspaces: The Monorepo Setup You Wish You Had From Day One](https://dev.to/codewithrajat/pnpm-workspaces-the-monorepo-setup-you-wish-you-had-from-day-one-5910)
-- [Prism Coder&#39;s HTTP Bridge Exposed MCP Memory Tools Without Authentication](https://dev.to/johnettwawers/prism-coders-http-bridge-exposed-mcp-memory-tools-without-authentication-2762)
+- [Modeling NBA Schedule Variance &amp; Roster Synergy Thresholds in an 82-Game Browser Simulator](https://dev.to/manny_raven/modeling-nba-schedule-variance-roster-synergy-thresholds-in-an-82-game-browser-simulator-obe)
+- [Created Member and Granted Model Are Separate Onboarding Steps](https://dev.to/elenaweber754/created-member-and-granted-model-are-separate-onboarding-steps-539)
+- [What broke when we tested 8 AI text-replacement edits &lpar;and how we built a zero-upload browser text eraser&rpar;](https://dev.to/sophia_song/what-broke-when-we-tested-8-ai-text-replacement-edits-and-how-we-built-a-zero-upload-browser-text-5b0j)
+- [Splitting Duo Matching PFPs &amp; Transparent Circle Crops Locally with HTML5 Canvas](https://dev.to/manny_raven/splitting-duo-matching-pfps-transparent-circle-crops-locally-with-html5-canvas-37j3)
+- [Preventing LLM Hallucinations on Sacred Texts: Citation-Locked Classical Commentary &amp; Offline 604-Page Mushaf Architecture](https://dev.to/francisleevm/preventing-llm-hallucinations-on-sacred-texts-citation-locked-classical-commentary-offline-4maa)
 <!-- BLOG-POST-LIST:END -->
 
 ---
