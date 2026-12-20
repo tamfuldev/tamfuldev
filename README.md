@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [I Built a btop-Style TUI &amp; CLI to Calculate Exact LLM VRAM Without PyTorch](https://dev.to/obsessed777/i-built-a-btop-style-tui-cli-to-calculate-exact-llm-vram-without-pytorch-185)
-- [Ox Alpha Shows Why Anonymous AI Model Provenance Is a Governance Risk](https://dev.to/neticslabs/ox-alpha-shows-why-anonymous-ai-model-provenance-is-a-governance-risk-2e6d)
-- [I&#39;m building a robot that handwrites my day on a whiteboard](https://dev.to/ferretapi/im-building-a-robot-that-handwrites-my-day-on-a-whiteboard-3gf4)
-- [Famous arguments, scorecard #5: the Oxford comma](https://dev.to/debatora/famous-arguments-scorecard-5-the-oxford-comma-28ci)
-- [Spreadsheet vs CRM Contract Automation: Which Rolls Out Faster?](https://dev.to/docxforgepro/spreadsheet-vs-crm-contract-automation-which-rolls-out-faster-36mg)
+- [Procesarea incrementală a fișierelor CSV mari](https://dev.to/plingoweb/procesarea-incrementala-a-fisierelor-csv-mari-581m)
+- [What does India&#39;s semiconductor revolution mean for you?](https://dev.to/embeddskills_50e419edd868/what-does-indias-semiconductor-revolution-mean-for-you-3em8)
+- [The Packet Never Read Your robots.txt](https://dev.to/puneet_nanda_dc25d8b489ad/the-packet-never-read-your-robotstxt-9fh)
+- [Listing AI subprocessors for a security review: what 50 open-source AI apps call](https://dev.to/diasso/listing-ai-subprocessors-for-a-security-review-what-50-open-source-ai-apps-call-kcb)
+- [Six 36-inch vanity tops fit one quartz sheet; the seventh adds $2,370 and the per-top quote jumps from $1,021 to $1,214](https://dev.to/gjsdly1star/six-36-inch-vanity-tops-fit-one-quartz-sheet-the-seventh-adds-2370-and-the-per-top-quote-jumps-33ei)
 <!-- BLOG-POST-LIST:END -->
 
 ---
