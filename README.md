@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [Sharing Project Memory Between ChatGPT and Grok Build with Remote MCP](https://dev.to/bharathkumarsaravanan/sharing-project-memory-between-chatgpt-and-grok-build-with-remote-mcp-1o7b)
-- [Onboarding external IT engineers into an existing codebase in week one: a practical checklist](https://dev.to/itproposal/onboarding-external-it-engineers-into-an-existing-codebase-in-week-one-a-practical-checklist-2i7c)
-- [My Journey from Prompting to Digital Blueprint](https://dev.to/mapmyappai/my-journey-from-prompting-to-digital-blueprint-4c1m)
-- [Introducing frame-portal: Move Live Svelte 5 Components Across Iframe Seams](https://dev.to/marivessence/introducing-frame-portal-move-live-svelte-5-components-across-iframe-seams-2454)
-- [Seven gifts, four players and 1,920 ways to test a co-op payout](https://dev.to/mechafrontier/seven-gifts-four-players-and-1920-ways-to-test-a-co-op-payout-1o8e)
+- [I Built a btop-Style TUI &amp; CLI to Calculate Exact LLM VRAM Without PyTorch](https://dev.to/obsessed777/i-built-a-btop-style-tui-cli-to-calculate-exact-llm-vram-without-pytorch-185)
+- [Ox Alpha Shows Why Anonymous AI Model Provenance Is a Governance Risk](https://dev.to/neticslabs/ox-alpha-shows-why-anonymous-ai-model-provenance-is-a-governance-risk-2e6d)
+- [I&#39;m building a robot that handwrites my day on a whiteboard](https://dev.to/ferretapi/im-building-a-robot-that-handwrites-my-day-on-a-whiteboard-3gf4)
+- [Famous arguments, scorecard #5: the Oxford comma](https://dev.to/debatora/famous-arguments-scorecard-5-the-oxford-comma-28ci)
+- [Spreadsheet vs CRM Contract Automation: Which Rolls Out Faster?](https://dev.to/docxforgepro/spreadsheet-vs-crm-contract-automation-which-rolls-out-faster-36mg)
 <!-- BLOG-POST-LIST:END -->
 
 ---
