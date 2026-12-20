@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [iPhone 18 Pro: What a Variable Aperture Camera Actually Changes](https://dev.to/louhmi_was_lost/iphone-18-pro-what-a-variable-aperture-camera-actually-changes-1g2l)
-- [GPT-6.2 Astra and Sol: OpenAI Cuts the Price of Frontier Work](https://dev.to/louhmi_was_lost/gpt-62-astra-and-sol-openai-cuts-the-price-of-frontier-work-4kd)
-- [What a 1,000,000-Token Context Window Actually Buys You](https://dev.to/louhmi_was_lost/what-a-1000000-token-context-window-actually-buys-you-3oop)
-- [Designing an opt-out that customers actually use](https://dev.to/mohamedfares/designing-an-opt-out-that-customers-actually-use-2bj6)
-- [Prompt Caching Economics: Why the Same Prompt Costs $8 or $0.20](https://dev.to/louhmi_was_lost/prompt-caching-economics-why-the-same-prompt-costs-8-or-020-428o)
+- [Out of quota by Wednesday](https://dev.to/phpboyscout/out-of-quota-by-wednesday-1p8b)
+- [We need three counts from real Stripe payout exports](https://dev.to/slime_scout/we-need-three-counts-from-real-stripe-payout-exports-4kaa)
+- [What learning rate and warmup should you use to fine-tune an LLM?](https://dev.to/viswaretas_kotra/what-learning-rate-and-warmup-should-you-use-to-fine-tune-an-llm-47c8)
+- [PNPM Workspaces: The Monorepo Setup You Wish You Had From Day One](https://dev.to/codewithrajat/pnpm-workspaces-the-monorepo-setup-you-wish-you-had-from-day-one-5910)
+- [Prism Coder&#39;s HTTP Bridge Exposed MCP Memory Tools Without Authentication](https://dev.to/johnettwawers/prism-coders-http-bridge-exposed-mcp-memory-tools-without-authentication-2762)
 <!-- BLOG-POST-LIST:END -->
 
 ---
