@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [Testing a Claude Code skill with skill-creator: run every prompt twice, then tune the description on held-out queries](https://dev.to/skillselion/testing-a-claude-code-skill-with-skill-creator-run-every-prompt-twice-then-tune-the-description-i64)
-- [Bitbucket Self-Hosted Runners: Bridging the Gap to Internal Jenkins](https://dev.to/postmanpat/bitbucket-self-hosted-runners-bridging-the-gap-to-internal-jenkins-4be5)
-- [Building OpenPak 04: Designing a universal friend graph](https://dev.to/tobagin/building-openpak-04-designing-a-universal-friend-graph-5cap)
-- [One room, one public IP: how an on-site CTF final broke every per-IP assumption we had](https://dev.to/hi3ris/one-room-one-public-ip-how-an-on-site-ctf-final-broke-every-per-ip-assumption-we-had-oj7)
-- [The OpenAI and Hugging Face incident, told by five sources that don&#39;t tell the same story](https://dev.to/cr0hn/the-openai-and-hugging-face-incident-told-by-five-sources-that-dont-tell-the-same-story-53lg)
+- [Еженедельная проверка выходного IP для каждого сохранённого профиля — одним скриптом](https://dev.to/driftstack/iezhieniedielnaia-provierka-vykhodnogho-ip-dlia-kazhdogho-sokhranionnogho-profilia-odnim-skriptom-206)
+- [Why 58% Say Checking AI Agents Takes More Effort Than Doing the Task](https://dev.to/imahsan71/why-58-say-checking-ai-agents-takes-more-effort-than-doing-the-task-3dab)
+- [One Ticket, Twice: My AI agent called the tool once. Why did it write twice?](https://dev.to/rishavrajgenx/one-ticket-twice-my-ai-agent-called-the-tool-once-why-did-it-write-twice-197j)
+- [Why Meta rejects your Conversions API events &lpar;10 mistakes and how to check a payload&rpar;](https://dev.to/volodymyr_yurkov/why-meta-rejects-your-conversions-api-events-10-mistakes-and-how-to-check-a-payload-4e9g)
+- [Node.js Browser Download Link 404 — Object Storage Export Commit Beats Job Retry](https://dev.to/yorkholloway3257/nodejs-browser-download-link-404-object-storage-export-commit-beats-job-retry-29ff)
 <!-- BLOG-POST-LIST:END -->
 
 ---
