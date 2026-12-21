@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [Procesarea incrementală a fișierelor CSV mari](https://dev.to/plingoweb/procesarea-incrementala-a-fisierelor-csv-mari-581m)
-- [What does India&#39;s semiconductor revolution mean for you?](https://dev.to/embeddskills_50e419edd868/what-does-indias-semiconductor-revolution-mean-for-you-3em8)
-- [The Packet Never Read Your robots.txt](https://dev.to/puneet_nanda_dc25d8b489ad/the-packet-never-read-your-robotstxt-9fh)
-- [Listing AI subprocessors for a security review: what 50 open-source AI apps call](https://dev.to/diasso/listing-ai-subprocessors-for-a-security-review-what-50-open-source-ai-apps-call-kcb)
-- [Six 36-inch vanity tops fit one quartz sheet; the seventh adds $2,370 and the per-top quote jumps from $1,021 to $1,214](https://dev.to/gjsdly1star/six-36-inch-vanity-tops-fit-one-quartz-sheet-the-seventh-adds-2370-and-the-per-top-quote-jumps-33ei)
+- [Inductive, Proximity and Photoelectric Sensors: Read the Sensing Distance Correctly](https://dev.to/magill_anway_bc9442bb1125/inductive-proximity-and-photoelectric-sensors-read-the-sensing-distance-correctly-3afk)
+- [VFD Sizing: Normal Duty vs Heavy Duty, and Why a Soft Starter Is Not a Drive](https://dev.to/magill_anway_bc9442bb1125/vfd-sizing-normal-duty-vs-heavy-duty-and-why-a-soft-starter-is-not-a-drive-4nof)
+- [Absolute Encoder vs Incremental Encoder: Resolution Is Not Accuracy](https://dev.to/magill_anway_bc9442bb1125/absolute-encoder-vs-incremental-encoder-resolution-is-not-accuracy-4e6d)
+- [Anthropic Raised $250 Billion — and Is Still Borrowing $170 Billion for Chips](https://dev.to/slashai234/anthropic-raised-250-billion-and-is-still-borrowing-170-billion-for-chips-8kb)
+- [Best Uncensored LLM APIs for Coding, Security Self-Testing &amp; RP &lpar;Dec 2026&rpar;: Honest Side-by-Side Comparison](https://dev.to/bf16ai/best-uncensored-llm-apis-for-coding-security-self-testing-rp-dec-2026-honest-side-by-side-4l8i)
 <!-- BLOG-POST-LIST:END -->
 
 ---
