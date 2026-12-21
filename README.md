@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [Inductive, Proximity and Photoelectric Sensors: Read the Sensing Distance Correctly](https://dev.to/magill_anway_bc9442bb1125/inductive-proximity-and-photoelectric-sensors-read-the-sensing-distance-correctly-3afk)
-- [VFD Sizing: Normal Duty vs Heavy Duty, and Why a Soft Starter Is Not a Drive](https://dev.to/magill_anway_bc9442bb1125/vfd-sizing-normal-duty-vs-heavy-duty-and-why-a-soft-starter-is-not-a-drive-4nof)
-- [Absolute Encoder vs Incremental Encoder: Resolution Is Not Accuracy](https://dev.to/magill_anway_bc9442bb1125/absolute-encoder-vs-incremental-encoder-resolution-is-not-accuracy-4e6d)
-- [Anthropic Raised $250 Billion — and Is Still Borrowing $170 Billion for Chips](https://dev.to/slashai234/anthropic-raised-250-billion-and-is-still-borrowing-170-billion-for-chips-8kb)
-- [Best Uncensored LLM APIs for Coding, Security Self-Testing &amp; RP &lpar;Dec 2026&rpar;: Honest Side-by-Side Comparison](https://dev.to/bf16ai/best-uncensored-llm-apis-for-coding-security-self-testing-rp-dec-2026-honest-side-by-side-4l8i)
+- [Testing a Claude Code skill with skill-creator: run every prompt twice, then tune the description on held-out queries](https://dev.to/skillselion/testing-a-claude-code-skill-with-skill-creator-run-every-prompt-twice-then-tune-the-description-i64)
+- [Bitbucket Self-Hosted Runners: Bridging the Gap to Internal Jenkins](https://dev.to/postmanpat/bitbucket-self-hosted-runners-bridging-the-gap-to-internal-jenkins-4be5)
+- [Building OpenPak 04: Designing a universal friend graph](https://dev.to/tobagin/building-openpak-04-designing-a-universal-friend-graph-5cap)
+- [One room, one public IP: how an on-site CTF final broke every per-IP assumption we had](https://dev.to/hi3ris/one-room-one-public-ip-how-an-on-site-ctf-final-broke-every-per-ip-assumption-we-had-oj7)
+- [The OpenAI and Hugging Face incident, told by five sources that don&#39;t tell the same story](https://dev.to/cr0hn/the-openai-and-hugging-face-incident-told-by-five-sources-that-dont-tell-the-same-story-53lg)
 <!-- BLOG-POST-LIST:END -->
 
 ---
