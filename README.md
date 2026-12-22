@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [Еженедельная проверка выходного IP для каждого сохранённого профиля — одним скриптом](https://dev.to/driftstack/iezhieniedielnaia-provierka-vykhodnogho-ip-dlia-kazhdogho-sokhranionnogho-profilia-odnim-skriptom-206)
-- [Why 58% Say Checking AI Agents Takes More Effort Than Doing the Task](https://dev.to/imahsan71/why-58-say-checking-ai-agents-takes-more-effort-than-doing-the-task-3dab)
-- [One Ticket, Twice: My AI agent called the tool once. Why did it write twice?](https://dev.to/rishavrajgenx/one-ticket-twice-my-ai-agent-called-the-tool-once-why-did-it-write-twice-197j)
-- [Why Meta rejects your Conversions API events &lpar;10 mistakes and how to check a payload&rpar;](https://dev.to/volodymyr_yurkov/why-meta-rejects-your-conversions-api-events-10-mistakes-and-how-to-check-a-payload-4e9g)
-- [Node.js Browser Download Link 404 — Object Storage Export Commit Beats Job Retry](https://dev.to/yorkholloway3257/nodejs-browser-download-link-404-object-storage-export-commit-beats-job-retry-29ff)
+- [Why is GWT widely adopted and implemented in AI, while IIT sees so little practical application?](https://dev.to/cognitalk/why-is-gwt-widely-adopted-and-implemented-in-ai-while-iit-sees-so-little-practical-application-4c4g)
+- [toLocaleDateString&lpar;undefined&rpar; put Korean dates on my English invoice](https://dev.to/cheoljunkim/tolocaledatestringundefined-put-korean-dates-on-my-english-invoice-1dpf)
+- [Bulk WHOIS Lookup with RDAP: Automate Domain Expiration Alerts to Google Sheets and Slack](https://dev.to/switchboardroom/bulk-whois-lookup-with-rdap-automate-domain-expiration-alerts-to-google-sheets-and-slack-1ak1)
+- [GBase Database Chunk Troubleshooting: Understanding the onstat -d Fields That Matter](https://dev.to/mmllllzcn/gbase-database-chunk-troubleshooting-understanding-the-onstat-d-fields-that-matter-10df)
+- [Shipping a Capacitor app to iPads stuck on iOS 12 — and the DuplicateIdentifier trap](https://dev.to/kassoua/shipping-a-capacitor-app-to-ipads-stuck-on-ios-12-and-the-duplicateidentifier-trap-202j)
 <!-- BLOG-POST-LIST:END -->
 
 ---
