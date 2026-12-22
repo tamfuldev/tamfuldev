@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [What&#39;s Your Chinese Zodiac Animal? Join The Third Cup&#39;s New Year Postcard Event](https://dev.to/thethirdcup/whats-your-chinese-zodiac-animal-join-the-third-cups-new-year-postcard-event-1o94)
-- [Four spots to compare with the original before shipping OCR text from annotated forms](https://dev.to/shu_jing_915fa287b22539ad/four-spots-to-compare-with-the-original-before-shipping-ocr-text-from-annotated-forms-28fp)
-- [The 15-minute fee wall: 4,273 trades, -54.8% after fees — and the 4H 1:3 setup that survived](https://dev.to/ideallab_hq/the-15-minute-fee-wall-4273-trades-548-after-fees-and-the-4h-13-setup-that-survived-4h8b)
-- [A Practical Workflow for Turning Docs Into an AI Podcast](https://dev.to/muddasir_aziz/a-practical-workflow-for-turning-docs-into-an-ai-podcast-20in)
-- [Stop Paying Your Coding Agent to Grep: Shared Code Graphs on Spanner with SpannerCG](https://dev.to/prabhakaranjm/stop-paying-your-coding-agent-to-grep-shared-code-graphs-on-spanner-with-spannercg-48ab)
+- [Two Workers Claimed One Lock in My 27-Agent System](https://dev.to/leotechstack/two-workers-claimed-one-lock-in-my-27-agent-system-5c1b)
+- [What if screen time was the reward? Designing a habit app around that idea](https://dev.to/fahad_p_h/what-if-screen-time-was-the-reward-designing-a-habit-app-around-that-idea-16fd)
+- [Your unique queued job is blocking other tenants](https://dev.to/ubayedtanvir/your-unique-queued-job-is-blocking-other-tenants-13hi)
+- [Social media character limits in 2026 &lpar;X, Instagram, YouTube&rpar; and how to count them correctly in JavaScript](https://dev.to/marketingbadge/social-media-character-limits-in-2026-x-instagram-youtube-and-how-to-count-them-correctly-in-b5)
+- [A 4K short film written by Claude Code in Blender: the code, the trick and the bill](https://dev.to/_903a3934b362f0afe2a8/a-4k-short-film-written-by-claude-code-in-blender-the-code-the-trick-and-the-bill-510n)
 <!-- BLOG-POST-LIST:END -->
 
 ---
