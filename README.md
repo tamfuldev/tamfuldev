@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [Two Workers Claimed One Lock in My 27-Agent System](https://dev.to/leotechstack/two-workers-claimed-one-lock-in-my-27-agent-system-5c1b)
-- [What if screen time was the reward? Designing a habit app around that idea](https://dev.to/fahad_p_h/what-if-screen-time-was-the-reward-designing-a-habit-app-around-that-idea-16fd)
-- [Your unique queued job is blocking other tenants](https://dev.to/ubayedtanvir/your-unique-queued-job-is-blocking-other-tenants-13hi)
-- [Social media character limits in 2026 &lpar;X, Instagram, YouTube&rpar; and how to count them correctly in JavaScript](https://dev.to/marketingbadge/social-media-character-limits-in-2026-x-instagram-youtube-and-how-to-count-them-correctly-in-b5)
-- [A 4K short film written by Claude Code in Blender: the code, the trick and the bill](https://dev.to/_903a3934b362f0afe2a8/a-4k-short-film-written-by-claude-code-in-blender-the-code-the-trick-and-the-bill-510n)
+- [I Asked My Own SaaS &#39;How Many Calls Last Week?&#39; It Has Three Answers.](https://dev.to/nabeelbaghoor/i-asked-my-own-saas-how-many-calls-last-week-it-has-three-answers-1ch9)
+- [I drew an LLM&#39;s reasoning as a live tree. The hard part was the word &quot;wait&quot;](https://dev.to/furkiak/i-drew-an-llms-reasoning-as-a-live-tree-the-hard-part-was-the-word-wait-554h)
+- [Autonomia sem controle: o alerta ético do experimento da OpenAI](https://dev.to/proton_ichthys_6d54cfa361/autonomia-sem-controle-o-alerta-etico-do-experimento-da-openai-70j)
+- [We changed the total on a PDF invoice in seven ways. Here is what each edit left behind](https://dev.to/trampto/we-changed-the-total-on-a-pdf-invoice-in-seven-ways-here-is-what-each-edit-left-behind-2fe5)
+- [A régua estará altíssima em 2027!](https://dev.to/flavioconca/a-regua-estara-altissima-em-2027-fm9)
 <!-- BLOG-POST-LIST:END -->
 
 ---
