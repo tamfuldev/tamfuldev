@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [Why is GWT widely adopted and implemented in AI, while IIT sees so little practical application?](https://dev.to/cognitalk/why-is-gwt-widely-adopted-and-implemented-in-ai-while-iit-sees-so-little-practical-application-4c4g)
-- [toLocaleDateString&lpar;undefined&rpar; put Korean dates on my English invoice](https://dev.to/cheoljunkim/tolocaledatestringundefined-put-korean-dates-on-my-english-invoice-1dpf)
-- [Bulk WHOIS Lookup with RDAP: Automate Domain Expiration Alerts to Google Sheets and Slack](https://dev.to/switchboardroom/bulk-whois-lookup-with-rdap-automate-domain-expiration-alerts-to-google-sheets-and-slack-1ak1)
-- [GBase Database Chunk Troubleshooting: Understanding the onstat -d Fields That Matter](https://dev.to/mmllllzcn/gbase-database-chunk-troubleshooting-understanding-the-onstat-d-fields-that-matter-10df)
-- [Shipping a Capacitor app to iPads stuck on iOS 12 — and the DuplicateIdentifier trap](https://dev.to/kassoua/shipping-a-capacitor-app-to-ipads-stuck-on-ios-12-and-the-duplicateidentifier-trap-202j)
+- [What&#39;s Your Chinese Zodiac Animal? Join The Third Cup&#39;s New Year Postcard Event](https://dev.to/thethirdcup/whats-your-chinese-zodiac-animal-join-the-third-cups-new-year-postcard-event-1o94)
+- [Four spots to compare with the original before shipping OCR text from annotated forms](https://dev.to/shu_jing_915fa287b22539ad/four-spots-to-compare-with-the-original-before-shipping-ocr-text-from-annotated-forms-28fp)
+- [The 15-minute fee wall: 4,273 trades, -54.8% after fees — and the 4H 1:3 setup that survived](https://dev.to/ideallab_hq/the-15-minute-fee-wall-4273-trades-548-after-fees-and-the-4h-13-setup-that-survived-4h8b)
+- [A Practical Workflow for Turning Docs Into an AI Podcast](https://dev.to/muddasir_aziz/a-practical-workflow-for-turning-docs-into-an-ai-podcast-20in)
+- [Stop Paying Your Coding Agent to Grep: Shared Code Graphs on Spanner with SpannerCG](https://dev.to/prabhakaranjm/stop-paying-your-coding-agent-to-grep-shared-code-graphs-on-spanner-with-spannercg-48ab)
 <!-- BLOG-POST-LIST:END -->
 
 ---
