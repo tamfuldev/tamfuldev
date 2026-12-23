@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [Agno team human-in-the-loop over a REST API](https://dev.to/hivegate-/agno-team-human-in-the-loop-over-a-rest-api-4nkb)
-- [Physician Scheduling Software: What to Look For](https://dev.to/ikramulmustafa/physician-scheduling-software-what-to-look-for-1omb)
-- [Die Tester-Tauschbörse: ein Feldbericht über den Schattenarbeitsmarkt hinter jedem Play-Store-Launch](https://dev.to/debatora/die-tester-tauschborse-ein-feldbericht-uber-den-schattenarbeitsmarkt-hinter-jedem-play-store-launch-27ib)
-- [Your Agent Gets Dumber at a Specific Turn. Here&#39;s How to Find It.](https://dev.to/debashish_ghosal/your-agent-gets-dumber-at-a-specific-turn-heres-how-to-find-it-5ajj)
-- [Isolating signup tests in CI with disposable inboxes](https://dev.to/waqarhabib_2/isolating-signup-tests-in-ci-with-disposable-inboxes-5anf)
+- [5 Token-2022 Traps Every Solana Memecoin Buyer Should Understand](https://dev.to/clusterradar/5-token-2022-traps-every-solana-memecoin-buyer-should-understand-2d7p)
+- [JavaScript fetch&lpar;&rpar; and async/await Explained: How to Load JSON Data from an API](https://dev.to/mjlynch123/javascript-fetch-and-asyncawait-explained-how-to-load-json-data-from-an-api-1g8f)
+- [Jarvis v2.0 is coming: a voice-controlled AI OSINT agent](https://dev.to/yokarakas/jarvis-v20-is-coming-a-voice-controlled-ai-osint-agent-5gp8)
+- [How to Check a Memecoin for Rug Risk in 60 Seconds](https://dev.to/clusterradar/how-to-check-a-memecoin-for-rug-risk-in-60-seconds-5dpn)
+- [The AI Security Tax: What Developers Should Take From This Week&#39;s Pushback](https://dev.to/dpietro/the-ai-security-tax-what-developers-should-take-from-this-weeks-pushback-9dk)
 <!-- BLOG-POST-LIST:END -->
 
 ---
