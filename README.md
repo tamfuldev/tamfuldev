@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [I Asked My Own SaaS &#39;How Many Calls Last Week?&#39; It Has Three Answers.](https://dev.to/nabeelbaghoor/i-asked-my-own-saas-how-many-calls-last-week-it-has-three-answers-1ch9)
-- [I drew an LLM&#39;s reasoning as a live tree. The hard part was the word &quot;wait&quot;](https://dev.to/furkiak/i-drew-an-llms-reasoning-as-a-live-tree-the-hard-part-was-the-word-wait-554h)
-- [Autonomia sem controle: o alerta ético do experimento da OpenAI](https://dev.to/proton_ichthys_6d54cfa361/autonomia-sem-controle-o-alerta-etico-do-experimento-da-openai-70j)
-- [We changed the total on a PDF invoice in seven ways. Here is what each edit left behind](https://dev.to/trampto/we-changed-the-total-on-a-pdf-invoice-in-seven-ways-here-is-what-each-edit-left-behind-2fe5)
-- [A régua estará altíssima em 2027!](https://dev.to/flavioconca/a-regua-estara-altissima-em-2027-fm9)
+- [Your README is messing with you](https://dev.to/frenchguyy/your-readme-is-messing-with-you-542f)
+- [Claude Code vs Codex permission modes: two &quot;auto&quot; settings, two different contracts](https://dev.to/timwsh/claude-code-vs-codex-permission-modes-two-auto-settings-two-different-contracts-fon)
+- [How to Use Oracle SQL Tuning Sets](https://dev.to/yuandatabase/how-to-use-oracle-sql-tuning-sets-55db)
+- [Your API Doesn&#39;t Serve Humans Anymore. Agents Send 79% of the Traffic — and Your Pipeline Wasn&#39;t Built for Them &lpar;OpenRouter Stat](https://dev.to/leandrocaladoapiglitch/your-api-doesnt-serve-humans-anymore-agents-send-79-of-the-traffic-and-your-pipeline-wasnt-17p3)
+- [Open Frame Monitors on the Production Floor: Three Integration Traps and the Acceptance Checks That Catch Them](https://dev.to/stone_module/open-frame-monitors-on-the-production-floor-three-integration-traps-and-the-acceptance-checks-that-511k)
 <!-- BLOG-POST-LIST:END -->
 
 ---
