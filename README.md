@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [Your README is messing with you](https://dev.to/frenchguyy/your-readme-is-messing-with-you-542f)
-- [Claude Code vs Codex permission modes: two &quot;auto&quot; settings, two different contracts](https://dev.to/timwsh/claude-code-vs-codex-permission-modes-two-auto-settings-two-different-contracts-fon)
-- [How to Use Oracle SQL Tuning Sets](https://dev.to/yuandatabase/how-to-use-oracle-sql-tuning-sets-55db)
-- [Your API Doesn&#39;t Serve Humans Anymore. Agents Send 79% of the Traffic — and Your Pipeline Wasn&#39;t Built for Them &lpar;OpenRouter Stat](https://dev.to/leandrocaladoapiglitch/your-api-doesnt-serve-humans-anymore-agents-send-79-of-the-traffic-and-your-pipeline-wasnt-17p3)
-- [Open Frame Monitors on the Production Floor: Three Integration Traps and the Acceptance Checks That Catch Them](https://dev.to/stone_module/open-frame-monitors-on-the-production-floor-three-integration-traps-and-the-acceptance-checks-that-511k)
+- [How We Scope a RAG Chatbot Pilot Before Full Rollout &lpar;and Why Most SMEs Should Start Smaller Than They Think&rpar;](https://dev.to/linkudev/how-we-scope-a-rag-chatbot-pilot-before-full-rollout-and-why-most-smes-should-start-smaller-than-g3a)
+- [Anthropic shipped Claude 5.6 and then restricted who may use it](https://dev.to/provenancenote/anthropic-shipped-claude-56-and-then-restricted-who-may-use-it-1018)
+- [ChatGPT Photo Editing Prompts: What Actually Works and What to Avoid](https://dev.to/pinvexa/chatgpt-photo-editing-prompts-what-actually-works-and-what-to-avoid-1ki8)
+- [Your one-line pull request could be a security hole](https://dev.to/codzee_io/your-one-line-pull-request-could-be-a-security-hole-o2m)
+- [Why JSON.parse&lpar;&rpar; Silently Corrupts 64-Bit IDs &lpar;and How to Parse &amp; Diff JSON Losslessly&rpar;](https://dev.to/arturiapandragon/why-jsonparse-silently-corrupts-64-bit-ids-and-how-to-parse-diff-json-losslessly-4dlj)
 <!-- BLOG-POST-LIST:END -->
 
 ---
