@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [How We Scope a RAG Chatbot Pilot Before Full Rollout &lpar;and Why Most SMEs Should Start Smaller Than They Think&rpar;](https://dev.to/linkudev/how-we-scope-a-rag-chatbot-pilot-before-full-rollout-and-why-most-smes-should-start-smaller-than-g3a)
-- [Anthropic shipped Claude 5.6 and then restricted who may use it](https://dev.to/provenancenote/anthropic-shipped-claude-56-and-then-restricted-who-may-use-it-1018)
-- [ChatGPT Photo Editing Prompts: What Actually Works and What to Avoid](https://dev.to/pinvexa/chatgpt-photo-editing-prompts-what-actually-works-and-what-to-avoid-1ki8)
-- [Your one-line pull request could be a security hole](https://dev.to/codzee_io/your-one-line-pull-request-could-be-a-security-hole-o2m)
-- [Why JSON.parse&lpar;&rpar; Silently Corrupts 64-Bit IDs &lpar;and How to Parse &amp; Diff JSON Losslessly&rpar;](https://dev.to/arturiapandragon/why-jsonparse-silently-corrupts-64-bit-ids-and-how-to-parse-diff-json-losslessly-4dlj)
+- [Agno team human-in-the-loop over a REST API](https://dev.to/hivegate-/agno-team-human-in-the-loop-over-a-rest-api-4nkb)
+- [Physician Scheduling Software: What to Look For](https://dev.to/ikramulmustafa/physician-scheduling-software-what-to-look-for-1omb)
+- [Die Tester-Tauschbörse: ein Feldbericht über den Schattenarbeitsmarkt hinter jedem Play-Store-Launch](https://dev.to/debatora/die-tester-tauschborse-ein-feldbericht-uber-den-schattenarbeitsmarkt-hinter-jedem-play-store-launch-27ib)
+- [Your Agent Gets Dumber at a Specific Turn. Here&#39;s How to Find It.](https://dev.to/debashish_ghosal/your-agent-gets-dumber-at-a-specific-turn-heres-how-to-find-it-5ajj)
+- [Isolating signup tests in CI with disposable inboxes](https://dev.to/waqarhabib_2/isolating-signup-tests-in-ci-with-disposable-inboxes-5anf)
 <!-- BLOG-POST-LIST:END -->
 
 ---
