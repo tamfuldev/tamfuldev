@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [5 Token-2022 Traps Every Solana Memecoin Buyer Should Understand](https://dev.to/clusterradar/5-token-2022-traps-every-solana-memecoin-buyer-should-understand-2d7p)
-- [JavaScript fetch&lpar;&rpar; and async/await Explained: How to Load JSON Data from an API](https://dev.to/mjlynch123/javascript-fetch-and-asyncawait-explained-how-to-load-json-data-from-an-api-1g8f)
-- [Jarvis v2.0 is coming: a voice-controlled AI OSINT agent](https://dev.to/yokarakas/jarvis-v20-is-coming-a-voice-controlled-ai-osint-agent-5gp8)
-- [How to Check a Memecoin for Rug Risk in 60 Seconds](https://dev.to/clusterradar/how-to-check-a-memecoin-for-rug-risk-in-60-seconds-5dpn)
-- [The AI Security Tax: What Developers Should Take From This Week&#39;s Pushback](https://dev.to/dpietro/the-ai-security-tax-what-developers-should-take-from-this-weeks-pushback-9dk)
+- [More AI Agents Won&#39;t Fix a Messy Process. They&#39;ll Just Automate the Busywork.](https://dev.to/nexiuslabs/more-ai-agents-wont-fix-a-messy-process-theyll-just-automate-the-busywork-o69)
+- [Grok 3 Mini vs Gemini 2.5 Flash: The Hidden Agent Tax No Benchmark Measures](https://dev.to/metechtech/grok-3-mini-vs-gemini-25-flash-the-hidden-agent-tax-no-benchmark-measures-2630)
+- [Does Claude Code&#39;s 1-hour cache pay for itself? I bucketed 19,398 calls by idle gap](https://dev.to/kielltampubolon/does-claude-codes-1-hour-cache-pay-for-itself-i-bucketed-19398-calls-by-idle-gap-3mom)
+- [WARN Act and Your Prescription Glasses After a Layoff Notice](https://dev.to/layoffatlas/warn-act-and-your-prescription-glasses-after-a-layoff-notice-4o1f)
+- [IA local: A solução definitiva para proteger suas conversas?](https://dev.to/josejacsan/ia-local-a-solucao-definitiva-para-proteger-suas-conversas-5g4m)
 <!-- BLOG-POST-LIST:END -->
 
 ---
