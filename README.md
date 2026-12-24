@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [restaurant pos egypt](https://dev.to/cafeos/restaurant-pos-egypt-5bnf)
-- [Your wheel picks the same person twice. Rigged? 🎡 Learn about modulo bias, fair shuffles, weighted picks and how to test your random picker, with JavaScript examples. Have you ever chased a weird “random” bug?](https://dev.to/bansidhar_kadiya/your-wheel-picks-the-same-person-twice-rigged-learn-about-modulo-bias-fair-shuffles-weighted-6a4)
-- [274 companies on the board — eight employers added December 23](https://dev.to/bill_zuo_921a4a2d393c9d32/274-companies-on-the-board-eight-employers-added-december-23-43lb)
-- [.NET 国产 Admin 框架推荐（2026 版）](https://dev.to/rscdmygkwpof/net-guo-chan-admin-kuang-jia-tui-jian-2026-ban--3k11)
-- [How to test a permission change with two accounts and one browser](https://dev.to/pzrvm/how-to-test-a-permission-change-with-two-accounts-and-one-browser-4nno)
+- [Three-point lighting in Blender, and the one setting most people get wrong](https://dev.to/cero_notes/three-point-lighting-in-blender-and-the-one-setting-most-people-get-wrong-49ad)
+- [Choosing VIP Tier Colours People Can Tell Apart: A Tiny Luminance-Contrast Checker](https://dev.to/allanhall_plasticcard/choosing-vip-tier-colours-people-can-tell-apart-a-tiny-luminance-contrast-checker-487n)
+- [Make product videos and launch posts from Claude Code or Cursor with an MCP server](https://dev.to/deloar_dev/make-product-videos-and-launch-posts-from-claude-code-or-cursor-with-an-mcp-server-25m)
+- [How to Remove Metadata From a DOCM File](https://dev.to/rahim_ratul_53aa910f2c60e/how-to-remove-metadata-from-a-docm-file-4lae)
+- [BDIX VPS in Bangladesh: Why Local Routing Matters More Than Raw Specs](https://dev.to/altaf_hossen/bdix-vps-in-bangladesh-why-local-routing-matters-more-than-raw-specs-3hod)
 <!-- BLOG-POST-LIST:END -->
 
 ---
