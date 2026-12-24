@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [12 ways to improve your SaaS app&#39;s UX](https://dev.to/getmalleo/12-ways-to-improve-your-saas-apps-ux-cl2)
-- [Why Most &#39;PS1 Filter&#39; Prompts Fail — And How to Get Authentic Early-2000s Console Cutscenes](https://dev.to/lee_2d3041c2e69589a/why-most-ps1-filter-prompts-fail-and-how-to-get-authentic-early-2000s-console-cutscenes-1pf3)
-- [Building a Fantasy Football Data MCP Server with Sportmicro API](https://dev.to/vesna123best/building-a-fantasy-football-data-mcp-server-with-sportmicro-api-3a8k)
-- [A Practical Workflow for Adding AI Voiceover to a Small App or Video Pipeline](https://dev.to/shawcreates/a-practical-workflow-for-adding-ai-voiceover-to-a-small-app-or-video-pipeline-3hoi)
-- [Candidate fraud at staffing agencies: checks to run before you submit to a client](https://dev.to/infyva/candidate-fraud-at-staffing-agencies-checks-to-run-before-you-submit-to-a-client-4e4p)
+- [restaurant pos egypt](https://dev.to/cafeos/restaurant-pos-egypt-5bnf)
+- [Your wheel picks the same person twice. Rigged? 🎡 Learn about modulo bias, fair shuffles, weighted picks and how to test your random picker, with JavaScript examples. Have you ever chased a weird “random” bug?](https://dev.to/bansidhar_kadiya/your-wheel-picks-the-same-person-twice-rigged-learn-about-modulo-bias-fair-shuffles-weighted-6a4)
+- [274 companies on the board — eight employers added December 23](https://dev.to/bill_zuo_921a4a2d393c9d32/274-companies-on-the-board-eight-employers-added-december-23-43lb)
+- [.NET 国产 Admin 框架推荐（2026 版）](https://dev.to/rscdmygkwpof/net-guo-chan-admin-kuang-jia-tui-jian-2026-ban--3k11)
+- [How to test a permission change with two accounts and one browser](https://dev.to/pzrvm/how-to-test-a-permission-change-with-two-accounts-and-one-browser-4nno)
 <!-- BLOG-POST-LIST:END -->
 
 ---
