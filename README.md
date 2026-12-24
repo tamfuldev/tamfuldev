@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [More AI Agents Won&#39;t Fix a Messy Process. They&#39;ll Just Automate the Busywork.](https://dev.to/nexiuslabs/more-ai-agents-wont-fix-a-messy-process-theyll-just-automate-the-busywork-o69)
-- [Grok 3 Mini vs Gemini 2.5 Flash: The Hidden Agent Tax No Benchmark Measures](https://dev.to/metechtech/grok-3-mini-vs-gemini-25-flash-the-hidden-agent-tax-no-benchmark-measures-2630)
-- [Does Claude Code&#39;s 1-hour cache pay for itself? I bucketed 19,398 calls by idle gap](https://dev.to/kielltampubolon/does-claude-codes-1-hour-cache-pay-for-itself-i-bucketed-19398-calls-by-idle-gap-3mom)
-- [WARN Act and Your Prescription Glasses After a Layoff Notice](https://dev.to/layoffatlas/warn-act-and-your-prescription-glasses-after-a-layoff-notice-4o1f)
-- [IA local: A solução definitiva para proteger suas conversas?](https://dev.to/josejacsan/ia-local-a-solucao-definitiva-para-proteger-suas-conversas-5g4m)
+- [12 ways to improve your SaaS app&#39;s UX](https://dev.to/getmalleo/12-ways-to-improve-your-saas-apps-ux-cl2)
+- [Why Most &#39;PS1 Filter&#39; Prompts Fail — And How to Get Authentic Early-2000s Console Cutscenes](https://dev.to/lee_2d3041c2e69589a/why-most-ps1-filter-prompts-fail-and-how-to-get-authentic-early-2000s-console-cutscenes-1pf3)
+- [Building a Fantasy Football Data MCP Server with Sportmicro API](https://dev.to/vesna123best/building-a-fantasy-football-data-mcp-server-with-sportmicro-api-3a8k)
+- [A Practical Workflow for Adding AI Voiceover to a Small App or Video Pipeline](https://dev.to/shawcreates/a-practical-workflow-for-adding-ai-voiceover-to-a-small-app-or-video-pipeline-3hoi)
+- [Candidate fraud at staffing agencies: checks to run before you submit to a client](https://dev.to/infyva/candidate-fraud-at-staffing-agencies-checks-to-run-before-you-submit-to-a-client-4e4p)
 <!-- BLOG-POST-LIST:END -->
 
 ---
