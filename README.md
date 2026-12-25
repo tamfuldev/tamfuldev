@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [Computing Texas Court Deadlines by API: Justice Court and Probate Examples](https://dev.to/simpleledger/computing-texas-court-deadlines-by-api-justice-court-and-probate-examples-3k03)
-- [Realtime Application Channels: How a Collaborative App Lists Access Safely](https://dev.to/yannicksterling6563/realtime-application-channels-how-a-collaborative-app-lists-access-safely-5fjp)
-- [When you should never use temporary email](https://dev.to/christopher-dutra/when-you-should-never-use-temporary-email-3i00)
-- [Inspect a Realtime Application Channel in a Collaborative App — 4 Recovery Rules](https://dev.to/thomasmoore157/inspect-a-realtime-application-channel-in-a-collaborative-app-4-recovery-rules-4830)
-- [Leader election explained: leases, fencing tokens and split brain](https://dev.to/pavan_yn/leader-election-explained-leases-fencing-tokens-and-split-brain-58o0)
+- [Three Seconds Between Two Stamps: How One Release Shipped Twice](https://dev.to/ameobius/three-seconds-between-two-stamps-how-one-release-shipped-twice-44l4)
+- [JavaScript regex \b and \w break on café, naïve and Ελλάδα &lpar;the u flag does not fix it&rpar;](https://dev.to/ricco020/javascript-regex-b-and-w-break-on-cafe-naive-and-ellada-the-u-flag-does-not-fix-it-5578)
+- [First-Fit-Decreasing Saw-Kerf Bin Packing &amp; 1/16-Inch Cumulative Tape Marks in JavaScript](https://dev.to/riverbuilds/first-fit-decreasing-saw-kerf-bin-packing-116-inch-cumulative-tape-marks-in-javascript-180c)
+- [Fixing the 5:7 Stitch Aspect Ratio &amp; Long Float Problem in Browser Knitting Chart Generators &lpar;TypeScript&rpar;](https://dev.to/riverbuilds/fixing-the-57-stitch-aspect-ratio-long-float-problem-in-browser-knitting-chart-generators-22h6)
+- [Find the minimum DPI for thin PDF lines: 72 divided by the stroke width](https://dev.to/iterandum/find-the-minimum-dpi-for-thin-pdf-lines-72-divided-by-the-stroke-width-39l8)
 <!-- BLOG-POST-LIST:END -->
 
 ---
