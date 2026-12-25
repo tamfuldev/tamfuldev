@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [Rolling out fixes for CVE-2026-159564 in Argo CD](https://dev.to/kozhevniko/rolling-out-fixes-for-cve-2026-159564-in-argo-cd-i5g)
-- [Unreliable Narrator: A Noir Mystery That Rewrites Evidence With Your Pulse](https://dev.to/hemachandran_dhanushkodi_/unreliable-narrator-a-noir-mystery-that-rewrites-evidence-with-your-pulse-4goc)
-- [Build your own embedding model and an &quot;Ask&quot; website around it: a full guide, from text to hosting](https://dev.to/amado2k5/build-your-own-embedding-model-and-an-ask-website-around-it-a-full-guide-from-text-to-hosting-28a6)
-- [Building a Zero-Upload Browser SHA-256 Verifier for Android APKs with Web Crypto API](https://dev.to/comeapp_official/building-a-zero-upload-browser-sha-256-verifier-for-android-apks-with-web-crypto-api-eak)
-- [How to Connect Claude to WordPress With MCP Safely in 2026](https://dev.to/omazdigital/how-to-connect-claude-to-wordpress-with-mcp-safely-in-2026-5fb8)
+- [Seberapa sering update Claude Code dan Codex bertabrakan saat berbagi satu Note memori di osFoundry?](https://dev.to/bbt-id/seberapa-sering-update-claude-code-dan-codex-bertabrakan-saat-berbagi-satu-note-memori-di-osfoundry-1cdj)
+- [When My Client Dashboard Fails to Load, It Says Zero Calls](https://dev.to/nabeelbaghoor/when-my-client-dashboard-fails-to-load-it-says-zero-calls-1dge)
+- [Let customers add a team as participants on a Jira Service Management portal request](https://dev.to/kayabyte/let-customers-add-a-team-as-participants-on-a-jira-service-management-portal-request-1oce)
+- [Refactoring a VS Code Extension into LSP with Claude Code: 303 Expects, None Changed](https://dev.to/recca0120/refactoring-a-vs-code-extension-into-lsp-with-claude-code-303-expects-none-changed-3nn3)
+- [How to reduce Confluence Cloud attachment and page-version storage](https://dev.to/kayabyte/how-to-reduce-confluence-cloud-attachment-and-page-version-storage-10c1)
 <!-- BLOG-POST-LIST:END -->
 
 ---
