@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [Three-point lighting in Blender, and the one setting most people get wrong](https://dev.to/cero_notes/three-point-lighting-in-blender-and-the-one-setting-most-people-get-wrong-49ad)
-- [Choosing VIP Tier Colours People Can Tell Apart: A Tiny Luminance-Contrast Checker](https://dev.to/allanhall_plasticcard/choosing-vip-tier-colours-people-can-tell-apart-a-tiny-luminance-contrast-checker-487n)
-- [Make product videos and launch posts from Claude Code or Cursor with an MCP server](https://dev.to/deloar_dev/make-product-videos-and-launch-posts-from-claude-code-or-cursor-with-an-mcp-server-25m)
-- [How to Remove Metadata From a DOCM File](https://dev.to/rahim_ratul_53aa910f2c60e/how-to-remove-metadata-from-a-docm-file-4lae)
-- [BDIX VPS in Bangladesh: Why Local Routing Matters More Than Raw Specs](https://dev.to/altaf_hossen/bdix-vps-in-bangladesh-why-local-routing-matters-more-than-raw-specs-3hod)
+- [Computing Texas Court Deadlines by API: Justice Court and Probate Examples](https://dev.to/simpleledger/computing-texas-court-deadlines-by-api-justice-court-and-probate-examples-3k03)
+- [Realtime Application Channels: How a Collaborative App Lists Access Safely](https://dev.to/yannicksterling6563/realtime-application-channels-how-a-collaborative-app-lists-access-safely-5fjp)
+- [When you should never use temporary email](https://dev.to/christopher-dutra/when-you-should-never-use-temporary-email-3i00)
+- [Inspect a Realtime Application Channel in a Collaborative App — 4 Recovery Rules](https://dev.to/thomasmoore157/inspect-a-realtime-application-channel-in-a-collaborative-app-4-recovery-rules-4830)
+- [Leader election explained: leases, fencing tokens and split brain](https://dev.to/pavan_yn/leader-election-explained-leases-fencing-tokens-and-split-brain-58o0)
 <!-- BLOG-POST-LIST:END -->
 
 ---
