@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [Three Seconds Between Two Stamps: How One Release Shipped Twice](https://dev.to/ameobius/three-seconds-between-two-stamps-how-one-release-shipped-twice-44l4)
-- [JavaScript regex \b and \w break on café, naïve and Ελλάδα &lpar;the u flag does not fix it&rpar;](https://dev.to/ricco020/javascript-regex-b-and-w-break-on-cafe-naive-and-ellada-the-u-flag-does-not-fix-it-5578)
-- [First-Fit-Decreasing Saw-Kerf Bin Packing &amp; 1/16-Inch Cumulative Tape Marks in JavaScript](https://dev.to/riverbuilds/first-fit-decreasing-saw-kerf-bin-packing-116-inch-cumulative-tape-marks-in-javascript-180c)
-- [Fixing the 5:7 Stitch Aspect Ratio &amp; Long Float Problem in Browser Knitting Chart Generators &lpar;TypeScript&rpar;](https://dev.to/riverbuilds/fixing-the-57-stitch-aspect-ratio-long-float-problem-in-browser-knitting-chart-generators-22h6)
-- [Find the minimum DPI for thin PDF lines: 72 divided by the stroke width](https://dev.to/iterandum/find-the-minimum-dpi-for-thin-pdf-lines-72-divided-by-the-stroke-width-39l8)
+- [Rolling out fixes for CVE-2026-159564 in Argo CD](https://dev.to/kozhevniko/rolling-out-fixes-for-cve-2026-159564-in-argo-cd-i5g)
+- [Unreliable Narrator: A Noir Mystery That Rewrites Evidence With Your Pulse](https://dev.to/hemachandran_dhanushkodi_/unreliable-narrator-a-noir-mystery-that-rewrites-evidence-with-your-pulse-4goc)
+- [Build your own embedding model and an &quot;Ask&quot; website around it: a full guide, from text to hosting](https://dev.to/amado2k5/build-your-own-embedding-model-and-an-ask-website-around-it-a-full-guide-from-text-to-hosting-28a6)
+- [Building a Zero-Upload Browser SHA-256 Verifier for Android APKs with Web Crypto API](https://dev.to/comeapp_official/building-a-zero-upload-browser-sha-256-verifier-for-android-apks-with-web-crypto-api-eak)
+- [How to Connect Claude to WordPress With MCP Safely in 2026](https://dev.to/omazdigital/how-to-connect-claude-to-wordpress-with-mcp-safely-in-2026-5fb8)
 <!-- BLOG-POST-LIST:END -->
 
 ---
