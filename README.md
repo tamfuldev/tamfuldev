@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [Per-Second vs Per-Request Billing for AI Video APIs](https://dev.to/yi_yi_75/per-second-vs-per-request-billing-for-ai-video-apis-1bbm)
-- [Si possono ricavare le dimensioni reali dei font di un sito dal suo file CSS?](https://dev.to/bestaitools-it/si-possono-ricavare-le-dimensioni-reali-dei-font-di-un-sito-dal-suo-file-css-5eo)
-- [Test the case where checkout reaches the server first](https://dev.to/tsukuyomi_jp/test-the-case-where-checkout-reaches-the-server-first-30e4)
-- [Consistent characters in Seedance with a four-panel character sheet](https://dev.to/sunsiyuan/consistent-characters-in-seedance-with-a-four-panel-character-sheet-1l1e)
-- [Building a Zero-Install Phone-to-PC File &amp; Folder Bridge in the Browser with WebRTC](https://dev.to/jadeydi/building-a-zero-install-phone-to-pc-file-folder-bridge-in-the-browser-with-webrtc-1dpe)
+- [MonkeyAI Model Row enabled vs. Group ID Removal: A Change Plan](https://dev.to/codejs_6920/monkeyai-model-row-enabled-vs-group-id-removal-a-change-plan-alc)
+- [Preflight a Model Rollout with a Visibility Matrix](https://dev.to/codepro_9661/preflight-a-model-rollout-with-a-visibility-matrix-38bh)
+- [White-Label Overflow Delivery: An Acceptance Checklist Agencies Can Actually Use](https://dev.to/kaviliprog/white-label-overflow-delivery-an-acceptance-checklist-agencies-can-actually-use-390k)
+- [My check refused a post that was already live. The list it read was two days old.](https://dev.to/ziadtaha/my-check-refused-a-post-that-was-already-live-the-list-it-read-was-two-days-old-4f8j)
+- [RagLeap Releases: Stronger AI Approval Security, Workflow Recovery and Physical AI Simulation](https://dev.to/ragleap/ragleap-releases-stronger-ai-approval-security-workflow-recovery-and-physical-ai-simulation-2cap)
 <!-- BLOG-POST-LIST:END -->
 
 ---
