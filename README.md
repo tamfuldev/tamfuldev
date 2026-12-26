@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [MonkeyAI Model Row enabled vs. Group ID Removal: A Change Plan](https://dev.to/codejs_6920/monkeyai-model-row-enabled-vs-group-id-removal-a-change-plan-alc)
-- [Preflight a Model Rollout with a Visibility Matrix](https://dev.to/codepro_9661/preflight-a-model-rollout-with-a-visibility-matrix-38bh)
-- [White-Label Overflow Delivery: An Acceptance Checklist Agencies Can Actually Use](https://dev.to/kaviliprog/white-label-overflow-delivery-an-acceptance-checklist-agencies-can-actually-use-390k)
-- [My check refused a post that was already live. The list it read was two days old.](https://dev.to/ziadtaha/my-check-refused-a-post-that-was-already-live-the-list-it-read-was-two-days-old-4f8j)
-- [RagLeap Releases: Stronger AI Approval Security, Workflow Recovery and Physical AI Simulation](https://dev.to/ragleap/ragleap-releases-stronger-ai-approval-security-workflow-recovery-and-physical-ai-simulation-2cap)
+- [Your Developers SSH Into Production to Debug. Your Security Team Installs Tools on Their Laptops to Evaluate. Both Are Wrong for the Same Reason.](https://dev.to/bala_paranj_059d338e44e7e/your-developers-ssh-into-production-to-debug-your-security-team-installs-tools-on-their-laptops-to-4f0i)
+- [I killed my AI agent and revived it from its Sentry trace. One step was missing, and a $28 lamp now costs $2,642.](https://dev.to/ridwannurudeen/i-killed-my-ai-agent-and-revived-it-from-its-sentry-trace-one-step-was-missing-and-a-28-lamp-now-1h64)
+- [Reading Notes on C Primer Plus &lpar;5th Edition&rpar;](https://dev.to/q134134134_q134134134_76b/reading-notes-on-c-primer-plus-5th-edition-1o00)
+- [First Layer Adhesion: What Actually Changed Across Four Plates and Three Z-Offsets](https://dev.to/lucaspereiraprints/first-layer-adhesion-what-actually-changed-across-four-plates-and-three-z-offsets-o40)
+- [ERP &amp; POS Catalog Data Benchmark &lpar;2026-12-26&rpar;: How Excel E+11 &amp; Stripped UPC Zeros Break Shopify CSV Imports](https://dev.to/nature_grid/erp-pos-catalog-data-benchmark-2026-12-26-how-excel-e11-stripped-upc-zeros-break-shopify-4koh)
 <!-- BLOG-POST-LIST:END -->
 
 ---
