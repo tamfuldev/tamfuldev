@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [Your Developers SSH Into Production to Debug. Your Security Team Installs Tools on Their Laptops to Evaluate. Both Are Wrong for the Same Reason.](https://dev.to/bala_paranj_059d338e44e7e/your-developers-ssh-into-production-to-debug-your-security-team-installs-tools-on-their-laptops-to-4f0i)
-- [I killed my AI agent and revived it from its Sentry trace. One step was missing, and a $28 lamp now costs $2,642.](https://dev.to/ridwannurudeen/i-killed-my-ai-agent-and-revived-it-from-its-sentry-trace-one-step-was-missing-and-a-28-lamp-now-1h64)
-- [Reading Notes on C Primer Plus &lpar;5th Edition&rpar;](https://dev.to/q134134134_q134134134_76b/reading-notes-on-c-primer-plus-5th-edition-1o00)
-- [First Layer Adhesion: What Actually Changed Across Four Plates and Three Z-Offsets](https://dev.to/lucaspereiraprints/first-layer-adhesion-what-actually-changed-across-four-plates-and-three-z-offsets-o40)
-- [ERP &amp; POS Catalog Data Benchmark &lpar;2026-12-26&rpar;: How Excel E+11 &amp; Stripped UPC Zeros Break Shopify CSV Imports](https://dev.to/nature_grid/erp-pos-catalog-data-benchmark-2026-12-26-how-excel-e11-stripped-upc-zeros-break-shopify-4koh)
+- [Free Git-Native SARIF Triage, Regression Gating, and OpenVEX/CycloneDX VEX for Private Repos &lpar;No $49/Seat GHAS&rpar;](https://dev.to/bharatguptadev/free-git-native-sarif-triage-regression-gating-and-openvexcyclonedx-vex-for-private-repos-no-2cc8)
+- [I Gave Two AI Agents a Test That Was Wrong: 24 Runs, 3 Checks](https://dev.to/dr_delta234/i-gave-two-ai-agents-a-test-that-was-wrong-24-runs-3-checks-40ol)
+- [Modeling Champagne Bottle Formats &amp; Pour Sizes in TypeScript](https://dev.to/kandz/modeling-champagne-bottle-formats-pour-sizes-in-typescript-4d26)
+- [Plano de estudos DEA-C01 em 15 dias: o que estudar em cada dia &lpar;e quando NÃO marcar a prova de US$ 150&rpar;](https://dev.to/leandrocaladoapiglitch/plano-de-estudos-dea-c01-em-15-dias-o-que-estudar-em-cada-dia-e-quando-nao-marcar-a-prova-de-us-m8n)
+- [Firmware Assurance Lessons From the Public TOTOLINK N350RT Overflow](https://dev.to/onaeiuspkz/firmware-assurance-lessons-from-the-public-totolink-n350rt-overflow-4d16)
 <!-- BLOG-POST-LIST:END -->
 
 ---
