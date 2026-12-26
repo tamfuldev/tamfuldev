@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [Seberapa sering update Claude Code dan Codex bertabrakan saat berbagi satu Note memori di osFoundry?](https://dev.to/bbt-id/seberapa-sering-update-claude-code-dan-codex-bertabrakan-saat-berbagi-satu-note-memori-di-osfoundry-1cdj)
-- [When My Client Dashboard Fails to Load, It Says Zero Calls](https://dev.to/nabeelbaghoor/when-my-client-dashboard-fails-to-load-it-says-zero-calls-1dge)
-- [Let customers add a team as participants on a Jira Service Management portal request](https://dev.to/kayabyte/let-customers-add-a-team-as-participants-on-a-jira-service-management-portal-request-1oce)
-- [Refactoring a VS Code Extension into LSP with Claude Code: 303 Expects, None Changed](https://dev.to/recca0120/refactoring-a-vs-code-extension-into-lsp-with-claude-code-303-expects-none-changed-3nn3)
-- [How to reduce Confluence Cloud attachment and page-version storage](https://dev.to/kayabyte/how-to-reduce-confluence-cloud-attachment-and-page-version-storage-10c1)
+- [Per-Second vs Per-Request Billing for AI Video APIs](https://dev.to/yi_yi_75/per-second-vs-per-request-billing-for-ai-video-apis-1bbm)
+- [Si possono ricavare le dimensioni reali dei font di un sito dal suo file CSS?](https://dev.to/bestaitools-it/si-possono-ricavare-le-dimensioni-reali-dei-font-di-un-sito-dal-suo-file-css-5eo)
+- [Test the case where checkout reaches the server first](https://dev.to/tsukuyomi_jp/test-the-case-where-checkout-reaches-the-server-first-30e4)
+- [Consistent characters in Seedance with a four-panel character sheet](https://dev.to/sunsiyuan/consistent-characters-in-seedance-with-a-four-panel-character-sheet-1l1e)
+- [Building a Zero-Install Phone-to-PC File &amp; Folder Bridge in the Browser with WebRTC](https://dev.to/jadeydi/building-a-zero-install-phone-to-pc-file-folder-bridge-in-the-browser-with-webrtc-1dpe)
 <!-- BLOG-POST-LIST:END -->
 
 ---
