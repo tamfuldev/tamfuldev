@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [Free Git-Native SARIF Triage, Regression Gating, and OpenVEX/CycloneDX VEX for Private Repos &lpar;No $49/Seat GHAS&rpar;](https://dev.to/bharatguptadev/free-git-native-sarif-triage-regression-gating-and-openvexcyclonedx-vex-for-private-repos-no-2cc8)
-- [I Gave Two AI Agents a Test That Was Wrong: 24 Runs, 3 Checks](https://dev.to/dr_delta234/i-gave-two-ai-agents-a-test-that-was-wrong-24-runs-3-checks-40ol)
-- [Modeling Champagne Bottle Formats &amp; Pour Sizes in TypeScript](https://dev.to/kandz/modeling-champagne-bottle-formats-pour-sizes-in-typescript-4d26)
-- [Plano de estudos DEA-C01 em 15 dias: o que estudar em cada dia &lpar;e quando NÃO marcar a prova de US$ 150&rpar;](https://dev.to/leandrocaladoapiglitch/plano-de-estudos-dea-c01-em-15-dias-o-que-estudar-em-cada-dia-e-quando-nao-marcar-a-prova-de-us-m8n)
-- [Firmware Assurance Lessons From the Public TOTOLINK N350RT Overflow](https://dev.to/onaeiuspkz/firmware-assurance-lessons-from-the-public-totolink-n350rt-overflow-4d16)
+- [Cómo crear un sitio web pequeño con Claude Code y osFoundry sin perder el control de sus páginas](https://dev.to/bbt-es/como-crear-un-sitio-web-pequeno-con-claude-code-y-osfoundry-sin-perder-el-control-de-sus-paginas-2k57)
+- [$9B Robotics Boom, Pharma&#39;s 122K AI Users &amp; 4.6x Chip Inference Leap &lpar;Dec 27, 2026 · 5 AM IST&rpar;](https://dev.to/jhparmar/9b-robotics-boom-pharmas-122k-ai-users-46x-chip-inference-leap-dec-27-2026-5-am-ist-4kn1)
+- [63,063 Kodbox title matches are large enough to require ownership filters](https://dev.to/johnettwawers/63063-kodbox-title-matches-are-large-enough-to-require-ownership-filters-2af7)
+- [Search Google from the command bar](https://dev.to/jeremytenjo/search-google-from-the-command-bar-2k3l)
+- [DeepSeek Just Added Image Search to Its Search API — Here&#39;s How to Wire Live Web and Visual Search Into Codex](https://dev.to/xi_zhu/deepseek-just-added-image-search-to-its-search-api-heres-how-to-wire-live-web-and-visual-search-575l)
 <!-- BLOG-POST-LIST:END -->
 
 ---
