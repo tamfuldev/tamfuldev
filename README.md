@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [How to Let AI Agents Drive Your Android &amp; iOS Apps Without Burning 50k Tokens per Flow](https://dev.to/mstieblov/how-to-let-ai-agents-drive-your-android-ios-apps-without-burning-50k-tokens-per-flow-162j)
-- [Why Ansible -K Times Out on Ubuntu 26.04 &lpar;sudo-rs Prompt Change&rpar;](https://dev.to/schiff_heimlich/why-ansible-k-times-out-on-ubuntu-2604-sudo-rs-prompt-change-4j20)
-- [Я предложил рассудить семейные споры незнакомцев в рождество. 50+ согласились — вот о чём они на самом деле спорят](https://dev.to/debatora/ia-priedlozhil-rassudit-siemieinyie-spory-nieznakomtsiev-v-rozhdiestvo-50-soghlasilis-vot-o-chiom-oni-na-45ko)
-- [Building Custom React Blocks for the Gutenberg | Shiv Parmar](https://dev.to/shiv_parmar/building-custom-react-blocks-for-the-gutenberg-shiv-parmar-596o)
-- [How to host a Node.js app and MongoDB in one place](https://dev.to/eduard_piliposyan/how-to-host-a-nodejs-app-and-mongodb-in-one-place-o0g)
+- [How to check a WooCommerce bulk edit when the row counts look wrong](https://dev.to/mehdijabin/how-to-check-a-woocommerce-bulk-edit-when-the-row-counts-look-wrong-58fb)
+- [What your on-call person sees when a page breaks but the server says 200](https://dev.to/eli_12happy/what-your-on-call-person-sees-when-a-page-breaks-but-the-server-says-200-62h)
+- [Cross-Encoder Reranking in RAG: What the Second Model Actually Does](https://dev.to/no_by/cross-encoder-reranking-in-rag-what-the-second-model-actually-does-3omb)
+- [Introducing Flisk: We Launched 5 Products for Developers, AI Agents, and the Open-Source Community](https://dev.to/flisk/introducing-flisk-we-launched-5-products-for-developers-ai-agents-and-the-open-source-community-476p)
+- [1 Timestamp at Byte 29 Wipes Out 90% of Your LLM Prompt Cache &lpar;Interactive Diff&rpar;](https://dev.to/bytetobill/1-timestamp-at-byte-29-wipes-out-90-of-your-llm-prompt-cache-interactive-diff-3456)
 <!-- BLOG-POST-LIST:END -->
 
 ---
