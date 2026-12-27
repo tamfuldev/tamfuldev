@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [Xiu exposed an unauthenticated management API on port 8000 by default](https://dev.to/facilishz/xiu-exposed-an-unauthenticated-management-api-on-port-8000-by-default-5ehh)
-- [One skipped password complaint ten updates earlier flipped a billing ticket to Delivery](https://dev.to/nazeeh111/one-skipped-password-complaint-ten-updates-earlier-flipped-a-billing-ticket-to-delivery-55b)
-- [I Tried 728 Settings on 77 Trading Signals. Random Entries Did About the Same.](https://dev.to/ty_k_566e514dbf40c5da8340/i-tried-728-settings-on-77-trading-signals-random-entries-did-about-the-same-1g57)
-- [Why AI Object Removal Leaves Halos: 5 Mask Bugs We Fixed in Production](https://dev.to/zzhon_xe/why-ai-object-removal-leaves-halos-5-mask-bugs-we-fixed-in-production-379e)
-- [How I design law firm client intake automation with conflict checks](https://dev.to/samiullah156creator/how-i-design-law-firm-client-intake-automation-with-conflict-checks-3153)
+- [Coding on a Phone Sucks — So I Put a Linux Terminal and 4 AI Agents Inside One App](https://dev.to/spidertox/coding-on-a-phone-sucks-so-i-put-a-linux-terminal-and-4-ai-agents-inside-one-app-3le0)
+- [Your Website Looks Fast on Your Laptop. Your Customer Is on a Cheap Android.](https://dev.to/aujisse/your-website-looks-fast-on-your-laptop-your-customer-is-on-a-cheap-android-4o82)
+- [AI Captions in Bangla Are Broken in a Specific Way. Here Is the Fix](https://dev.to/faraz_farhan_83ed23a154a2/ai-captions-in-bangla-are-broken-in-a-specific-way-here-is-the-fix-53lh)
+- [Scoping a Mobile App Estimate: The Technical Cost Drivers Founders Miss](https://dev.to/webnx/scoping-a-mobile-app-estimate-the-technical-cost-drivers-founders-miss-5a94)
+- [14-Day Closed Testing Checklist: 30 Pre-Production Checks](https://dev.to/azizidev/14-day-closed-testing-checklist-30-pre-production-checks-3g7g)
 <!-- BLOG-POST-LIST:END -->
 
 ---
