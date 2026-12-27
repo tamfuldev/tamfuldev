@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [Cómo crear un sitio web pequeño con Claude Code y osFoundry sin perder el control de sus páginas](https://dev.to/bbt-es/como-crear-un-sitio-web-pequeno-con-claude-code-y-osfoundry-sin-perder-el-control-de-sus-paginas-2k57)
-- [$9B Robotics Boom, Pharma&#39;s 122K AI Users &amp; 4.6x Chip Inference Leap &lpar;Dec 27, 2026 · 5 AM IST&rpar;](https://dev.to/jhparmar/9b-robotics-boom-pharmas-122k-ai-users-46x-chip-inference-leap-dec-27-2026-5-am-ist-4kn1)
-- [63,063 Kodbox title matches are large enough to require ownership filters](https://dev.to/johnettwawers/63063-kodbox-title-matches-are-large-enough-to-require-ownership-filters-2af7)
-- [Search Google from the command bar](https://dev.to/jeremytenjo/search-google-from-the-command-bar-2k3l)
-- [DeepSeek Just Added Image Search to Its Search API — Here&#39;s How to Wire Live Web and Visual Search Into Codex](https://dev.to/xi_zhu/deepseek-just-added-image-search-to-its-search-api-heres-how-to-wire-live-web-and-visual-search-575l)
+- [Xiu exposed an unauthenticated management API on port 8000 by default](https://dev.to/facilishz/xiu-exposed-an-unauthenticated-management-api-on-port-8000-by-default-5ehh)
+- [One skipped password complaint ten updates earlier flipped a billing ticket to Delivery](https://dev.to/nazeeh111/one-skipped-password-complaint-ten-updates-earlier-flipped-a-billing-ticket-to-delivery-55b)
+- [I Tried 728 Settings on 77 Trading Signals. Random Entries Did About the Same.](https://dev.to/ty_k_566e514dbf40c5da8340/i-tried-728-settings-on-77-trading-signals-random-entries-did-about-the-same-1g57)
+- [Why AI Object Removal Leaves Halos: 5 Mask Bugs We Fixed in Production](https://dev.to/zzhon_xe/why-ai-object-removal-leaves-halos-5-mask-bugs-we-fixed-in-production-379e)
+- [How I design law firm client intake automation with conflict checks](https://dev.to/samiullah156creator/how-i-design-law-firm-client-intake-automation-with-conflict-checks-3153)
 <!-- BLOG-POST-LIST:END -->
 
 ---
