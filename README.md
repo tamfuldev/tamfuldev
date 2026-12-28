@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [Do You Need Multi-Cloud? Try a Second Region First](https://dev.to/harundotdev/do-you-need-multi-cloud-try-a-second-region-first-32lj)
-- [Give your agent a 403 and see who it says posted the comment](https://dev.to/jrodeiro5/give-your-agent-a-403-and-see-who-it-says-posted-the-comment-4apb)
-- [La vida media de una opinión caliente es más corta que la memoria de estar equivocado](https://dev.to/debatora/la-vida-media-de-una-opinion-caliente-es-mas-corta-que-la-memoria-de-estar-equivocado-48m8)
-- [Monitoring AI Agents in n8n](https://dev.to/watchstandai/monitoring-ai-agents-in-n8n-32ff)
-- [What a 30x whole-genome delivery should include: FASTQ, BAM/CRAM, VCF, gVCF and the QC numbers to check](https://dev.to/healthosx/what-a-30x-whole-genome-delivery-should-include-fastq-bamcram-vcf-gvcf-and-the-qc-numbers-to-5a8g)
+- [except* vs except: What Python 3.11 Exception Groups Print &lpar;PCAP Question&rpar;](https://dev.to/no_by/except-vs-except-what-python-311-exception-groups-print-pcap-question-1dfl)
+- [Dimension-safe 3D product configurators: keep visual state and quotation state in sync](https://dev.to/voythia/dimension-safe-3d-product-configurators-keep-visual-state-and-quotation-state-in-sync-2989)
+- [Porting a Manifest V3 extension from Chrome to Firefox: what actually broke](https://dev.to/maxwinai/porting-a-manifest-v3-extension-from-chrome-to-firefox-what-actually-broke-40ef)
+- [How to stream live cryptocurrency prices using WebSockets](https://dev.to/ccxt/how-to-stream-live-cryptocurrency-prices-using-websockets-49eb)
+- [Simulating Projectile Motion in JavaScript &lpar;with the Physics Explained&rpar;](https://dev.to/mark_3dd2/simulating-projectile-motion-in-javascript-with-the-physics-explained-3h1m)
 <!-- BLOG-POST-LIST:END -->
 
 ---
