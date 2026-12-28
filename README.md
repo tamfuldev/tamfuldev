@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [Alarm off. Instagram open. Still in bed. What are the best apps to help me quit social media, or at least use it less? &lpar;2027&rpar;](https://dev.to/ayumu_kitabayashi_8e0de96/alarm-off-instagram-open-still-in-bed-what-are-the-best-apps-to-help-me-quit-social-media-or-at-g25)
-- [Pre-PO Ceramic BOM Schema Checks: Blocking Calibre Drift and Wet-Slip Gaps in Hotel Tenders](https://dev.to/wesley_hernandezb_53b0ac2/pre-po-ceramic-bom-schema-checks-blocking-calibre-drift-and-wet-slip-gaps-in-hotel-tenders-4k1o)
-- [Kling 4.5 Preview API: two editions, model ids and draft mode](https://dev.to/sunsiyuan/kling-45-preview-api-two-editions-model-ids-and-draft-mode-4ec4)
-- [Prototype pollution: one merge changes every lookup](https://dev.to/hackbox/prototype-pollution-one-merge-changes-every-lookup-1938)
-- [Reading a QR code from a screenshot in the browser, without uploading it](https://dev.to/anass_wac/reading-a-qr-code-from-a-screenshot-in-the-browser-without-uploading-it-2b9d)
+- [Do You Need Multi-Cloud? Try a Second Region First](https://dev.to/harundotdev/do-you-need-multi-cloud-try-a-second-region-first-32lj)
+- [Give your agent a 403 and see who it says posted the comment](https://dev.to/jrodeiro5/give-your-agent-a-403-and-see-who-it-says-posted-the-comment-4apb)
+- [La vida media de una opinión caliente es más corta que la memoria de estar equivocado](https://dev.to/debatora/la-vida-media-de-una-opinion-caliente-es-mas-corta-que-la-memoria-de-estar-equivocado-48m8)
+- [Monitoring AI Agents in n8n](https://dev.to/watchstandai/monitoring-ai-agents-in-n8n-32ff)
+- [What a 30x whole-genome delivery should include: FASTQ, BAM/CRAM, VCF, gVCF and the QC numbers to check](https://dev.to/healthosx/what-a-30x-whole-genome-delivery-should-include-fastq-bamcram-vcf-gvcf-and-the-qc-numbers-to-5a8g)
 <!-- BLOG-POST-LIST:END -->
 
 ---
