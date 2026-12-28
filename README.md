@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [How to check a WooCommerce bulk edit when the row counts look wrong](https://dev.to/mehdijabin/how-to-check-a-woocommerce-bulk-edit-when-the-row-counts-look-wrong-58fb)
-- [What your on-call person sees when a page breaks but the server says 200](https://dev.to/eli_12happy/what-your-on-call-person-sees-when-a-page-breaks-but-the-server-says-200-62h)
-- [Cross-Encoder Reranking in RAG: What the Second Model Actually Does](https://dev.to/no_by/cross-encoder-reranking-in-rag-what-the-second-model-actually-does-3omb)
-- [Introducing Flisk: We Launched 5 Products for Developers, AI Agents, and the Open-Source Community](https://dev.to/flisk/introducing-flisk-we-launched-5-products-for-developers-ai-agents-and-the-open-source-community-476p)
-- [1 Timestamp at Byte 29 Wipes Out 90% of Your LLM Prompt Cache &lpar;Interactive Diff&rpar;](https://dev.to/bytetobill/1-timestamp-at-byte-29-wipes-out-90-of-your-llm-prompt-cache-interactive-diff-3456)
+- [Alarm off. Instagram open. Still in bed. What are the best apps to help me quit social media, or at least use it less? &lpar;2027&rpar;](https://dev.to/ayumu_kitabayashi_8e0de96/alarm-off-instagram-open-still-in-bed-what-are-the-best-apps-to-help-me-quit-social-media-or-at-g25)
+- [Pre-PO Ceramic BOM Schema Checks: Blocking Calibre Drift and Wet-Slip Gaps in Hotel Tenders](https://dev.to/wesley_hernandezb_53b0ac2/pre-po-ceramic-bom-schema-checks-blocking-calibre-drift-and-wet-slip-gaps-in-hotel-tenders-4k1o)
+- [Kling 4.5 Preview API: two editions, model ids and draft mode](https://dev.to/sunsiyuan/kling-45-preview-api-two-editions-model-ids-and-draft-mode-4ec4)
+- [Prototype pollution: one merge changes every lookup](https://dev.to/hackbox/prototype-pollution-one-merge-changes-every-lookup-1938)
+- [Reading a QR code from a screenshot in the browser, without uploading it](https://dev.to/anass_wac/reading-a-qr-code-from-a-screenshot-in-the-browser-without-uploading-it-2b9d)
 <!-- BLOG-POST-LIST:END -->
 
 ---
