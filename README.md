@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [Building a 14D Football Probability &amp; Exact Score Engine: Bivariate Poisson, Odds Conservation, and an Open GitHub Audit](https://dev.to/pankou_me/building-a-14d-football-probability-exact-score-engine-bivariate-poisson-odds-conservation-and-2d91)
-- [PaperCut NG/MF Under Active Attack: A Version Check and Compromise Review Runbook](https://dev.to/affix_centersoftechserv/papercut-ngmf-under-active-attack-a-version-check-and-compromise-review-runbook-35fd)
-- [Merging phone photos into one PDF without uploading them](https://dev.to/muhammad_ismail/merging-phone-photos-into-one-pdf-without-uploading-them-2de6)
-- [Salesforce AppExchange: Choosing Apps Your Org Will Actually Keep](https://dev.to/rohanmehta/salesforce-appexchange-choosing-apps-your-org-will-actually-keep-75j)
-- [OWASP LLM v2.0 &amp; NIST AI 600‑1 Procurement Kit with CLI](https://dev.to/prathamesh_patil_15905940/owasp-llm-v20-nist-ai-600-1-procurement-kit-with-cli-1kn1)
+- [Why syntax type-checkers aren&#39;t enough for AI-generated backend code](https://dev.to/yosefn/why-syntax-type-checkers-arent-enough-for-ai-generated-backend-code-2o1k)
+- [I built a 100% local Chrome extension to blur emails, API keys, and card numbers before screen sharing](https://dev.to/nuli5/i-built-a-100-local-chrome-extension-to-blur-emails-api-keys-and-card-numbers-before-screen-4l0j)
+- [Why I&#39;m planning to use separate endpoints with shared logic for likes in Axion](https://dev.to/startupcafe/why-im-planning-to-use-separate-endpoints-with-shared-logic-for-likes-in-axion-k0j)
+- [Why Silent fillna&lpar;0&rpar; and Naive drop_duplicates&lpar;&rpar; Corrupt E-Commerce Margin KPIs in Python &amp; Pandas](https://dev.to/quantomist/why-silent-fillna0-and-naive-dropduplicates-corrupt-e-commerce-margin-kpis-in-python-pandas-423p)
+- [Open Source Coding Agent CLIs for Non-Interactive CI on Your Own Machine &lpar;2026&rpar;: OpenHands vs OpenCode vs goose](https://dev.to/potluck/open-source-coding-agent-clis-for-non-interactive-ci-on-your-own-machine-2026-openhands-vs-2d70)
 <!-- BLOG-POST-LIST:END -->
 
 ---
