@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [except* vs except: What Python 3.11 Exception Groups Print &lpar;PCAP Question&rpar;](https://dev.to/no_by/except-vs-except-what-python-311-exception-groups-print-pcap-question-1dfl)
-- [Dimension-safe 3D product configurators: keep visual state and quotation state in sync](https://dev.to/voythia/dimension-safe-3d-product-configurators-keep-visual-state-and-quotation-state-in-sync-2989)
-- [Porting a Manifest V3 extension from Chrome to Firefox: what actually broke](https://dev.to/maxwinai/porting-a-manifest-v3-extension-from-chrome-to-firefox-what-actually-broke-40ef)
-- [How to stream live cryptocurrency prices using WebSockets](https://dev.to/ccxt/how-to-stream-live-cryptocurrency-prices-using-websockets-49eb)
-- [Simulating Projectile Motion in JavaScript &lpar;with the Physics Explained&rpar;](https://dev.to/mark_3dd2/simulating-projectile-motion-in-javascript-with-the-physics-explained-3h1m)
+- [Migrating Coze Workflows to Open-Source Dify DSL &lpar;.yml&rpar;: Node Mapping, Python Code Fixes &amp; HTTP Plugin Bridges](https://dev.to/solxnp_wj/migrating-coze-workflows-to-open-source-dify-dsl-yml-node-mapping-python-code-fixes-http-4df1)
+- [Shopify Stops Injecting ScriptTags on March 1, 2027 — Rewriting Custom Affiliate &amp; Tracking Scripts Into Sandbox-Safe Web Pixels](https://dev.to/solxnp_wj/shopify-stops-injecting-scripttags-on-march-1-2027-rewriting-custom-affiliate-tracking-scripts-21la)
+- [Fuzzy dedupe at 85% got 15 of 21 pairs wrong, and no threshold fixes it](https://dev.to/dealerstealer/fuzzy-dedupe-at-85-got-15-of-21-pairs-wrong-and-no-threshold-fixes-it-228f)
+- [Claude 3D Builds Beta Adds Editable Models and CAD Exports](https://dev.to/jimclydegm/claude-3d-builds-beta-adds-editable-models-and-cad-exports-2mn)
+- [Google Antigravity Resets Gemini Quota, Keeps Weekly Date](https://dev.to/jimclydegm/google-antigravity-resets-gemini-quota-keeps-weekly-date-1nf3)
 <!-- BLOG-POST-LIST:END -->
 
 ---
