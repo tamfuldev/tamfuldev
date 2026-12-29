@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [Migrating Coze Workflows to Open-Source Dify DSL &lpar;.yml&rpar;: Node Mapping, Python Code Fixes &amp; HTTP Plugin Bridges](https://dev.to/solxnp_wj/migrating-coze-workflows-to-open-source-dify-dsl-yml-node-mapping-python-code-fixes-http-4df1)
-- [Shopify Stops Injecting ScriptTags on March 1, 2027 — Rewriting Custom Affiliate &amp; Tracking Scripts Into Sandbox-Safe Web Pixels](https://dev.to/solxnp_wj/shopify-stops-injecting-scripttags-on-march-1-2027-rewriting-custom-affiliate-tracking-scripts-21la)
-- [Fuzzy dedupe at 85% got 15 of 21 pairs wrong, and no threshold fixes it](https://dev.to/dealerstealer/fuzzy-dedupe-at-85-got-15-of-21-pairs-wrong-and-no-threshold-fixes-it-228f)
-- [Claude 3D Builds Beta Adds Editable Models and CAD Exports](https://dev.to/jimclydegm/claude-3d-builds-beta-adds-editable-models-and-cad-exports-2mn)
-- [Google Antigravity Resets Gemini Quota, Keeps Weekly Date](https://dev.to/jimclydegm/google-antigravity-resets-gemini-quota-keeps-weekly-date-1nf3)
+- [Building a 14D Football Probability &amp; Exact Score Engine: Bivariate Poisson, Odds Conservation, and an Open GitHub Audit](https://dev.to/pankou_me/building-a-14d-football-probability-exact-score-engine-bivariate-poisson-odds-conservation-and-2d91)
+- [PaperCut NG/MF Under Active Attack: A Version Check and Compromise Review Runbook](https://dev.to/affix_centersoftechserv/papercut-ngmf-under-active-attack-a-version-check-and-compromise-review-runbook-35fd)
+- [Merging phone photos into one PDF without uploading them](https://dev.to/muhammad_ismail/merging-phone-photos-into-one-pdf-without-uploading-them-2de6)
+- [Salesforce AppExchange: Choosing Apps Your Org Will Actually Keep](https://dev.to/rohanmehta/salesforce-appexchange-choosing-apps-your-org-will-actually-keep-75j)
+- [OWASP LLM v2.0 &amp; NIST AI 600‑1 Procurement Kit with CLI](https://dev.to/prathamesh_patil_15905940/owasp-llm-v20-nist-ai-600-1-procurement-kit-with-cli-1kn1)
 <!-- BLOG-POST-LIST:END -->
 
 ---
