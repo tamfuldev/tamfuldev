@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [Check AI agent permissions where the action happens](https://dev.to/kevinicampbell/check-ai-agent-permissions-where-the-action-happens-cfc)
-- [Why Your Flutter App Needs a Lifecycle-Aware Event Limiter &lpar;and Why Standard Debouncers Fail&rpar;](https://dev.to/brewkits/why-your-flutter-app-needs-a-lifecycle-aware-event-limiter-and-why-standard-debouncers-fail-24pd)
-- [Auditing OpenAI Help Article 20001763: ChatGPT Search Signals, Query Rewriting, and Crawler Checks](https://dev.to/slivenred/auditing-openai-help-article-20001763-chatgpt-search-signals-query-rewriting-and-crawler-checks-122k)
-- [My Internship at Simply FRENCH as a BTech IT Student: What I Learned](https://dev.to/priyanka20089000gmailcom/my-internship-at-simply-french-as-a-btech-it-student-what-i-learned-5kg)
-- [If AI Killed Coding, Why Am I So Busy?](https://dev.to/cppshane/if-ai-killed-coding-why-am-i-so-busy-20gg)
+- [What happens when no one understands the entire code?](https://dev.to/raabesmps/what-happens-when-no-one-understands-the-entire-code-2fn0)
+- [A live region in PHP with no polling and no client code of your own](https://dev.to/syntaxwanderer_26/a-live-region-in-php-with-no-polling-and-no-client-code-of-your-own-41pi)
+- [Before 2027: Audit Gemini API Spending, Auto-Reloads, and Shared Billing Accounts](https://dev.to/tg960_t_2fe3a4c1a404058ad/before-2027-audit-gemini-api-spending-auto-reloads-and-shared-billing-accounts-5apc)
+- [Unattended Coding Agents: Machine Identity, Not a Login](https://dev.to/ibrahim_moustafa_0b93eaa8/unattended-coding-agents-machine-identity-not-a-login-4p5a)
+- [Balancing Productivity and Trust in the Modern Workplace](https://dev.to/akhil_vibhakar/balancing-productivity-and-trust-in-the-modern-workplace-314c)
 <!-- BLOG-POST-LIST:END -->
 
 ---
