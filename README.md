@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [What happens when no one understands the entire code?](https://dev.to/raabesmps/what-happens-when-no-one-understands-the-entire-code-2fn0)
-- [A live region in PHP with no polling and no client code of your own](https://dev.to/syntaxwanderer_26/a-live-region-in-php-with-no-polling-and-no-client-code-of-your-own-41pi)
-- [Before 2027: Audit Gemini API Spending, Auto-Reloads, and Shared Billing Accounts](https://dev.to/tg960_t_2fe3a4c1a404058ad/before-2027-audit-gemini-api-spending-auto-reloads-and-shared-billing-accounts-5apc)
-- [Unattended Coding Agents: Machine Identity, Not a Login](https://dev.to/ibrahim_moustafa_0b93eaa8/unattended-coding-agents-machine-identity-not-a-login-4p5a)
-- [Balancing Productivity and Trust in the Modern Workplace](https://dev.to/akhil_vibhakar/balancing-productivity-and-trust-in-the-modern-workplace-314c)
+- [Pixel 7a &lpar;lynx&rpar;: factory image or custom ROM, and how to go back](https://dev.to/doctorfixpro/pixel-7a-lynx-factory-image-or-custom-rom-and-how-to-go-back-5426)
+- [Building a Per-MID Chargeback Ratio Monitor Across Multiple Acquirers](https://dev.to/chargebacks911/building-a-per-mid-chargeback-ratio-monitor-across-multiple-acquirers-lg5)
+- [How I Sped Up HNSW Index Construction in Go with ILP, SIMD, and Batching](https://dev.to/daria_smyr/how-i-sped-up-hnsw-index-construction-in-go-with-ilp-simd-and-batching-24o3)
+- [Redmi Note 13 Pro 5G / POCO X6 5G &lpar;garnet&rpar;: every ROM that still ships builds](https://dev.to/doctorfixpro/redmi-note-13-pro-5g-poco-x6-5g-garnet-every-rom-that-still-ships-builds-4g1k)
+- [Why Vibe Coding Fails in Production &lpar;and the CLI We Built to Fix It&rpar;](https://dev.to/braganetx/why-vibe-coding-fails-in-production-and-the-cli-we-built-to-fix-it-n08)
 <!-- BLOG-POST-LIST:END -->
 
 ---
