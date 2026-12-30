@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [Seven free AI tools that run on your own computer &lpar;2026&rpar;](https://dev.to/ainestguide/seven-free-ai-tools-that-run-on-your-own-computer-2026-2j72)
-- [Auditing Your AI Agent Trust Boundaries for 2027: OS Sandboxes, Cloud Browser Permissions, App Check &amp; WAF Defense](https://dev.to/pulsar-k/auditing-your-ai-agent-trust-boundaries-for-2027-os-sandboxes-cloud-browser-permissions-app-5ce1)
-- [I Audited 8 Global &amp; Thai Enterprise Websites for AI Search Readiness &lpar;GEO&rpar; — Checking 18 AI Bots &amp; Generating /llms.txt With Zero Paid LLM APIs](https://dev.to/kengdudee/i-audited-8-global-thai-enterprise-websites-for-ai-search-readiness-geo-checking-18-ai-bots--2dl7)
-- [Why I Built a Zero-Log JSON &amp; YAML Security Workbench &lpar;That Works Offline&rpar;](https://dev.to/anwariqbaldawar/why-i-built-a-zero-log-json-yaml-security-workbench-that-works-offline-3e29)
-- [Securing the Nu Html Checker: Preventing Remote‑Code Execution via Untrusted Schemas](https://dev.to/mohammed_emad/securing-the-nu-html-checker-preventing-remote-code-execution-via-untrusted-schemas-4h49)
+- [Check AI agent permissions where the action happens](https://dev.to/kevinicampbell/check-ai-agent-permissions-where-the-action-happens-cfc)
+- [Why Your Flutter App Needs a Lifecycle-Aware Event Limiter &lpar;and Why Standard Debouncers Fail&rpar;](https://dev.to/brewkits/why-your-flutter-app-needs-a-lifecycle-aware-event-limiter-and-why-standard-debouncers-fail-24pd)
+- [Auditing OpenAI Help Article 20001763: ChatGPT Search Signals, Query Rewriting, and Crawler Checks](https://dev.to/slivenred/auditing-openai-help-article-20001763-chatgpt-search-signals-query-rewriting-and-crawler-checks-122k)
+- [My Internship at Simply FRENCH as a BTech IT Student: What I Learned](https://dev.to/priyanka20089000gmailcom/my-internship-at-simply-french-as-a-btech-it-student-what-i-learned-5kg)
+- [If AI Killed Coding, Why Am I So Busy?](https://dev.to/cppshane/if-ai-killed-coding-why-am-i-so-busy-20gg)
 <!-- BLOG-POST-LIST:END -->
 
 ---
