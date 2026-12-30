@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [Why syntax type-checkers aren&#39;t enough for AI-generated backend code](https://dev.to/yosefn/why-syntax-type-checkers-arent-enough-for-ai-generated-backend-code-2o1k)
-- [I built a 100% local Chrome extension to blur emails, API keys, and card numbers before screen sharing](https://dev.to/nuli5/i-built-a-100-local-chrome-extension-to-blur-emails-api-keys-and-card-numbers-before-screen-4l0j)
-- [Why I&#39;m planning to use separate endpoints with shared logic for likes in Axion](https://dev.to/startupcafe/why-im-planning-to-use-separate-endpoints-with-shared-logic-for-likes-in-axion-k0j)
-- [Why Silent fillna&lpar;0&rpar; and Naive drop_duplicates&lpar;&rpar; Corrupt E-Commerce Margin KPIs in Python &amp; Pandas](https://dev.to/quantomist/why-silent-fillna0-and-naive-dropduplicates-corrupt-e-commerce-margin-kpis-in-python-pandas-423p)
-- [Open Source Coding Agent CLIs for Non-Interactive CI on Your Own Machine &lpar;2026&rpar;: OpenHands vs OpenCode vs goose](https://dev.to/potluck/open-source-coding-agent-clis-for-non-interactive-ci-on-your-own-machine-2026-openhands-vs-2d70)
+- [Seven free AI tools that run on your own computer &lpar;2026&rpar;](https://dev.to/ainestguide/seven-free-ai-tools-that-run-on-your-own-computer-2026-2j72)
+- [Auditing Your AI Agent Trust Boundaries for 2027: OS Sandboxes, Cloud Browser Permissions, App Check &amp; WAF Defense](https://dev.to/pulsar-k/auditing-your-ai-agent-trust-boundaries-for-2027-os-sandboxes-cloud-browser-permissions-app-5ce1)
+- [I Audited 8 Global &amp; Thai Enterprise Websites for AI Search Readiness &lpar;GEO&rpar; — Checking 18 AI Bots &amp; Generating /llms.txt With Zero Paid LLM APIs](https://dev.to/kengdudee/i-audited-8-global-thai-enterprise-websites-for-ai-search-readiness-geo-checking-18-ai-bots--2dl7)
+- [Why I Built a Zero-Log JSON &amp; YAML Security Workbench &lpar;That Works Offline&rpar;](https://dev.to/anwariqbaldawar/why-i-built-a-zero-log-json-yaml-security-workbench-that-works-offline-3e29)
+- [Securing the Nu Html Checker: Preventing Remote‑Code Execution via Untrusted Schemas](https://dev.to/mohammed_emad/securing-the-nu-html-checker-preventing-remote-code-execution-via-untrusted-schemas-4h49)
 <!-- BLOG-POST-LIST:END -->
 
 ---
