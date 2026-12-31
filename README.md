@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [Pixel 7a &lpar;lynx&rpar;: factory image or custom ROM, and how to go back](https://dev.to/doctorfixpro/pixel-7a-lynx-factory-image-or-custom-rom-and-how-to-go-back-5426)
-- [Building a Per-MID Chargeback Ratio Monitor Across Multiple Acquirers](https://dev.to/chargebacks911/building-a-per-mid-chargeback-ratio-monitor-across-multiple-acquirers-lg5)
-- [How I Sped Up HNSW Index Construction in Go with ILP, SIMD, and Batching](https://dev.to/daria_smyr/how-i-sped-up-hnsw-index-construction-in-go-with-ilp-simd-and-batching-24o3)
-- [Redmi Note 13 Pro 5G / POCO X6 5G &lpar;garnet&rpar;: every ROM that still ships builds](https://dev.to/doctorfixpro/redmi-note-13-pro-5g-poco-x6-5g-garnet-every-rom-that-still-ships-builds-4g1k)
-- [Why Vibe Coding Fails in Production &lpar;and the CLI We Built to Fix It&rpar;](https://dev.to/braganetx/why-vibe-coding-fails-in-production-and-the-cli-we-built-to-fix-it-n08)
+- [Managed Agent Security: How the Mythos Breach Exposed the Industry’s Weakest Link](https://dev.to/metechtech/managed-agent-security-how-the-mythos-breach-exposed-the-industrys-weakest-link-36l0)
+- [Counting Who Actually Reaches a Model Grant, Before You Change It](https://dev.to/luciasantos82/counting-who-actually-reaches-a-model-grant-before-you-change-it-67b)
+- [3DoF vs. 6DoF: How Headset Tracking Works](https://dev.to/jojofu/3dof-vs-6dof-how-headset-tracking-works-2g6d)
+- [How to Send Email from an AI Agent with MCP &lpar;Claude Code and Cursor&rpar;](https://dev.to/pangeran888/how-to-send-email-from-an-ai-agent-with-mcp-claude-code-and-cursor-281m)
+- [My Goals for 2027: Turn Ten Days of Shipping Into a Year of It](https://dev.to/shanye/my-goals-for-2027-turn-ten-days-of-shipping-into-a-year-of-it-4cj4)
 <!-- BLOG-POST-LIST:END -->
 
 ---
