@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [Managed Agent Security: How the Mythos Breach Exposed the Industry’s Weakest Link](https://dev.to/metechtech/managed-agent-security-how-the-mythos-breach-exposed-the-industrys-weakest-link-36l0)
-- [Counting Who Actually Reaches a Model Grant, Before You Change It](https://dev.to/luciasantos82/counting-who-actually-reaches-a-model-grant-before-you-change-it-67b)
-- [3DoF vs. 6DoF: How Headset Tracking Works](https://dev.to/jojofu/3dof-vs-6dof-how-headset-tracking-works-2g6d)
-- [How to Send Email from an AI Agent with MCP &lpar;Claude Code and Cursor&rpar;](https://dev.to/pangeran888/how-to-send-email-from-an-ai-agent-with-mcp-claude-code-and-cursor-281m)
-- [My Goals for 2027: Turn Ten Days of Shipping Into a Year of It](https://dev.to/shanye/my-goals-for-2027-turn-ten-days-of-shipping-into-a-year-of-it-4cj4)
+- [Rotating vs Sticky Proxy Sessions: When to Use Which](https://dev.to/smsbulk_api/rotating-vs-sticky-proxy-sessions-when-to-use-which-50id)
+- [Giving AI Agents SMS Verification with MCP: A Developer&#39;s Tutorial](https://dev.to/smsbulk_api/giving-ai-agents-sms-verification-with-mcp-a-developers-tutorial-4lk3)
+- [Conditional Statements in JavaScript](https://dev.to/guru_moorthi_3/conditional-statements-in-javascript-27l5)
+- [Publishing time-sensitive price data without pretending it is live: a 31 December 2026 snapshot](https://dev.to/club_gas_prices/publishing-time-sensitive-price-data-without-pretending-it-is-live-a-31-december-2026-snapshot-2hbc)
+- [How Do AI Agents Differ From Large Language Models?](https://dev.to/kami_butt_69b922ade8de012/how-do-ai-agents-differ-from-large-language-models-2l4h)
 <!-- BLOG-POST-LIST:END -->
 
 ---
