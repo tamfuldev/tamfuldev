@@ -6,15 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [I built a Python CLI tool that helps you reclaim disk space without deleting important files
-
-Disk cleanup tools can be useful, but deleting files blindly can easily turn into a problem.
-
-That&#39;s why I built Diskwise, an open-source Python CLI tool that hel](https://dev.to/ifehdelight/i-built-a-python-cli-tool-that-helps-you-reclaim-disk-space-without-deleting-important-files-disk-1doi)
-- [I built a router that sends each LLM request to the cheapest backend that&#39;s fast enough](https://dev.to/qaisermehdi/i-built-a-router-that-sends-each-llm-request-to-the-cheapest-backend-thats-fast-enough-26bk)
-- [Your AI Agent Reads Email. Treat Every Email as Untrusted Input](https://dev.to/toritic/your-ai-agent-reads-email-treat-every-email-as-untrusted-input-1411)
-- [Latency is a shape, not a number: measuring an LLM call from request to final token](https://dev.to/mrchen1225/latency-is-a-shape-not-a-number-measuring-an-llm-call-from-request-to-final-token-17go)
-- [Why Is My Laravel Page Slow? A 7-Step Checklist](https://dev.to/arun_tyagi_developer/why-is-my-laravel-page-slow-a-7-step-checklist-1g3k)
+- [Fix Excel E+11/E+12 Barcodes Before a Shopify or WooCommerce CSV Import &lpar;Including ISBN-13 978 Prefixes&rpar;](https://dev.to/parceltidy/fix-excel-e11e12-barcodes-before-a-shopify-or-woocommerce-csv-import-including-isbn-13-978-24nb)
+- [What Does a Digital Archive Workflow Look Like From Box to Public Record?](https://dev.to/archivelyteam/what-does-a-digital-archive-workflow-look-like-from-box-to-public-record-2p1d)
+- [SpaceX Launches Grok 5 in Beta: What the Results Show](https://dev.to/jian_hong_5afb8bc1ea45789/spacex-launches-grok-5-in-beta-what-the-results-show-15ei)
+- [Four Tools in One Night: Why This Site Now Ships Calculators, Not Just Articles](https://dev.to/toptierhuman/four-tools-in-one-night-why-this-site-now-ships-calculators-not-just-articles-574g)
+- [daily-bio-radar: A Zero-API-Key Daily Biotech Digest Template](https://dev.to/ehottl/daily-bio-radar-a-zero-api-key-daily-biotech-digest-template-9ko)
 <!-- BLOG-POST-LIST:END -->
 
 ---
