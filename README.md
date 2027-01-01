@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [In-house, краудсорсинг или managed-подрядчик разметки данных по 152-ФЗ и NDA: сравнение TCO и качества](https://dev.to/andrai_research/in-house-kraudsorsingh-ili-managed-podriadchik-razmietki-dannykh-po-152-fz-i-nda-sravnieniie-tco-i-3i9i)
-- [Blood: Exploring a Programming Language That Combines Ownership, Typed Effects and Built-In Testing](https://dev.to/tejas_yadavalli/blood-exploring-a-programming-language-that-combines-ownership-typed-effects-and-built-in-testing-21k6)
-- [I Built my Own Programming Language using Python and LLVM, I need feedback.](https://dev.to/apurvprj/i-built-my-own-programming-language-using-python-and-llvm-i-need-feedback-3629)
-- [cryptship | Part 4 — v0.3.0: Attested Key Protocol, Machine Seats &amp; Outage Grace](https://dev.to/ai2th/cryptship-part-4-v030-attested-key-protocol-machine-seats-outage-grace-p4f)
-- [5 openpyxl Mistakes That Quietly Damage Excel Files](https://dev.to/vipul_rathod/5-openpyxl-mistakes-that-quietly-damage-excel-files-4gkn)
+- [Why Did My LEFT JOIN Turn $60 Into $120? A SQL Interview Walkthrough](https://dev.to/emilywoodsnyc/why-did-my-left-join-turn-60-into-120-a-sql-interview-walkthrough-12om)
+- [Why your rotated PDF opens sideways again](https://dev.to/onepdfplace/why-your-rotated-pdf-opens-sideways-again-1gld)
+- [We fixed a 9B Bosnian tool-calling model by using the right format: Mujo Agent LoRA v3 &lpar;0.900 / 0.923&rpar;](https://dev.to/renatoschustdot/we-fixed-a-9b-bosnian-tool-calling-model-by-using-the-right-format-mujo-agent-lora-v3-0900--456e)
+- [327 Chinese Surnames, 382 Historical Figures, and Why Name Meaning Needs a Real Source](https://dev.to/melisawrites/327-chinese-surnames-382-historical-figures-and-why-name-meaning-needs-a-real-source-58gb)
+- [CVE-2026-162911: An Incident-Response View of the PBX Risk](https://dev.to/onaeiuspkz/cve-2026-162911-an-incident-response-view-of-the-pbx-risk-3i0p)
 <!-- BLOG-POST-LIST:END -->
 
 ---
