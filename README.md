@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [Daily Update — Jan 1, 2027: Day 2 of Building Majlis Millat in Public](https://dev.to/aqeelailab/daily-update-jan-1-2027-day-2-of-building-majlis-millat-in-public-opk)
-- [SSH Service Failed to Start? sshd Causes and Fixes &lpar;2026&rpar;](https://dev.to/masitings/ssh-service-failed-to-start-sshd-causes-and-fixes-2026-3ah5)
-- [LoRA Rank, Alpha &amp; Learning Rate Settings &lpar;FLUX, Qwen, SDXL&rpar;](https://dev.to/furkangozukara/lora-rank-alpha-learning-rate-settings-flux-qwen-sdxl-446l)
-- [Happy New Year, DEV Community! 🚀 Here&#39;s to a year of sharing knowledge, building projects, solving problems, and growing together. Wishing every developer a creative, productive, and successful 2027! 💙](https://dev.to/devopswithravi/happy-new-year-dev-community-heres-to-a-year-of-sharing-knowledge-building-projects-solving-jj9)
-- [How a brand-new site got 4 of its 6 pages into Google in about 4 hours](https://dev.to/xiaozhi_writes/how-a-brand-new-site-got-4-of-its-6-pages-into-google-in-about-4-hours-4pjl)
+- [In-house, краудсорсинг или managed-подрядчик разметки данных по 152-ФЗ и NDA: сравнение TCO и качества](https://dev.to/andrai_research/in-house-kraudsorsingh-ili-managed-podriadchik-razmietki-dannykh-po-152-fz-i-nda-sravnieniie-tco-i-3i9i)
+- [Blood: Exploring a Programming Language That Combines Ownership, Typed Effects and Built-In Testing](https://dev.to/tejas_yadavalli/blood-exploring-a-programming-language-that-combines-ownership-typed-effects-and-built-in-testing-21k6)
+- [I Built my Own Programming Language using Python and LLVM, I need feedback.](https://dev.to/apurvprj/i-built-my-own-programming-language-using-python-and-llvm-i-need-feedback-3629)
+- [cryptship | Part 4 — v0.3.0: Attested Key Protocol, Machine Seats &amp; Outage Grace](https://dev.to/ai2th/cryptship-part-4-v030-attested-key-protocol-machine-seats-outage-grace-p4f)
+- [5 openpyxl Mistakes That Quietly Damage Excel Files](https://dev.to/vipul_rathod/5-openpyxl-mistakes-that-quietly-damage-excel-files-4gkn)
 <!-- BLOG-POST-LIST:END -->
 
 ---
