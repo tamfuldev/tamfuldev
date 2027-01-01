@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [Fix Excel E+11/E+12 Barcodes Before a Shopify or WooCommerce CSV Import &lpar;Including ISBN-13 978 Prefixes&rpar;](https://dev.to/parceltidy/fix-excel-e11e12-barcodes-before-a-shopify-or-woocommerce-csv-import-including-isbn-13-978-24nb)
-- [What Does a Digital Archive Workflow Look Like From Box to Public Record?](https://dev.to/archivelyteam/what-does-a-digital-archive-workflow-look-like-from-box-to-public-record-2p1d)
-- [SpaceX Launches Grok 5 in Beta: What the Results Show](https://dev.to/jian_hong_5afb8bc1ea45789/spacex-launches-grok-5-in-beta-what-the-results-show-15ei)
-- [Four Tools in One Night: Why This Site Now Ships Calculators, Not Just Articles](https://dev.to/toptierhuman/four-tools-in-one-night-why-this-site-now-ships-calculators-not-just-articles-574g)
-- [daily-bio-radar: A Zero-API-Key Daily Biotech Digest Template](https://dev.to/ehottl/daily-bio-radar-a-zero-api-key-daily-biotech-digest-template-9ko)
+- [Daily Update — Jan 1, 2027: Day 2 of Building Majlis Millat in Public](https://dev.to/aqeelailab/daily-update-jan-1-2027-day-2-of-building-majlis-millat-in-public-opk)
+- [SSH Service Failed to Start? sshd Causes and Fixes &lpar;2026&rpar;](https://dev.to/masitings/ssh-service-failed-to-start-sshd-causes-and-fixes-2026-3ah5)
+- [LoRA Rank, Alpha &amp; Learning Rate Settings &lpar;FLUX, Qwen, SDXL&rpar;](https://dev.to/furkangozukara/lora-rank-alpha-learning-rate-settings-flux-qwen-sdxl-446l)
+- [Happy New Year, DEV Community! 🚀 Here&#39;s to a year of sharing knowledge, building projects, solving problems, and growing together. Wishing every developer a creative, productive, and successful 2027! 💙](https://dev.to/devopswithravi/happy-new-year-dev-community-heres-to-a-year-of-sharing-knowledge-building-projects-solving-jj9)
+- [How a brand-new site got 4 of its 6 pages into Google in about 4 hours](https://dev.to/xiaozhi_writes/how-a-brand-new-site-got-4-of-its-6-pages-into-google-in-about-4-hours-4pjl)
 <!-- BLOG-POST-LIST:END -->
 
 ---
