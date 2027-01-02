@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [How to answer &quot;Why do you want to work here?&quot; on a tech job application &lpar;with examples&rpar;](https://dev.to/autoapplynow/how-to-answer-why-do-you-want-to-work-here-on-a-tech-job-application-with-examples-5893)
-- [How to calculate Gage R&amp;R with ANOVA: a worked example you can check](https://dev.to/ofactota/how-to-calculate-gage-rr-with-anova-a-worked-example-you-can-check-50m4)
-- [Differential fuzzing a JavaScript statistics library against R: lessons from 175 million comparisons](https://dev.to/naoyuki_umetani/differential-fuzzing-a-javascript-statistics-library-against-r-lessons-from-175-million-comparisons-53h8)
-- [Auditing 801 Real Pages Against Google&#39;s December 2026 Search Console AI Updates](https://dev.to/slivenred/auditing-801-real-pages-against-googles-december-2026-search-console-ai-updates-5dd8)
-- [How the Fortitude Bounty programme handles private security reports](https://dev.to/grexie/how-the-fortitude-bounty-programme-handles-private-security-reports-3a9k)
+- [Generating Clean URL Slugs with stdlib string in Nevaarize Programming Language](https://dev.to/gtkrshnaaa/generating-clean-url-slugs-with-stdlib-string-in-nevaarize-programming-language-4egm)
+- [Splitting Bills with Integer Cents and Destructuring in Nevaarize Programming Language](https://dev.to/gtkrshnaaa/splitting-bills-with-integer-cents-and-destructuring-in-nevaarize-programming-language-1kbi)
+- [Building a Temperature Converter with Easy Syntax in Nevaarize Programming Language](https://dev.to/gtkrshnaaa/building-a-temperature-converter-with-easy-syntax-in-nevaarize-programming-language-2e2e)
+- [Trying a Digital Red Paperclip Trade-Up, Starting With a Free Template Kit](https://dev.to/alstontradeup/trying-a-digital-red-paperclip-trade-up-starting-with-a-free-template-kit-6e0)
+- [Când 03:45 vine înainte de 03:15. O capcană în Python la schimbarea orei](https://dev.to/ovidiu_maftei/cand-0345-vine-inainte-de-0315-o-capcana-in-python-la-schimbarea-orei-509l)
 <!-- BLOG-POST-LIST:END -->
 
 ---
