@@ -6,11 +6,11 @@ Welcome to my GitHub profile! I'm a passionate developer committed to building m
 
 # Latest Blog Posts 
 <!-- BLOG-POST-LIST:START -->
-- [Why Did My LEFT JOIN Turn $60 Into $120? A SQL Interview Walkthrough](https://dev.to/emilywoodsnyc/why-did-my-left-join-turn-60-into-120-a-sql-interview-walkthrough-12om)
-- [Why your rotated PDF opens sideways again](https://dev.to/onepdfplace/why-your-rotated-pdf-opens-sideways-again-1gld)
-- [We fixed a 9B Bosnian tool-calling model by using the right format: Mujo Agent LoRA v3 &lpar;0.900 / 0.923&rpar;](https://dev.to/renatoschustdot/we-fixed-a-9b-bosnian-tool-calling-model-by-using-the-right-format-mujo-agent-lora-v3-0900--456e)
-- [327 Chinese Surnames, 382 Historical Figures, and Why Name Meaning Needs a Real Source](https://dev.to/melisawrites/327-chinese-surnames-382-historical-figures-and-why-name-meaning-needs-a-real-source-58gb)
-- [CVE-2026-162911: An Incident-Response View of the PBX Risk](https://dev.to/onaeiuspkz/cve-2026-162911-an-incident-response-view-of-the-pbx-risk-3i0p)
+- [How to answer &quot;Why do you want to work here?&quot; on a tech job application &lpar;with examples&rpar;](https://dev.to/autoapplynow/how-to-answer-why-do-you-want-to-work-here-on-a-tech-job-application-with-examples-5893)
+- [How to calculate Gage R&amp;R with ANOVA: a worked example you can check](https://dev.to/ofactota/how-to-calculate-gage-rr-with-anova-a-worked-example-you-can-check-50m4)
+- [Differential fuzzing a JavaScript statistics library against R: lessons from 175 million comparisons](https://dev.to/naoyuki_umetani/differential-fuzzing-a-javascript-statistics-library-against-r-lessons-from-175-million-comparisons-53h8)
+- [Auditing 801 Real Pages Against Google&#39;s December 2026 Search Console AI Updates](https://dev.to/slivenred/auditing-801-real-pages-against-googles-december-2026-search-console-ai-updates-5dd8)
+- [How the Fortitude Bounty programme handles private security reports](https://dev.to/grexie/how-the-fortitude-bounty-programme-handles-private-security-reports-3a9k)
 <!-- BLOG-POST-LIST:END -->
 
 ---
